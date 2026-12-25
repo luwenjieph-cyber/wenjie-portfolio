@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en-NZ"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>404 | Wenjie Lu</title>
+<style>body{min-height:92vh;display:grid;place-items:center;font:500 18px/1.5 system-ui;background:#081317;color:#fff}main{padding:24px}h1{font-size:60px;line-height:1}span,a{color:#ffb149}</style>
+<main>WENJIE LU<h1>404<span>.</span></h1><p id="message">Page not found.</p><a id="home" href="/">Back to the portfolio</a></main>
+<script>
+const home=document.getElementById('home');
+if(location.protocol==='file:')home.href='index.html';
+else if(location.pathname.startsWith('/wenjie-portfolio/'))home.href='/wenjie-portfolio/';
+const words={'zh-Hans':['找不到这个页面。','返回个人主页'],mi:['Kāore tēnei whārangi i kitea.','Hoki ki te kāinga'],es:['No se encontró la página.','Volver al portafolio'],hi:['पेज नहीं मिला।','पोर्टफ़ोलियो पर लौटें']};
+try{const lang=localStorage.getItem('wl.language');if(words[lang]){document.documentElement.lang=lang;document.getElementById('message').textContent=words[lang][0];home.textContent=words[lang][1]}}catch{}
+</script></html>
