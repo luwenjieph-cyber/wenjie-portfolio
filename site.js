@@ -60,7 +60,7 @@ function header(){
  <header class="wrap"><a class="brand" href="#top" aria-label="Wenjie Lu"><img src="assets/rainline.svg" width="48" height="48" alt=""></a>
  <nav id="nav">${t.nav.map((v,n)=>`<a class="title-4" href="#${sections[n]}">${v}</a>`).join('')}</nav>
  <div class="tools">${languagePicker('language')}
- <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>
+ <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=2" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>
  <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${i('list')}${i('x')}</button></div></header>`
 }
 function projectCards(){
@@ -134,8 +134,8 @@ function render(){
  ${t.creativeJobs.map(([date,title],n)=>`<article><small class="caption-3">${date}</small><div class="employerName">${studioMark(n)}<h3 class="heading-5" lang="${lang==='zh-Hans'?'zh-Hans':'en'}">${studios[n][lang==='zh-Hans'?0:1]}</h3></div><p class="body-1">${title}</p></article>`).join('')}</div></div>
 </section>
  </main>
- <footer id="contact"><div class="wrap block"><div class="sectionHead"><h2 class="heading-2">${u[15]}</h2><a href="Wenjie-Lu-CV.pdf" class="outline button-sm" download>${u[21]}${i('download-simple')}</a></div>
- <div class="contact"><a href="mailto:ljj781325@gmail.com">${i('envelope-simple')}ljj781325@gmail.com</a><a href="tel:+64212206132">${i('phone')}+64 21 220 6132</a><span>${i('map-pin')}${t.area}</span></div>
+ <footer id="contact"><div class="wrap block"><div class="sectionHead"><h2 class="heading-2">${u[15]}</h2><a href="Wenjie-Lu-CV.pdf?v=2" class="outline button-sm" download>${u[21]}${i('download-simple')}</a></div>
+ <div class="contact"><a href="mailto:ljj781325@gmail.com">${i('envelope-simple')}ljj781325@gmail.com</a><span>${i('map-pin')}${t.area}</span></div>
  <div class="bottom body-6 ruled"><div class="footerIdentity"><span>© Wenjie Lu</span>${languagePicker('footerLanguage')}</div><a href="#top">${u[16]}${i('arrow-up')}</a></div></div></footer></div>`;
  projectCards();if(typeof ferryWeather!=='undefined')ferryWeather.mount();
 }
