@@ -94,15 +94,16 @@ h1 span{color:var(--amber)}
 .projectButton{display:block;width:100%;text-align:left}
 .thumb{display:grid;position:relative;aspect-ratio:1.54;border-radius:16px;overflow:hidden;background:#1f292b;place-items:center}
 .thumb img{width:100%;height:100%;position:absolute;object-fit:cover;transition:transform .7s var(--curve)}
-.thumb.art1{background:#b5c9be}
-.art1 img,.art4 img{object-fit:cover;object-position:top;width:84%;height:93%;top:12%;border-radius:8px;box-shadow:0 8px 24px #0003}
-.art4{background:#d3c1a2}
+/* Match the CivilDesk screenshot and keep the cards in its grid aligned. */
+#cards:has(.webPreview) .thumb{aspect-ratio:29/18}
+.art1 img{object-fit:contain}
+.art4 img{object-position:top}
 .art3 img{object-position:center 48%}
 .art5 img{object-fit:contain;background:#0c1527}
 .open{display:grid;position:absolute;right:16px;top:16px;width:40px;height:40px;place-items:center;background:#091214aa;backdrop-filter:blur(12px);border:1px solid #fff3}
 .cardline{margin:16px 0 4px}
 .caption-1,.body-6,.body-3{color:var(--dim)}
-.projectButton:hover img{transform:scale(1.05)}
+.projectButton:hover .thumb:not(.webPreview) img{transform:scale(1.05)}
 .projectButton:hover .cardline,.app:hover{color:var(--amber)}
 .more{display:flex;justify-content:center;margin-top:48px}
 .ruled{border-top:1px solid var(--stroke)}
@@ -272,20 +273,21 @@ dialog:has(.zoom){width:min(96%,1600px)}
 
 .showcase{grid-column:1/-1}
 .showcase .projectButton{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;overflow:hidden;border-radius:16px;background:#1b2122}
-.sitePair{position:relative;display:block;aspect-ratio:2.05;background:#c8d0cc}
-.sitePair img{position:absolute;box-shadow:0 12px 32px #0b191d38;border-radius:8px}
-.sitePair img:first-child{width:82%;top:10%;left:5%}
-.sitePair img+img{width:17%;top:13%;right:5%;border:2px solid #151b1e}
-.showcase .projectButton:hover img{transform:none}
+.sitePreview{display:block;min-width:0;aspect-ratio:15/7}
+.sitePreview img{width:100%;height:auto}
 .siteDescription{display:grid;gap:12px;padding:32px 40px}
 .siteDescription .caption-3{color:var(--amber)}
 .siteDescription .button-sm{display:flex;align-items:center;gap:8px;margin-top:8px}
 .showcase .projectButton:hover .button-sm{color:var(--amber)}
-.thumb.art9{background:#c8d0cc}
-.art9 img{width:92%;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 8px 24px #0003}
 .siteGallery:not(.zoom) .pan{height:clamp(340px,54svh,540px)}
 .siteGallery:not(.zoom) #large img{height:100%;object-fit:contain}
-@media(max-width:1120px){.siteDescription{padding:24px}.showcase .projectButton{grid-template-columns:1.25fr 1fr}.siteDescription .heading-4{font-size:24px;line-height:32px}}
+@media(min-width:1121px) and (max-width:1240px){.sitePreview+.siteDescription{padding:20px 24px}}
+@media(max-width:1120px){
+ .siteDescription{padding:24px}
+ .siteDescription .heading-4{font-size:24px;line-height:32px}
+ .showcase .projectButton{grid-template-columns:1fr}
+ .siteAlbum .projectButton{grid-template-columns:1.25fr 1fr}
+}
 @media(max-width:920px){.siteGallery:not(.zoom) .pan{height:clamp(200px,38svh,410px)}}
 @media(max-width:760px){.showcase .projectButton{grid-template-columns:1fr}.siteDescription{padding:24px;gap:8px}.siteDescription .body-3{font-size:14px;line-height:20px}.siteDescription .caption-3{letter-spacing:.05em}}
 
@@ -341,7 +343,7 @@ dialog:has(.zoom){width:min(96%,1600px)}
 .jobPhotos{color:var(--amber);margin-top:8px;min-height:40px;gap:8px}
 .jobPhotos:hover{color:#ffe0ac}
 .jobPhotos svg:last-child{width:16px;height:16px}
-#cards.civilGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#cards.twoColumns{grid-template-columns:repeat(2,minmax(0,1fr))}
 .art10 img{object-position:50% 45%}
 .allgoodGallery .copy{align-self:center}
 .allgoodGallery:not(.zoom) .pan{height:min(70svh,660px)}
@@ -352,4 +354,4 @@ dialog:has(.zoom){width:min(96%,1600px)}
  .allgoodGallery .copy h2{margin-bottom:12px}
  .allgoodGallery .copy p{margin-top:12px}
 }
-@media(max-width:580px){#cards.civilGrid{grid-template-columns:1fr}.photoStrip{aspect-ratio:1.85}}
+@media(max-width:580px){#cards.twoColumns{grid-template-columns:1fr}.photoStrip{aspect-ratio:1.85}}

@@ -65,7 +65,7 @@ function header(){
 }
 function projectCards(){
  const order=filter===2?[9,1,4]:[0,1,2,9,3,4,5,10,6,7,8];
- $('#cards').classList.toggle('civilGrid',filter===3);
+ $('#cards').classList.toggle('twoColumns',filter===2||filter===3);
  $('#cards').innerHTML=order.filter(n=>!filter||projects[n].type===filter).map(n=>{
  const p=projects[n];
  if(p.album && !filter)return `<article class="project showcase siteAlbum">
@@ -74,15 +74,17 @@ function projectCards(){
    <span class="siteDescription"><span class="caption-3">${t.work[n][1]}</span><span class="heading-4">${t.work[n][0]}</span>
    <span class="body-3">${t.work[n][2]}</span><span class="button-sm">${i("camera")}${u[22]} · ${p.images.length} ${out}</span></span>
   </button></article>`;
- if(p.showcase && !filter) return `<article class="project showcase">
-  <button data-project="9" class="projectButton" aria-label="${u[20]} · ${t.work[n][0]}">
-   <span class="sitePair">${image(13)}${image(14)}</span>
+ if(p.showcase) return `<article class="project showcase">
+  <button data-project="${n}" class="projectButton" aria-label="${u[20]} · ${t.work[n][0]}">
+   <span class="sitePreview">${image(p.images[0])}</span>
    <span class="siteDescription"><span class="caption-3">${t.work[n][1]}</span>
    <span class="heading-4">${t.work[n][0]}</span><span class="body-3">${t.work[n][2]}</span>
    <span class="button-sm">${u[20]} ${out}</span></span></button></article>`;
+ const web=p.type===2;
+ const badge=web?'':`<span class="open">${p.type===1?i('game-controller'):i('camera')}</span>`;
  return `<article class="project">
  <button data-project="${n}" class="projectButton" aria-label="${u[20]} · ${t.work[n][0]}">
- <span class="thumb art${n}">${image(p.images[0],n>2)}<span class="open">${p.type===1?i('game-controller'):p.type===2?i('monitor'):i('camera')}</span></span>
+ <span class="thumb art${n}${web?' webPreview':''}">${image(p.images[0],n>2)}${badge}</span>
  <span class="cardline"><span class="heading-5">${t.work[n][0]}</span>${out}</span>
  <span class="caption-1">${t.work[n][1]}</span></button></article>`;}).join('');
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.filter===filter));
