@@ -11,7 +11,7 @@ function arcadeURL(){
  url.searchParams.set('lang',arcadeLanguage[lang]);
  return url.href;
 }
-const github='https://github.com/luwenjieph-cyber';
+const email='ljj781325@gmail.com';
 const storeURL='https://apps.apple.com/nz/developer/wenjie-lu/id6812905914';
 const apps=[['Site QA Log','sitelog',6815504776],['TradeDesk','tradedesk',6818493842],['SwipePhoto','swipephoto',6812905912],['RentDesk','rentdesk',6819689509],['LanDesk','landesk',6818502052],['PayrollDesk','payrolldesk',6818493951]];
 const projects=[
@@ -57,7 +57,7 @@ function studioMark(n){
 }
 function header(){
  return `<a class="skip" href="#main">${u[0]}</a>
- <header class="wrap"><a class="brand" href="#top" aria-label="Wenjie Lu"><img src="assets/rainline.svg" width="48" height="48" alt=""></a>
+ <header class="wrap">
  <nav id="nav">${t.nav.map((v,n)=>`<a class="title-4" href="#${sections[n]}">${v}</a>`).join('')}</nav>
  <div class="tools">${languagePicker('language')}
  <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=2" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>
@@ -99,8 +99,6 @@ function render(){
  page.innerHTML=`<div id="top">${header()}
  <main id="main">
  <section class="hero">
- <picture><source media="(max-width:760px)" srcset="assets/poster.webp"><img fetchpriority="high" src="assets/cover.webp" alt=""></picture>
- <canvas class="rainCanvas" aria-hidden="true"></canvas>
  <div class="wrap heroInner">
  <div class="lead">
  <div class="eyebrow caption-3">${t.hello}</div>
@@ -108,7 +106,7 @@ function render(){
  <ul class="identity title-2" role="list">${t.identity.map(role=>'<li>'+role+'</li>').join('')}</ul>
  <p class="introNote">${t.intro}</p>
  <div class="actions"><a class="primary button-md" href="#apps">${u[5]} ${i('arrow-down')}</a>
- <a class="textlink button-md" href="${github}" ${ext}>${i('github-logo')} GitHub ${out}</a></div></div>
+ <a class="textlink button-md" href="mailto:${email}">${i('envelope-simple')} ${email} ${out}</a></div></div>
  </div></section>
  <section id="apps" class="wrap block"><div class="sectionHead"><h2 class="heading-2">${t.apps}</h2>
  <a class="textlink button-sm" href="${storeURL}" ${ext}>Wenjie Lu ${out}</a></div>
@@ -137,9 +135,9 @@ function render(){
 </section>
  </main>
  <footer id="contact"><div class="wrap block"><div class="sectionHead"><h2 class="heading-2">${u[15]}</h2><a href="Wenjie-Lu-CV.pdf?v=2" class="outline button-sm" download>${u[21]}${i('download-simple')}</a></div>
- <div class="contact"><a href="mailto:ljj781325@gmail.com">${i('envelope-simple')}ljj781325@gmail.com</a><span>${i('map-pin')}${t.area}</span></div>
+ <div class="contact"><a href="mailto:${email}">${i('envelope-simple')}${email}</a><span>${i('map-pin')}${t.area}</span></div>
  <div class="bottom body-6 ruled"><div class="footerIdentity"><span>© Wenjie Lu</span>${languagePicker('footerLanguage')}</div><a href="#top">${u[16]}${i('arrow-up')}</a></div></div></footer></div>`;
- projectCards();if(typeof ferryWeather!=='undefined')ferryWeather.mount();
+ projectCards();portfolioReel.mount();
 }
 
 function showModal(content){

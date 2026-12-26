@@ -2,7 +2,7 @@
 const ferryWeather = (() => {
   const duration = 12000, tau = Math.PI * 2;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let detach, elapsed = 0;
+  let elapsed = 0;
   const {sin,cos,exp,floor,max,min,round} = Math;
   const frac = n => n - floor(n);
   function randomStream(seed) {
@@ -124,9 +124,8 @@ const ferryWeather = (() => {
     }
     return draw;
   }
-  function mount() {
-    detach?.();
-    const hero=document.querySelector('.hero'), photo=hero.querySelector('picture img');
+  function mount(hero) {
+    const photo=hero.querySelector('picture img');
     const canvas=hero.querySelector('.rainCanvas');
     if(!canvas.getContext('2d'))return;
     let draw, raf=0, inView=false, origin=null, painted=-Infinity;
@@ -156,7 +155,7 @@ const ferryWeather = (() => {
     observer.observe(photo);dimensions.observe(photo);
     document.addEventListener('visibilitychange',reconcile);
     reduced.addEventListener('change',reconcile);
-    detach=()=>{
+    return ()=>{
       observer.disconnect();dimensions.disconnect();cancelAnimationFrame(raf);
       document.removeEventListener('visibilitychange',reconcile);
       reduced.removeEventListener('change',reconcile);
