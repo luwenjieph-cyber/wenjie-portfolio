@@ -40,7 +40,7 @@ const linkGame=n=>games+projects[n].game+'-play/game.html';
 let lang='en-NZ', filter=location.hash==='#games'?1:location.hash==='#web'?2:location.hash==='#civil'?3:0,activeProject=0,slide=0;
 try{const pref=localStorage.getItem('wl.language');if(Object.hasOwn(languages,pref))lang=pref}catch{}
 let t,u;
-const image=(n,lazy=true)=>`<img src="assets/${files[n]}.webp" alt="${n>=16?t.allgoodAlt[n-16]:n>=13?t.earthcoAlt[n-13]:n===9?t.work[1][2]:n>=10?t.work[n-4][0]:t.alt[n]}" ${lazy?'loading="lazy"':''}>`;
+const image=(n,lazy=true)=>`<img ${lazy?'data-src':'src'}="assets/${files[n]}.webp" alt="${n>=16?t.allgoodAlt[n-16]:n>=13?t.earthcoAlt[n-13]:n===9?t.work[1][2]:n>=10?t.work[n-4][0]:t.alt[n]}" ${lazy?'decoding="async"':''}>`;
 function languagePicker(id){
  const options=Object.entries(languageNames).map(([key,label])=>
    `<option value="${key}" lang="${key}" ${key===lang?'selected':''}>${label}</option>`
@@ -49,10 +49,10 @@ function languagePicker(id){
    <select id="${id}" data-language aria-label="${u[1]}">${options}</select></label>`;
 }
 function studioMark(n){
- if(studios[n][2])return `<img class="employerLogo studioLogo" alt="" src="${studios[n][2]}" width="356" height="124">`;
+ if(studios[n][2])return `<img loading="lazy" class="employerLogo studioLogo" alt="" src="${studios[n][2]}" width="356" height="124">`;
  if(n!==2)return '';
  return `<a class="employerLogo studioLogo gameMark" href="https://bns.qq.com/" ${ext} aria-label="Blade &amp; Soul · ${u[17]}">
-   <img src="assets/blade-and-soul.png" width="183" height="85" alt="剑灵 · Blade &amp; Soul">
+   <img loading="lazy" src="assets/blade-and-soul.png" width="183" height="85" alt="剑灵 · Blade &amp; Soul">
    <span>${u[17]} ${out}</span></a>`;
 }
 function header(){
@@ -63,14 +63,31 @@ function header(){
  <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=2" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>
  <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${i('list')}${i('x')}</button></div></header>`
 }
+// Keep project downloads out of the initial hero request, including on fast scrolls.
+const thumbnails=new Set(['pier','terrain','formation','knock','shop','in-plain-sight','last-line','last-lift','allgood-pipework']);
+function loadPreview(img,cssWidth=Infinity){
+ const url=img.dataset.src;
+ const canUseThumb=cssWidth*Math.min(devicePixelRatio,2)<=900&&thumbnails.has(url.split('/').pop().split('.')[0]);
+ img.src=canUseThumb?url.replace('assets/','assets/thumbs/'):url;
+ img.removeAttribute('data-src');
+}
+const previews=new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting,boundingClientRect} of entries){
+  if(!isIntersecting)continue;
+  target.querySelectorAll('img[data-src]').forEach(img=>loadPreview(img,boundingClientRect.width));
+  previews.unobserve(target);
+ }
+},{rootMargin:'360px 0px'});
+window.addEventListener('beforeprint',()=>page.querySelectorAll('img[data-src]').forEach(img=>loadPreview(img)));
 function projectCards(){
+ previews.disconnect();
  const order=filter===2?[9,1,4]:[0,1,2,9,3,4,5,10,6,7,8];
  $('#cards').classList.toggle('twoColumns',filter===2||filter===3);
  $('#cards').innerHTML=order.filter(n=>!filter||projects[n].type===filter).map(n=>{
  const p=projects[n];
  if(p.album && !filter)return `<article class="project showcase siteAlbum">
   <button data-project="${n}" class="projectButton" aria-label="${u[22]} · ${t.work[n][0]}">
-   <span class="photoStrip">${p.images.map(index=>`<img src="assets/${files[index]}-small.webp" alt="" loading="lazy">`).join("")}</span>
+   <span class="photoStrip">${p.images.map(index=>`<img data-src="assets/${files[index]}-small.webp" alt="" decoding="async">`).join("")}</span>
    <span class="siteDescription"><span class="caption-3">${t.work[n][1]}</span><span class="heading-4">${t.work[n][0]}</span>
    <span class="body-3">${t.work[n][2]}</span><span class="button-sm">${i("camera")}${u[22]} · ${p.images.length} ${out}</span></span>
   </button></article>`;
@@ -84,9 +101,10 @@ function projectCards(){
  const badge=web?'':`<span class="open">${p.type===1?i('game-controller'):i('camera')}</span>`;
  return `<article class="project">
  <button data-project="${n}" class="projectButton" aria-label="${u[20]} · ${t.work[n][0]}">
- <span class="thumb art${n}${web?' webPreview':''}">${image(p.images[0],n>2)}${badge}</span>
+ <span class="thumb art${n}${web?' webPreview':''}">${image(p.images[0])}${badge}</span>
  <span class="cardline"><span class="heading-5">${t.work[n][0]}</span>${out}</span>
  <span class="caption-1">${t.work[n][1]}</span></button></article>`;}).join('');
+ document.querySelectorAll('#cards .project').forEach(card=>previews.observe(card));
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.filter===filter));
  refreshFades();
 }
@@ -126,7 +144,7 @@ function render(){
  ${t.jobs.map(([date,title,desc],n)=>{
    const {name,logo}=employers[n];
    return `<article><small class="caption-3">${date}</small>
-   <div class="employerName">${logo?`<img src="${logo}" class="employerLogo" alt="" width="144" height="32">`:""}<h3 class="heading-5">${name}</h3></div>
+   <div class="employerName">${logo?`<img loading="lazy" src="${logo}" class="employerLogo" alt="" width="144" height="32">`:""}<h3 class="heading-5">${name}</h3></div>
    <p class="body-1">${title.replace(" / "," /<wbr> ").replace("Project Manager","Project&nbsp;Manager").replace("Site Engineer","Site&nbsp;Engineer")}</p><p class="body-3">${desc}</p>
    ${n===1?`<button type="button" class="jobPhotos button-sm" data-project="10" aria-haspopup="dialog">${i("camera")}${u[22]} · ${projects[10].images.length} ${out}</button>`:""}</article>`;
  }).join('')}</div></div>
@@ -204,17 +222,25 @@ document.addEventListener('keydown',e=>{
 });
 // Opacity follows the distance travelled through the viewport edge in either direction.
 const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
-let fadeItems=[],fadeFrame=0;
+let fadeFrame=0;
+const inRange=new Set();
+const fadeObserver=new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting,boundingClientRect} of entries){
+   if(isIntersecting)inRange.add(target);
+   else inRange.delete(target);
+ }
+ scheduleFades();
+},{rootMargin:'200px 0px'});
 function refreshFades(){
- fadeItems=Array.from(page.querySelectorAll(
+ fadeObserver.disconnect();inRange.clear();
+ const fadeItems=Array.from(page.querySelectorAll(
    '.lead,.sectionHead,.app,.project,.more,.approach,.workGoals,.timeline article,.timeline h2,.contact'
  ));
  if(reduceMotion.matches){
    fadeItems.forEach(el=>el.classList.remove('scrollFade'));
    return;
  }
- fadeItems.forEach(el=>el.classList.add('scrollFade'));
- scheduleFades();
+ for(const el of fadeItems){el.classList.add('scrollFade');fadeObserver.observe(el)}
 }
 function scheduleFades(){
  if(!fadeFrame&&!reduceMotion.matches)fadeFrame=requestAnimationFrame(paintFades);
@@ -223,6 +249,7 @@ function paintFades(){
  fadeFrame=0;
  if(reduceMotion.matches)return;
  const h=innerHeight;
+ const fadeItems=Array.from(inRange);
  const amounts=fadeItems.map(el=>{
    const box=el.getBoundingClientRect();
    const band=Math.min(144,h*.16,Math.max(56,box.height*.7));

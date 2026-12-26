@@ -22,13 +22,15 @@ const ferryWeather = (() => {
     g.fillRect(0,0,192,192);
     return tex;
   }
-  const amber = opticalSpot('255,184,82'), white = opticalSpot('255,244,190');
-  const mist = opticalSpot('122,212,217');
+  let amber, white, mist;
   function scene(canvas, photo) {
+    amber ??= opticalSpot('255,184,82');
+    white ??= opticalSpot('255,244,190');
+    mist ??= opticalSpot('122,212,217');
     const ctx = canvas.getContext('2d', {alpha:true});
     const w = photo.clientWidth, h = photo.clientHeight;
     const mobile = matchMedia('(max-width:760px)').matches;
-    const ratio = min(devicePixelRatio || 1, 2, Math.sqrt(2300000/(w*h)));
+    const ratio = min(devicePixelRatio || 1, mobile?1.5:2, Math.sqrt(1800000/(w*h)));
     canvas.width = round(w*ratio); canvas.height = round(h*ratio);
     ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);
     // Project points on the two paintings using the same cover crop as the browser.
@@ -128,11 +130,11 @@ const ferryWeather = (() => {
     const photo=hero.querySelector('picture img');
     const canvas=hero.querySelector('.rainCanvas');
     if(!canvas.getContext('2d'))return;
-    let draw, raf=0, inView=false, origin=null, painted=-Infinity;
+    let draw, interval, raf=0, inView=false, origin=null, painted=-Infinity;
     function tick(now) {
       if(origin===null)origin=now-elapsed;
       elapsed=(now-origin)%duration;
-      if(now-painted>=1000/60-1){
+      if(now-painted>=interval){
         draw(elapsed/duration);
         painted=now;
       }
@@ -146,19 +148,19 @@ const ferryWeather = (() => {
     }
     function resize() {
       if(!photo.clientWidth||!photo.clientHeight)return;
-      draw=scene(canvas,photo);
-      if(!reduced.matches)draw(elapsed/duration);
+      interval=1000/(photo.clientWidth<=760?30:60)-1;
+      if(!reduced.matches){draw=scene(canvas,photo);draw(elapsed/duration)}
       reconcile();
     }
     const observer=new IntersectionObserver(entries=>{inView=entries.at(-1).isIntersecting;reconcile()});
     const dimensions=new ResizeObserver(resize);
     observer.observe(photo);dimensions.observe(photo);
     document.addEventListener('visibilitychange',reconcile);
-    reduced.addEventListener('change',reconcile);
+    reduced.addEventListener('change',resize);
     return ()=>{
       observer.disconnect();dimensions.disconnect();cancelAnimationFrame(raf);
       document.removeEventListener('visibilitychange',reconcile);
-      reduced.removeEventListener('change',reconcile);
+      reduced.removeEventListener('change',resize);
     };
   }
   return {mount};
