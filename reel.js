@@ -1,18 +1,12 @@
-/* Backgrounds use this browser's remaining list. Only a displayed scene counts. */
+/* Each page load opens on Fogbound Ferry, then finishes the shuffled round. */
 const portfolioReel=(()=>{
   const games=['fogbound','lastline','mistwatch','pinyin','sight','lift','knock'];
   const clips=new Set(['lastline','mistwatch','pinyin']);
-  const storageKey='wl.hero.v1',motion=matchMedia('(prefers-reduced-motion: reduce)');
+  const motion=matchMedia('(prefers-reduced-motion: reduce)');
   const duration=10000,preloadAt=5000;
-  let left=[],last;
-  try{
-    const saved=JSON.parse(localStorage.getItem(storageKey));
-    if(games.includes(saved?.last)&&Array.isArray(saved.left)&&saved.left.length<games.length&&
-       saved.left.every(id=>games.includes(id)&&id!==saved.last)&&new Set(saved.left).size===saved.left.length){
-      ({left,last}=saved);
-    }
-  }catch{}
+  let left=games.slice(),last;
   function choose(){
+    if(!last)return 'fogbound';
     if(!left.length)left=games.slice();
     const choices=left.filter(id=>id!==last);
     return choices[Math.floor(Math.random()*choices.length)];
@@ -20,7 +14,6 @@ const portfolioReel=(()=>{
   function remember(id){
     last=id;
     left=left.filter(game=>game!==id);
-    try{localStorage.setItem(storageKey,JSON.stringify({left,last}))}catch{}
   }
 
   const stage=document.createElement('div');
