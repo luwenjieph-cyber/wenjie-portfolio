@@ -62,14 +62,19 @@ option{background:#101415;color:white}
 .gameplay>img,.gameplay>video{image-rendering:pixelated}
 .scene>video{opacity:0}
 .scene>video.playing{opacity:1}
+/* The edge fade on a playing clip must reveal only the background, never a second frame. */
+.gameplay:has(>video.playing)>img{visibility:hidden}
 .scene[data-game=lastline]{--focus:62% 50%}
-.scene[data-game=mistwatch]{--focus:68% 50%}
+.scene[data-game=mistwatch]{--focus:68% 34%}
 .scene[data-game=pinyin]{--focus:60% 50%}
 .scene[data-game=lift]{--focus:50% 15%;background:#061615}
 .scene[data-game=sight]{--focus:50% 54%;background:#140e0b}
 .scene[data-game=knock]{--focus:50% 49%;background:#07121d}
 @media(min-width:761px){
  .gameplay>img,.gameplay>video{width:81%;mask-image:linear-gradient(90deg,transparent,#0002 19%,#0005 32%,#000 51%)}
+ /* Limit the crop on wide screens so floating skill names clear the navigation. */
+ .heroMedia{container-type:size}
+ .gameplay[data-game=mistwatch]>:is(img,video){max-width:245cqh;mask-image:linear-gradient(90deg,transparent,#0002 19%,#0005 32%,#000 44%)}
  .artwork>img{width:65%;mask-image:linear-gradient(90deg,transparent,#000 43%)}
  .scene:not(.ferry):after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#02090eb3,transparent 28%,transparent 74%,#02090e66),linear-gradient(90deg,#04101647 36%,transparent 67%)}
  .scene[data-game=sight]:after{background:linear-gradient(180deg,#100c0aee,transparent 32%,transparent 65%,#100c0a9e),linear-gradient(90deg,#140e0bb8 38%,transparent 68%)}

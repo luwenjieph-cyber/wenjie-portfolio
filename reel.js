@@ -41,14 +41,14 @@ const portfolioReel=(()=>{
       img.src='assets/cover.webp';
     }else{
       layer.append(img);
-      img.src=id==='knock'?'assets/knock.webp':'assets/reel/'+id+'.webp'+(clips.has(id)?'?v=5':'');
+      img.src=id==='knock'?'assets/knock.webp':'assets/reel/'+id+'.webp'+(clips.has(id)?'?v=6':'');
     }
     const scene={layer,id,ready:img.decode().catch(()=>{})};
     if(clips.has(id)&&!motion.matches&&!navigator.connection?.saveData){
       const v=document.createElement('video');
       v.muted=true;v.defaultMuted=true;v.playsInline=true;v.preload='auto';
       v.disablePictureInPicture=true;
-      v.src='assets/reel/'+id+'.mp4?v=5';
+      v.src='assets/reel/'+id+'.mp4?v=6';
       v.addEventListener('playing',()=>v.classList.add('playing'));
       v.addEventListener('error',()=>v.classList.remove('playing'));
       layer.append(v);
