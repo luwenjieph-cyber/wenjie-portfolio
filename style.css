@@ -48,9 +48,17 @@ option{background:#101415;color:white}
 .outline.button-sm{padding:8px 16px;min-height:40px;white-space:nowrap}
 .outline.button-sm svg{width:16px}
 .outline:hover,.controls button:hover,.close:hover{background:#fff;color:#101415}
-.arcadeLink{justify-self:start;gap:9px;color:var(--amber);border-color:#ffb14999;background:#071519a6}
-.arcadeLink.button-sm svg:first-child{width:22px;height:22px}
-.arcadeLink:hover,.arcadeLink:focus-visible{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.arcadeLink{justify-self:start;gap:12px;min-height:48px;color:#fff;font-size:20px;line-height:26px;font-weight:800;letter-spacing:-.025em;white-space:nowrap;text-shadow:0 1px 6px #000c}
+.arcadeIcon{flex:none;border-radius:23%}
+.arcadeLink .arcadeIcon{width:46px;height:46px}
+.arcadeLink svg{color:#bafe84;width:20px;height:20px}
+.arcadeLink:hover,.arcadeLink:focus-visible{color:#bafe84}
+.arcadeLink:focus-visible{outline:none;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:1120px){
+ .arcadeLink{gap:9px;font-size:17px}
+ .arcadeLink .arcadeIcon{width:40px;height:40px}
+ .arcadeLink svg{width:18px;height:18px}
+}
 .primary{background:var(--amber);color:#191711;min-height:48px}
 .primary:hover{background:#ffc975;transform:translateY(-2px)}
 .menu{display:none}
@@ -217,7 +225,9 @@ dialog:has(.zoom){width:min(96%,1600px)}
  header .outline.button-sm{padding-inline:10px;gap:6px}
  header .button-sm,header .title-4{font-size:13px}
  .tools,nav{gap:12px}
- .arcadeLink svg:last-child{display:none}
+ .arcadeLink{min-height:44px;gap:7px;font-size:15px}
+ .arcadeLink .arcadeIcon{width:34px;height:34px}
+ .arcadeLink svg{display:none}
 }
 @media(max-width:760px){
  .wrap{width:calc(100% - 48px)}
@@ -226,7 +236,7 @@ dialog:has(.zoom){width:min(96%,1600px)}
  .menu svg{position:absolute;width:28px;height:28px;transition:transform .5s var(--curve),opacity .3s var(--curve)}
  .menu svg:last-child,.expanded .menu svg:first-child{opacity:0;transform:rotate(-75deg)}
  .expanded .menu svg:last-child{opacity:1;transform:none}
- .tools,.arcadeLink{z-index:2}
+ .tools,header .arcadeLink{z-index:2}
  nav{display:none;position:fixed;inset:0;background:#101415f7;backdrop-filter:blur(20px);flex-direction:column;align-items:start;padding:80px 32px;overflow:auto}
  .expanded nav{display:flex}
  nav a.title-4{font-size:30px;line-height:36px;animation:enter .5s var(--curve) both}
@@ -273,8 +283,13 @@ dialog:has(.zoom){width:min(96%,1600px)}
 }
 @media(max-width:580px){#cards{grid-template-columns:1fr}.cv{display:none}.heading-1{font-size:60px}.thumb{aspect-ratio:1.62}.tools{gap:24px}}
 @media(max-width:389px){
- .arcadeLink.button-sm{gap:6px;padding-inline:12px}
- .arcadeLink svg:last-child{display:none}
+ .arcadeLink{gap:8px;font-size:16px}
+ .arcadeLink svg{display:none}
+}
+@media(max-width:350px){
+ header .tools{gap:14px}
+ .arcadeLink{gap:7px;font-size:15px}
+ .arcadeLink .arcadeIcon{width:36px;height:36px}
 }
 @media(max-width:389px){.wrap{width:calc(100% - 32px)}.heading-1{font-size:48px}.actions{gap:12px}.filters button{padding:8px}.eyebrow{letter-spacing:.12em}.actions .textlink svg:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
@@ -292,7 +307,7 @@ dialog:has(.zoom){width:min(96%,1600px)}
 .lang:not(:has(:focus-visible)){outline:none}
 @media(min-width:761px){.expanded nav{display:flex}}
 @media(max-width:760px){.menu svg{pointer-events:none}}
-@media(max-width:580px){.expanded .arcadeLink{display:none}.expanded .tools .cv{display:flex}.expanded .tools{width:100%;justify-content:space-between;gap:8px}.expanded .cv{font-size:12px;padding:8px 12px}.expanded .tools .lang{gap:4px}}
+@media(max-width:580px){.expanded header .arcadeLink{display:none}.expanded .tools .cv{display:flex}.expanded .tools{width:100%;justify-content:space-between;gap:8px}.expanded .cv{font-size:12px;padding:8px 12px}.expanded .tools .lang{gap:4px}}
 @media(max-width:360px){.expanded .tools .cv{font-size:12px;padding-inline:8px}.expanded .cv svg{display:none}}
 
 #work{position:relative}

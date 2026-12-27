@@ -4,12 +4,10 @@ const languageNames = {'en-NZ':'English (NZ)','zh-Hans':'简体中文',mi:'Te re
 const code = {'en-NZ':'EN','zh-Hans':'中文',mi:'MI',es:'ES',hi:'HI'};
 const sections=['apps','work','experience','contact'];
 const games='https://luwenjieph-cyber.github.io/';
-// The arcade sits beside the portfolio in local previews and on GitHub Pages.
-const arcadeLanguage={'en-NZ':'en','zh-Hans':'zh',es:'es',mi:'en',hi:'en'};
-function arcadeURL(){
- const url=new URL('../wenjie-games/index.html',location.href);
- url.searchParams.set('lang',arcadeLanguage[lang]);
- return url.href;
+// Keep both links on the English Online Arcade, including local CV previews.
+const arcadeURL='https://luwenjieph-cyber.github.io/wenjie-games/index.html?lang=en';
+function arcadeLink(label){
+ return `<a class="arcadeLink" href="${arcadeURL}"><img class="arcadeIcon" src="assets/arcade.webp" width="46" height="46" alt="">${label}${out}</a>`;
 }
 const email='ljj781325@gmail.com';
 const storeURL='https://apps.apple.com/nz/developer/wenjie-lu/id6812905914';
@@ -58,7 +56,7 @@ function studioMark(n){
 function header(){
  return `<a class="skip" href="#main">${u[0]}</a>
  <header class="wrap">
- <a class="arcadeLink outline button-sm" href="${arcadeURL()}">${i('game-controller')}${t.arcade}${out}</a>
+ ${arcadeLink(t.arcade)}
  <nav id="nav">${t.nav.map((v,n)=>`<a class="title-4" href="#${sections[n]}">${v}</a>`).join('')}</nav>
  <div class="tools">${languagePicker('language')}
  <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=2" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>
@@ -134,7 +132,7 @@ function render(){
  <section id="work" class="wrap block ruled"><span id="civil" aria-hidden="true"></span><span id="web" aria-hidden="true"></span><span id="games" aria-hidden="true"></span>
  <div class="sectionHead"><h2 class="heading-2">${u[7]}</h2><div class="filters">${u.slice(8,12).map((v,n)=>`<button class="button-sm" data-filter="${n}">${v}</button>`).join('')}</div></div>
  <div id="cards" aria-live="polite"></div>
- <div class="more"><a href="${arcadeURL()}" class="outline button-md">${i('game-controller')}${u[12]}${out}</a></div></section>
+ <div class="more">${arcadeLink(u[12])}</div></section>
  <section class="statement" id="about" aria-labelledby="quote"><div class="wrap about">
    <div class="approach">${t.approach.map(line=>`<p>${line}</p>`).join("")}</div>
    <div class="workGoals"><h2 id="quote" class="heading-3">${t.about}</h2>
