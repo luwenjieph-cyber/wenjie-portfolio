@@ -4,7 +4,7 @@ const languageNames = {'en-NZ':'English (NZ)','zh-Hans':'简体中文',mi:'Te re
 const code = {'en-NZ':'EN','zh-Hans':'中文',mi:'MI',es:'ES',hi:'HI'};
 const sections=['apps','work','experience','contact'];
 const games='https://luwenjieph-cyber.github.io/';
-// The poster arcade is a separate site, beside the portfolio in both previews and Pages.
+// The arcade sits beside the portfolio in local previews and on GitHub Pages.
 const arcadeLanguage={'en-NZ':'en','zh-Hans':'zh',es:'es',mi:'en',hi:'en'};
 function arcadeURL(){
  const url=new URL('../wenjie-games/index.html',location.href);
@@ -58,6 +58,7 @@ function studioMark(n){
 function header(){
  return `<a class="skip" href="#main">${u[0]}</a>
  <header class="wrap">
+ <a class="arcadeLink outline button-sm" href="${arcadeURL()}">${i('game-controller')}${t.arcade}${out}</a>
  <nav id="nav">${t.nav.map((v,n)=>`<a class="title-4" href="#${sections[n]}">${v}</a>`).join('')}</nav>
  <div class="tools">${languagePicker('language')}
  <a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=2" download aria-label="${u[21]}" title="${u[21]}">${u[4]}${i('download-simple')}</a>

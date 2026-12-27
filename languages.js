@@ -1,5 +1,6 @@
 const languages = {
 'en-NZ':{
+ arcade:'Online Arcade',
  nav:['Apps','Work','Experience','Contact'],
  ui:['Skip to content','Language','Menu','Close','Download CV','Explore my work','Play game','Selected work','All','Games','Web design','Civil','All 7 games','View on the App Store','Experience','Get in touch','Back to top','Game logo','Previous image','Next image','View project','Download English CV','Open gallery','View full image','Back to project','Featured game'],
  hello:'Kia ora, I’m',
@@ -38,6 +39,7 @@ const languages = {
  alt:['A ferry and lighthouse in a storm','A rain soaked pier lit by lanterns','Terrain, cut and fill map and cross section in CivilDesk','An excavator working along a gravel formation','A long view of the earthworks and plant','A visitor outside the door on a rainy night','Hedian kitchen equipment homepage','Hedian product catalogue','Mistwatch heroes and the castle gate']
 },
 'zh-Hans':{
+ arcade:'线上游戏厅',
  nav:['应用','作品','经历','联系'],
  ui:['跳到正文','语言','菜单','关闭','下载简历','浏览作品','开始游戏','精选作品','全部','游戏','网页设计','土木工程','全部 7 款游戏','在 App Store 查看','实践经历','联系我','返回顶部','游戏标志','上一张','下一张','查看项目','下载英文简历','查看相册','查看大图','返回项目','精选游戏'],
  hello:'你好，我是',
@@ -76,6 +78,7 @@ const languages = {
  alt:['暴风雨中的渡船和灯塔','灯笼照亮雨夜的码头','CivilDesk 的地形、挖填方和断面图','挖掘机在碎石路基上作业','土方施工全景和沿线机械','雨夜门外的访客','禾电商用厨房设备首页','禾电商品目录','雾境守望的英雄与城门']
 },
 'mi':{
+ arcade:'Whare kēmu',
  nav:['Taupānga','Ngā mahi','Wheako','Whakapā'],
  ui:['Haere ki te ihirangi','Reo','Tahua','Katia','Tikiake CV','Tirohia aku mahi','Tākaro','He mahi tīpako','Katoa','Kēmu','Hoahoa tukutuku','Pūkaha ā iwi','Ngā kēmu e 7','Tirohia ki te App Store','Wheako mahi','Whakapā mai','Hoki ki runga','Tohu kēmu','Whakaahua o mua','Whakaahua o muri','Tirohia te kaupapa','Tikiake CV reo Ingarihi','Tirohia ngā whakaahua','Whakarahihia','Hoki ki te kaupapa','Kēmu tīpako'],
  hello:'Kia ora, ko au ko',
@@ -114,6 +117,7 @@ const languages = {
  alt:['He waka me te whare rama i te āwhā','Te wāpu i te pō ua','Te whenua, te keri, te whakakī me te tapahanga i CivilDesk','He mīhini keri i te ara kirikiri','Ngā mahi whenua me ngā mīhini','He manuhiri i te kūaha i te pō ua','Te whārangi kāinga o Hedian','Ngā hua o Hedian','Ngā toa me te kūwaha o Mistwatch']
 },
 'es':{
+ arcade:'Sala de juegos',
  nav:['Aplicaciones','Proyectos','Experiencia','Contacto'],
  ui:['Ir al contenido','Idioma','Menú','Cerrar','Descargar CV','Ver proyectos','Jugar','Proyectos destacados','Todos','Juegos','Diseño web','Ingeniería civil','Los 7 juegos','Ver en el App Store','Experiencia','Contacto','Volver arriba','Logo del juego','Imagen anterior','Imagen siguiente','Ver proyecto','Descargar CV en inglés','Abrir galería','Ampliar imagen','Volver al proyecto','Juego destacado'],
  hello:'Hola, soy',
@@ -152,6 +156,7 @@ const languages = {
  alt:['Un ferry y un faro durante una tormenta','Muelle iluminado por faroles bajo la lluvia','Terreno, movimiento de tierras y sección en CivilDesk','Excavadora sobre la plataforma de grava','Vista del movimiento de tierras y las máquinas','Una visita en una noche de lluvia','Portada de la tienda Hedian','Catálogo de Hedian','Héroes y puerta de Mistwatch']
 },
 'hi':{
+ arcade:'गेम आर्केड',
  nav:['ऐप्स','प्रोजेक्ट','अनुभव','संपर्क'],
  ui:['मुख्य सामग्री पर जाएँ','भाषा','मेन्यू','बंद करें','सीवी डाउनलोड करें','मेरा काम देखें','खेलें','चुनिंदा प्रोजेक्ट','सभी','गेम','वेब डिज़ाइन','सिविल','सभी 7 गेम','App Store में देखें','कार्य अनुभव','संपर्क करें','ऊपर जाएँ','गेम का लोगो','पिछली तस्वीर','अगली तस्वीर','प्रोजेक्ट देखें','अंग्रेज़ी सीवी डाउनलोड करें','गैलरी खोलें','बड़ी तस्वीर देखें','प्रोजेक्ट पर लौटें','खास गेम'],
  hello:'नमस्ते, मैं हूँ',
