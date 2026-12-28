@@ -34,7 +34,23 @@ const studios=[
 ];
 const ext='target="_blank" rel="noopener noreferrer"';
 const i=n=>icons[n], out=i('arrow-up-right');
-const linkGame=n=>games+projects[n].game+'-play/game.html';
+function linkGame(n){
+ const language=lang==='zh-Hans'?'zh':lang==='es'?'es':'en';
+ const url=new URL(projects[n].game+'-play/game.html',games);
+ url.searchParams.set('lang',language);
+ if(projects[n].game==='mistwatch')url.searchParams.set('v','R26');
+ return url.href;
+}
+// Only game identifiers are stored. Never store a nickname, room code or invitation URL.
+function rememberGame(id){
+ try{
+  const key='wj.hub.recent.v1';
+  let list;
+  try{list=JSON.parse(localStorage.getItem(key))}catch{}
+  const previous=Array.isArray(list)?list.filter(s=>typeof s==='string'&&/^(?:[a-z-]+|party:[a-z]+)$/.test(s)&&s!==id):[];
+  localStorage.setItem(key,JSON.stringify([id,...previous].slice(0,3)));
+ }catch{}
+}
 let lang='en-NZ', filter=location.hash==='#games'?1:location.hash==='#web'?2:location.hash==='#civil'?3:0,activeProject=0,slide=0;
 try{const pref=localStorage.getItem('wl.language');if(Object.hasOwn(languages,pref))lang=pref}catch{}
 let t,u;
@@ -209,6 +225,7 @@ page.addEventListener('change',e=>{
  picker.focus({preventScroll:true});
 });
 modal.addEventListener('click',e=>{
+ if(e.target.closest('a.primary')&&projects[activeProject].game)rememberGame(projects[activeProject].game+'-play');
  if(e.target===modal||e.target.closest('.close')){modal.close();return}
  const b=e.target.closest('button');if(!b)return;
  if(b.dataset.move)move(+b.dataset.move);
