@@ -127,7 +127,10 @@ h1 span{color:var(--amber)}
 #cards,.appgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
 .projectButton{display:block;width:100%;text-align:left}
 .thumb{display:grid;position:relative;aspect-ratio:1.54;border-radius:16px;overflow:hidden;background:#1f292b;place-items:center}
-.thumb img{width:100%;height:100%;position:absolute;object-fit:cover;transition:transform .7s var(--curve)}
+/* Extend each preview 2px past its crop to hide edge pixels at fractional zoom. */
+.thumb img,.sitePreview img,.photoStrip img{width:calc(100% + 4px);height:calc(100% + 4px);max-width:none;object-fit:cover}
+.thumb img,.sitePreview img{position:absolute;inset:-2px}
+.thumb img{transition:transform .7s var(--curve)}
 /* Match the CivilDesk screenshot and keep the cards in its grid aligned. */
 #cards:has(.webPreview) .thumb{aspect-ratio:29/18}
 .art1 img{object-fit:contain}
@@ -331,14 +334,15 @@ dialog:has(.zoom){width:min(96%,1600px)}
 
 .showcase{grid-column:1/-1}
 .showcase .projectButton{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;overflow:hidden;border-radius:16px;background:#1b2122}
-.sitePreview{display:block;min-width:0;aspect-ratio:15/7}
-.sitePreview img{width:100%;height:auto}
+.sitePreview{display:block;position:relative;overflow:hidden;min-width:0;aspect-ratio:15/7}
 .siteDescription{display:grid;gap:12px;padding:32px 40px}
 .siteDescription .caption-3{color:var(--amber)}
 .siteDescription .button-sm{display:flex;align-items:center;gap:8px;margin-top:8px}
 .showcase .projectButton:hover .button-sm{color:var(--amber)}
 .siteGallery:not(.zoom) .pan{height:clamp(340px,54svh,540px)}
 .siteGallery:not(.zoom) #large img{height:100%;object-fit:contain}
+/* The original Earthco capture ends in a white scanline. Keep it out of the gallery, too. */
+.siteGallery #large img[src$="/earthco-home.webp"]{height:auto;object-position:center bottom;clip-path:inset(0 0 2px)}
 @media(min-width:1121px) and (max-width:1240px){.sitePreview+.siteDescription{padding:20px 24px}}
 @media(max-width:1120px){
  .siteDescription{padding:24px}
@@ -396,7 +400,7 @@ dialog:has(.zoom){width:min(96%,1600px)}
 }
 
 .photoStrip{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:4px;position:relative;aspect-ratio:2.15;overflow:hidden}
-.photoStrip img{width:100%;height:100%;min-height:0;min-width:0;object-fit:cover}
+.photoStrip img{min-height:0;min-width:0;margin:-2px;clip-path:inset(2px)}
 .photoStrip img:nth-child(2){object-position:59% center}
 .jobPhotos{color:var(--amber);margin-top:8px;min-height:40px;gap:8px}
 .jobPhotos:hover{color:#ffe0ac}
