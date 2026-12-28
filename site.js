@@ -25,7 +25,16 @@ const projects=[
  {type:2,images:[13,14,15],showcase:true},
  {type:3,images:[16,17,18],album:true}
 ];
-const files=['poster','pier','terrain','formation','grading','knock','shop','catalogue','mist','workspace','in-plain-sight','last-line','last-lift','earthco-home','earthco-mobile','earthco-services','allgood-pipework','allgood-mesh','allgood-paving'];
+// Full-size dimensions reserve the gallery space before each image loads.
+const files=[
+ ['poster',860,1290],['pier',1320,743],['terrain',1740,1080],
+ ['formation',1280,720],['grading',720,1280],['knock',960,1440],
+ ['shop',788,855],['catalogue',788,855],['mist',1024,500],
+ ['workspace',1740,1080],['in-plain-sight',960,1440],['last-line',960,1440],
+ ['last-lift',960,1440],['earthco-home',1800,840],['earthco-mobile',780,1808],
+ ['earthco-services',1800,1133],['allgood-pipework',1200,1600],['allgood-mesh',1200,938],
+ ['allgood-paving',1200,1600]
+];
 const employers=[{name:'Earthco Civil',logo:'assets/earthco-wordmark.png'},{name:'Allgood Plumbing'}];
 const studios=[
  ['杭州极智科技有限公司','Hangzhou Jizhi Technology Co., Ltd.'],
@@ -54,7 +63,11 @@ function rememberGame(id){
 let lang='en-NZ', filter=location.hash==='#games'?1:location.hash==='#web'?2:location.hash==='#civil'?3:0,activeProject=0,slide=0;
 try{const pref=localStorage.getItem('wl.language');if(Object.hasOwn(languages,pref))lang=pref}catch{}
 let t,u;
-const image=(n,lazy=true)=>`<img ${lazy?'data-src':'src'}="assets/${files[n]}.webp" alt="${n>=16?t.allgoodAlt[n-16]:n>=13?t.earthcoAlt[n-13]:n===9?t.work[1][2]:n>=10?t.work[n-4][0]:t.alt[n]}" ${lazy?'decoding="async"':''}>`;
+function image(n,lazy=true){
+ const [file,width,height]=files[n];
+ const alt=n>=16?t.allgoodAlt[n-16]:n>=13?t.earthcoAlt[n-13]:n===9?t.work[1][2]:n>=10?t.work[n-4][0]:t.alt[n];
+ return `<img ${lazy?'data-src':'src'}="assets/${file}.webp" width="${width}" height="${height}" alt="${alt}" ${lazy?'decoding="async"':''}>`;
+}
 function languagePicker(id){
  const options=Object.entries(languageNames).map(([key,label])=>
    `<option value="${key}" lang="${key}" ${key===lang?'selected':''}>${label}</option>`
@@ -102,7 +115,7 @@ function projectCards(){
  const p=projects[n];
  if(p.album && !filter)return `<article class="project showcase siteAlbum">
   <button data-project="${n}" class="projectButton" aria-label="${u[22]} · ${t.work[n][0]}">
-   <span class="photoStrip">${p.images.map(index=>`<img data-src="assets/${files[index]}-small.webp" alt="" decoding="async">`).join("")}</span>
+   <span class="photoStrip">${p.images.map(index=>`<img data-src="assets/${files[index][0]}-small.webp" alt="" decoding="async">`).join("")}</span>
    <span class="siteDescription"><span class="caption-3">${t.work[n][1]}</span><span class="heading-4">${t.work[n][0]}</span>
    <span class="body-3">${t.work[n][2]}</span><span class="button-sm">${i("camera")}${u[22]} · ${p.images.length} ${out}</span></span>
   </button></article>`;
