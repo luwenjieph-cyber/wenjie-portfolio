@@ -1,0 +1,110 @@
+header.wrap{position:relative;display:flex;justify-content:space-between;border-bottom:1px solid var(--stroke);gap:16px}
+.arcadeJump{min-height:44px;font-size:15px;line-height:20px;font-weight:650;margin-left:auto}
+.arcadeJump img{width:32px;height:32px}
+.arcadeJump svg,.arcadeJump:hover{color:#bafe84}
+header .lang{margin-left:16px}
+.intro{padding-top:64px}
+.intro h1{font-size:clamp(40px,5.6vw,80px);letter-spacing:-.045em;line-height:1.12;white-space:normal;max-width:100%;margin-block:12px 32px}
+.intro h1:lang(hi),.intro h1:lang(zh){letter-spacing:0;line-height:1.35}
+.browse{display:flex;gap:8px;flex-wrap:wrap}
+.browse button{min-height:44px;border-radius:30px;border:1px solid var(--stroke);padding:8px 16px;font-size:14px;font-weight:600;line-height:20px}
+.browse button:hover{color:var(--amber)}
+.browse button[aria-pressed=true]{color:var(--ink);background:var(--paper)}
+main>.block{padding:48px 0 64px}
+main>.block#apps{padding-top:48px}
+.sectionHead{margin-bottom:24px}
+.sectionHead h2{font-size:30px;line-height:36px;letter-spacing:-.035em}
+.sectionHead a{align-items:center;gap:8px;font-weight:600;color:var(--amber)}
+.app{gap:12px;padding:20px}
+.app img{flex:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+.tile{display:block;width:100%;text-align:left;align-self:start}
+.tile .thumb{aspect-ratio:1.6}
+.tile :is(.cardline,.thumb,.caption-1){width:100%}
+.tile .cardline{gap:12px}
+.tile strong{font-size:20px;line-height:1.4;font-weight:600}
+.tile:hover .cardline{color:var(--amber)}
+.tile:hover img{transform:scale(1.04)}
+.tile[data-id=earthco] img{object-position:top;clip-path:inset(0 0 2px)}
+.tile[data-id=store] img{object-position:top}
+#games .thumb img{object-position:50% 40%}
+#games .tile:first-child{grid-column:span 2;grid-row:span 2}
+#games .tile:first-child .thumb{aspect-ratio:1.31}
+#games .tile:first-child .thumb img{object-position:50% 36%}
+#games .tile strong{letter-spacing:-.015em}
+#games .tile:first-child strong{font-size:24px}
+#games .tile[data-id=pinyin] img{object-position:50% 50%}
+#games .tile[data-id=last-line] img{object-position:50% 52%}
+#games .tile[data-id=lift] img{object-position:50% 28%}
+#games .tile[data-id=watch] img{object-position:50% 45%}
+#games .tile[data-id=sight] img{object-position:50% 52%}
+#games .tile[data-id=knock] img{object-position:50% 45%}
+#games .tile:nth-child(n+4){grid-column:span 3}
+#games .grid{grid-template-columns:repeat(12,minmax(0,1fr))}
+#games .tile:first-child{grid-column:span 6;grid-row:span 2}
+#games .tile:nth-child(2),#games .tile:nth-child(3){grid-column:span 6}
+#games .tile:first-child .thumb{height:clamp(386px,40vw,576px);aspect-ratio:auto}
+#games .tile:nth-child(2) .thumb,#games .tile:nth-child(3) .thumb{height:clamp(140px,calc(20vw - 53px),235px);aspect-ratio:auto}
+#games .tile:nth-child(n+4) .thumb{aspect-ratio:1}
+#games .cardline{margin-top:12px}
+#games .primary{width:fit-content;margin:40px auto 0;display:flex}
+.posts{display:flex;align-items:center;gap:12px;margin-top:24px}
+.detail .copy{align-self:center}
+.detail .copy p{line-height:1.6}
+.detail .copy .primary{margin:auto 0;background:#bafe84}
+.detail:not(.zoom) .pan img{object-fit:contain;max-height:66svh}
+.detail:not(.zoom) .pan{height:100%;max-height:66svh}
+#large img[src*="earthco-home.webp"]{clip-path:inset(0 0 2px)}
+footer{margin-top:32px}
+.bottom{padding-block:24px;margin-top:0}
+.bottom a{min-height:44px}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #games .tile:nth-child(n+4){grid-column:span 6}
+ #games .tile:nth-child(n+4) .thumb{aspect-ratio:1.6}
+ .detail:not(.zoom) .pan img{max-height:44svh}
+ #games .tile:first-child .thumb{height:404px}
+ #games .tile:nth-child(2) .thumb,#games .tile:nth-child(3) .thumb{height:150px}
+}
+@media(max-width:760px){
+ .intro{padding-top:40px}
+ .browse{gap:6px}
+ .browse button{padding:8px 12px}
+ .app{padding:16px}
+ .sectionHead{margin-bottom:20px}
+ .sectionHead h2{font-size:24px;line-height:32px}
+ .sectionHead a{font-size:14px}
+ main>.block,main>.block#apps{padding:32px 0 40px}
+ .arcadeJump{font-size:14px}
+ header .lang{margin-left:0}
+ .grid,#games .grid{gap:24px 16px}
+ .tile .caption-1{display:block}
+ .intro h1{font-size:clamp(36px,9vw,56px)}
+ header.wrap{gap:12px}
+}
+@media(max-width:580px){
+ .grid{grid-template-columns:minmax(0,1fr)}
+ #games .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #games .grid .tile:nth-child(n){grid-column:span 1}
+ #games .grid .tile:first-child{grid-column:1/-1;grid-row:auto}
+ #games .grid .tile:nth-child(n) .thumb{height:auto;aspect-ratio:.84}
+ #games .grid .tile:first-child .thumb{aspect-ratio:1.48}
+ #games .tile strong{font-size:16px}
+ .cardline{gap:4px}
+ .tile .cardline svg,.arcadeJump svg{display:none}
+ .tile .caption-1{font-size:13px;line-height:18px}
+ header .arcadeJump{font-size:13px;line-height:16px}
+ .arcadeJump img{width:28px;height:28px}
+ .bottom{gap:8px}
+}
+@media(max-width:420px){
+ header .arcadeJump img{display:none}
+ header.wrap{gap:8px}
+ .lang{gap:4px}
+}
+@media(max-width:355px){
+ .lang svg:first-child{display:none}
+ .browse button{padding:8px}
+}
+
