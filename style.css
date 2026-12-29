@@ -366,3 +366,45 @@ header .lang,header a{text-shadow:0 2px 8px #041116}
 @media(max-width:370px){.cvChoice .cvPreview{padding-inline:8px 4px}}
 .lang{overflow:hidden}.lang select{appearance:none;-webkit-appearance:none;min-width:0}
 @media(min-width:761px){.cvHero .paper span{bottom:auto;top:100%;background:none;box-shadow:none;padding-block:12px;white-space:nowrap}}
+
+/* Employer wordmarks use their own proportions. */
+.jobHeading{position:relative;display:flex;gap:16px;align-items:center;margin-bottom:4px}
+.employerMark{flex:none;object-fit:contain;height:auto}
+.earthMark{width:132px}
+.plumbingMark{width:72px;background:#fff;border-radius:12px;padding:4px}
+.studioMark{width:108px}
+@media(min-width:1240px){
+ #experience .timeline:has(.employerMark)>h2{max-width:calc(100% - 132px);overflow-wrap:anywhere}
+ .employerMark{position:absolute;right:calc(100% + 32px)}
+ .plumbingMark{right:calc(100% + 62px)}
+ .studioMark{right:calc(100% + 44px)}
+}
+@media(max-width:1239px){
+ .jobHeading{margin-top:8px;gap:16px}
+ .earthMark{width:112px}
+ .studioMark{width:92px}
+ .plumbingMark{width:54px;border-radius:8px}
+}
+@media(max-width:580px){
+ .jobHeading{gap:12px;margin-top:8px;margin-bottom:8px}
+ .jobHeading h3{font-size:20px;line-height:1.35}
+ .earthMark{width:94px}
+ .studioMark{width:80px}
+ .plumbingMark{width:48px}
+}
+@media(max-width:360px){.earthMark{width:80px}.jobHeading h3{font-size:18px}}
+
+.jizhiMark{width:64px;border-radius:10px}
+@media(min-width:1240px){.jizhiMark{right:calc(100% + 66px)}}
+@media(max-width:1239px){.jizhiMark{width:54px;border-radius:8px}}
+@media(max-width:580px){.jizhiMark{width:48px}}
+
+.studioGameMark{display:flex;flex:none;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:108px;color:var(--dim)}
+.studioGameMark img{display:block;width:100%;height:auto}
+.studioGameMark span{display:inline-flex;align-items:center;justify-content:center;gap:4px;font-size:12px;line-height:16px;text-align:center}
+.studioGameMark span svg{width:12px;height:12px}
+.studioGameMark:hover{color:var(--amber)}
+@media(min-width:1240px){.studioGameMark{position:absolute;right:calc(100% + 44px)}}
+@media(max-width:1239px){.studioGameMark{width:92px}}
+@media(max-width:580px){.studioGameMark{width:80px}}
+@media(max-width:360px){.studioGameMark{width:72px}.studioGameMark span svg{display:none}}

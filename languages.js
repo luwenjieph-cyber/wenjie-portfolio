@@ -28,8 +28,8 @@ const languages = {
  apps:'Apps on the App Store', appText:['Site inspections and photo records','Jobs, quotes and invoices','Photo sorting by swipe','Rent records and reminders','A local Windows desktop on iPhone','Payroll checks for small teams'],
  creativeHeading:"Game development & art",
  creativeJobs:[
-  ["Nov 2023 – Jul 2024","Project Art Director"],
-  ["Jul 2023 – Nov 2023","Technical Art Intern · UI/UX Development & CG Animation"],
+  ["","Project Art Director"],
+  ["","Technical Art Intern · UI/UX Development & CG Animation"],
   ["Aug 2021 – Dec 2022","Game Design and Development Engineer"]
  ],
  jobs:[
@@ -67,8 +67,8 @@ const languages = {
  apps:'已在 App Store 上架',appText:['现场检查和照片记录','管理工单、报价和发票','滑动整理照片','租金记录和提醒','用 iPhone 操作局域网内的 Windows 电脑','小团队工资复核'],
  creativeHeading:"游戏开发与美术",
  creativeJobs:[
-  ["2023 年 11 月至 2024 年 7 月","项目美术总监"],
-  ["2023 年 7 月至 2023 年 11 月","UI/UX 开发与 CG 动画美术工程师（实习）"],
+  ["","项目美术总监"],
+  ["","UI/UX 开发与 CG 动画美术工程师（实习）"],
   ["2021 年 8 月至 2022 年 12 月","游戏设计与开发工程师"]
  ],
  jobs:[
@@ -106,8 +106,8 @@ const languages = {
  apps:'Kei te App Store',appText:['Ngā tirotiro me ngā whakaahua','Ngā mahi, ngā utu tāpae me ngā nama','Kōmakahia ngā whakaahua mā te swipe','Ngā rēkoata rēti me ngā whakamaumahara','Whakahaerehia a Windows mā te iPhone i te whatunga paetata','Arotake utu kaimahi mō ngā rōpū iti'],
  creativeHeading:"Te whakawhanake kēmu me te toi",
  creativeJobs:[
-  ["Whiringa-ā-rangi 2023 – Hōngongoi 2024","Kaiwhakahaere toi mō te kaupapa"],
-  ["Hōngongoi 2023 – Whiringa-ā-rangi 2023","Ākonga toi hangarau · Te whanaketanga UI/UX me te hākoritanga rorohiko"],
+  ["","Kaiwhakahaere toi mō te kaupapa"],
+  ["","Ākonga toi hangarau · Te whanaketanga UI/UX me te hākoritanga rorohiko"],
   ["Here-turi-kōkā 2021 – Hakihea 2022","Kaipūkaha hoahoa me te whakawhanake kēmu"]
  ],
  jobs:[
@@ -145,8 +145,8 @@ const languages = {
  apps:'En el App Store',appText:['Inspecciones y fotos de obra','Trabajos, presupuestos y facturas','Organiza fotos con un gesto','Registro de alquileres y recordatorios','Acceso a Windows desde el iPhone por red local','Revisión de nóminas para pequeños equipos'],
  creativeHeading:"Desarrollo de videojuegos y arte",
  creativeJobs:[
-  ["Noviembre de 2023 – julio de 2024","Director de arte del proyecto"],
-  ["Julio de 2023 – noviembre de 2023","Artista técnico en prácticas · Desarrollo de UI/UX y animación por ordenador"],
+  ["","Director de arte del proyecto"],
+  ["","Artista técnico en prácticas · Desarrollo de UI/UX y animación por ordenador"],
   ["Agosto de 2021 – diciembre de 2022","Ingeniero de diseño y desarrollo de videojuegos"]
  ],
  jobs:[
@@ -184,8 +184,8 @@ const languages = {
  apps:'App Store पर उपलब्ध',appText:['साइट निरीक्षण और फ़ोटो रिकॉर्ड','काम, लागत प्रस्ताव और बिल','स्वाइप करके फ़ोटो छाँटें','किराये का रिकॉर्ड और रिमाइंडर','स्थानीय नेटवर्क पर iPhone से Windows चलाएँ','छोटी टीमों के वेतन की जाँच'],
  creativeHeading:"गेम विकास और कला",
  creativeJobs:[
-  ["नवंबर 2023 – जुलाई 2024","परियोजना कला निर्देशक"],
-  ["जुलाई 2023 – नवंबर 2023","तकनीकी कला इंटर्न · UI/UX विकास और कंप्यूटर एनीमेशन"],
+  ["","परियोजना कला निर्देशक"],
+  ["","तकनीकी कला इंटर्न · UI/UX विकास और कंप्यूटर एनीमेशन"],
   ["अगस्त 2021 – दिसंबर 2022","गेम डिज़ाइन और विकास इंजीनियर"]
  ],
  jobs:[

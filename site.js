@@ -5,8 +5,6 @@ const local=location.protocol==='file:';
 const languageNames={'en-NZ':'English (NZ)','zh-Hans':'简体中文',mi:'Te reo Māori',es:'Español',hi:'हिन्दी'};
 const code={'en-NZ':'EN','zh-Hans':'中文',mi:'MI',es:'ES',hi:'HI'};
 const email='ljj781325@gmail.com';
-const storeURL='https://apps.apple.com/nz/developer/wenjie-lu/id6812905914';
-const apps=[['Site QA Log','sitelog',6815504776],['TradeDesk','tradedesk',6818493842],['SwipePhoto','swipephoto',6812905912],['RentDesk','rentdesk',6819689509],['LanDesk','landesk',6818502052],['PayrollDesk','payrolldesk',6818493951]];
 const jobs=['Earthco Civil','Allgood Plumbing'];
 const studios=[
  ['杭州极智科技有限公司','Hangzhou Jizhi Technology Co., Ltd.'],
@@ -49,7 +47,7 @@ const cvTitles={
  es:['CV de ingeniería','CV de juegos y web','Ver'],
  hi:['सिविल सीवी','गेम और वेब सीवी','देखें']
 };
-const cvFiles=['Wenjie-Lu-Civil-CV.pdf?v=1','Wenjie-Lu-CV.pdf?v=4'];
+const cvFiles=['Wenjie-Lu-Civil-CV.pdf?v=1','Wenjie-Lu-CV.pdf?v=5'];
 function cvLinks(){
  return `<div class="cvLinks">${cvFiles.map((url,index)=>`<div class="cvChoice">
  <a class="cvPreview" href="${url}" ${ext} aria-label="${cvTitles[lang][2]} · ${cvTitles[lang][index]}">${cvTitles[lang][index]} ${out}</a>
@@ -79,18 +77,16 @@ function cvPage(){
  <p class="profileLocation">${i('map-pin')} ${t.area}</p>
  <p class="introNote">${l.intro}</p>
  ${cvLinks()}<div class="actions"><a class="textlink button-md" href="mailto:${email}">${i('envelope-simple')} ${email}</a></div></div>
- <a class="paper" href="Wenjie-Lu-CV.pdf?v=4" ${ext} aria-label="${cvTitles[lang][1]}"><img src="assets/cv-page.png?v=qr1" width="1012" height="1432" alt=""><span class="button-sm">${cvTitles[lang][1]} ${out}</span></a>
+ <a class="paper" href="Wenjie-Lu-CV.pdf?v=5" ${ext} aria-label="${cvTitles[lang][1]}"><img src="assets/cv-page.png?v=qr2" width="1012" height="1432" alt=""><span class="button-sm">${cvTitles[lang][1]} ${out}</span></a>
  </div></section>
  <section class="wrap block" id="experience"><div class="timeline employers"><h2 class="heading-3">${u[14]}</h2><div>
- ${t.jobs.map(([date,title,desc],n)=>`<article><small class="caption-3">${date}</small><h3 class="heading-5">${jobs[n]}</h3><p class="body-1">${n===1?({'en-NZ':'Civil Site Assistant','zh-Hans':'土木施工现场助理',mi:'Kaiāwhina ā-papa',es:'Asistente de obra',hi:'साइट सहायक'})[lang]:title}</p><p class="body-3">${desc}</p></article>`).join('')}</div></div>
- <div class="timeline ruled creative"><h2 class="heading-3">${t.creativeHeading}</h2><div>${t.creativeJobs.map(([date,title],n)=>`<article><small class="caption-3">${date}</small><h3 class="heading-5" lang="${lang==='zh-Hans'?lang:'en'}">${studios[n][lang==='zh-Hans'?0:1]}</h3><p class="body-1">${title}</p></article>`).join('')}</div></div>
+ ${t.jobs.map(([date,title,desc],n)=>`<article><small class="caption-3">${date}</small><div class="jobHeading"><img class="employerMark ${n?'plumbingMark':'earthMark'}" src="assets/${n?'allgood-wordmark.webp':'earthco-wordmark.png'}" alt="" width="${n?320:500}" height="${n?293:112}"><h3 class="heading-5">${jobs[n]}</h3></div><p class="body-1">${n===1?({'en-NZ':'Civil Site Assistant','zh-Hans':'土木施工现场助理',mi:'Kaiāwhina ā-papa',es:'Asistente de obra',hi:'साइट सहायक'})[lang]:title}</p><p class="body-3">${desc}</p></article>`).join('')}</div></div>
+ <div class="timeline ruled creative"><h2 class="heading-3">${t.creativeHeading}</h2><div>${t.creativeJobs.map(([date,title],n)=>`<article>${date?`<small class="caption-3">${date}</small>`:""}<div class="jobHeading">${n===0?'<img class="employerMark jizhiMark" src="assets/jizhi.png" alt="" width="200" height="200">':n===1?'<img class="employerMark studioMark" src="assets/mihoyo.png" alt="" width="356" height="124">':`<a class="studioGameMark" href="https://bns.qq.com/" ${ext} aria-label="Blade &amp; Soul · ${u[17]}"><img src="assets/blade-and-soul.png" width="183" height="85" alt="剑灵 · Blade &amp; Soul"><span>${u[17]} ${out}</span></a>`}<h3 class="heading-5" lang="${lang==='zh-Hans'?lang:'en'}">${studios[n][lang==='zh-Hans'?0:1]}</h3></div><p class="body-1">${title}</p></article>`).join('')}</div></div>
  <div class="timeline ruled"><h2 class="heading-3">${l.skills}</h2><div><p class="body-1">${l.skillsText}</p><p class="body-3">${l.languages}</p></div></div>
  </section>
  <section class="wrap block ruled" id="work"><div class="sectionHead"><h2 class="heading-2">${l.projects}</h2></div>
  <div id="web" class="pair">${project(9)}${project(4)}</div>
- <div id="apps"><div class="sectionHead"><h3 class="heading-3">${t.apps}</h3><a class="textlink button-sm" href="${storeURL}" ${ext}>App Store ${out}</a></div>
- <div class="appgrid">${apps.map(([name,asset,id],n)=>`<a class="app" href="https://apps.apple.com/nz/app/id${id}" ${ext} title="${u[13]}">
- <img alt="" loading="lazy" src="assets/${asset}.webp" width="64" height="64"><span><strong class="heading-6">${name}</strong><span class="body-6">${t.appText[n]}</span></span>${out}</a>`).join('')}</div></div></section>`;
+ </section>`;
 }
 function siteCard(n){
  const company=n?'allgood':'earthco',asset=n?'allgood-pipework':'formation';
@@ -176,6 +172,7 @@ document.addEventListener('keydown',e=>{
  if(modal.open&&['ArrowLeft','ArrowRight'].includes(e.key))move(e.key==='ArrowLeft'?-1:1)
 });
 function legacy(){
+ if(!civil&&location.hash==='#apps'){location.replace('program.html'+location.search+'#apps');return}
  if(!civil&&location.hash==='#civil'){location.replace('civil.html'+location.search);return}
  if(!civil&&['#games','#about','#cv'].includes(location.hash))window.scrollTo({top:0,behavior:'instant'});
 }
