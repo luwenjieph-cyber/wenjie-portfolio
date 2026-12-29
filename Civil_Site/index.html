@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101415">
+<title>Civil site photos | Wenjie Lu</title>
+<meta name="description" content="Wenjie Lu’s site photographs of earthworks, road work, pipework and reinstatement in Auckland.">
+<meta property="og:title" content="Civil site photos | Wenjie Lu">
+<meta property="og:image" content="https://luwenjieph-cyber.github.io/wenjie-portfolio/assets/site-wide.webp">
+<link rel="icon" href="../assets/w-dark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/Civil_Site/">
+<link rel="stylesheet" href="album.css?v=1">
+<script defer src="../icons.js"></script>
+<script defer src="pictures.js?v=1"></script>
+<script defer src="album.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#photos" id="skip">Skip to photos</a>
+<header>
+ <a class="home" href="https://luwenjieph-cyber.github.io/wenjie-home/"><img alt="" src="../assets/w-dark.svg" width="32" height="32"><span>Home</span></a>
+ <label class="lang"><select id="language" aria-label="Language"><option value="en-NZ">English</option><option value="zh-Hans">简体中文</option><option value="mi">Te reo Māori</option><option value="es">Español</option><option value="hi">हिन्दी</option></select></label>
+</header>
+<main>
+ <a href="../civil.html" class="back" id="civil">← Civil Engineering</a>
+ <div class="lead"><h1>Site photos</h1><output aria-live="polite" id="count"></output></div>
+ <div class="searchBar">
+  <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="M15 15L21 21"/></svg>
+   <input id="query" type="search" autocomplete="off" maxlength="90" placeholder="Search photos" aria-label="Search photos">
+  </label>
+  <label class="company"><select id="company" aria-label="Company"><option value="">All companies</option><option value="earthco">Earthco Civil</option><option value="allgood">Allgood Plumbing</option></select></label>
+ </div>
+ <div class="filterRow">
+  <div id="categories" role="group"></div>
+  <button id="share" type="button">Copy link</button>
+ </div>
+ <div class="message" aria-live="polite" id="notice"></div>
+ <div id="photos" tabindex="-1"></div>
+ <section id="empty" hidden><p></p><button id="reset" type="button">Reset</button></section>
+ <noscript>Enable JavaScript to search these photos. <a href="../civil.html">Civil Engineering</a></noscript>
+</main>
+<footer><a class="home" href="https://luwenjieph-cyber.github.io/wenjie-home/"><img src="../assets/w-dark.svg" alt="" width="24" height="24"><span>Home</span></a><span>© Wenjie Lu</span><a id="up" href="#top">Back to top</a></footer>
+<dialog aria-labelledby="caption">
+ <div class="viewer">
+ <div class="photoBar"><span id="position" aria-live="polite"></span><div><button id="photoShare"></button><button id="zoom"></button><button id="close"></button></div></div>
+ <div class="stage"><div class="pan"><img id="full" alt=""></div>
+  <button id="prev"></button><button id="next"></button>
+ </div>
+ <div class="captionRow"><div><p id="meta"></p><h2 id="caption"></h2></div><span id="status" aria-live="polite"></span></div>
+ </div>
+</dialog>
+</body></html>
