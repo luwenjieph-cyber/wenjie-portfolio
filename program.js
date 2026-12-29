@@ -35,29 +35,58 @@ function card(id){
  <span class="thumb"><img loading="lazy" decoding="async" src="${img(asset,true)}" alt=""></span>
  <span class="cardline"><strong>${name}</strong>${out}</span><span class="caption-1">${id in web?intro:role}</span></button>`;
 }
+const statement={
+ 'en-NZ':['Web & iOS Developer','I build apps, websites and games in Auckland, New Zealand.'],
+ 'zh-Hans':['网站与 iOS 开发者','我在新西兰奥克兰开发应用、网站和游戏。'],
+ 'mi':['Kaiwhanake tukutuku me iOS','Ka hanga au i ngā taupānga, paetukutuku me ngā kēmu ki Tāmaki Makaurau, Aotearoa.'],
+ es:['Desarrollador web y de iOS','Desarrollo aplicaciones, sitios web y juegos en Auckland, Nueva Zelanda.'],
+ hi:['वेब और iOS डेवलपर','मैं ऑकलैंड, न्यूज़ीलैंड में ऐप, वेबसाइट और गेम बनाता हूँ।']
+};
+const email='ljj781325@gmail.com';
 function render(){
  t=languages[lang];u=t.ui;l=words[lang];
  document.documentElement.lang=lang;document.title=l[1]+' | Wenjie Lu';
  const homeLink=`<a class="homeLink" href="${home()}"><img alt="" width="32" height="32" src="assets/w-dark.svg">${l[0]}</a>`;
+ const links=['#apps','#work','index.html'+(local?'?lang='+lang:'')+'#experience','#contact'];
+ const roles=[t.identity[0],t.identity[1],statement[lang][0]];
+ const cv=`<a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=5" download title="${u[21]}" aria-label="${u[21]}">${u[4]}${icons['download-simple']}</a>`;
  page.innerHTML=`<a class="skip" href="#main">${u[0]}</a>
- <header id="top" class="wrap">${homeLink}<a class="arcadeJump" href="${arcade()}"><img alt="" src="assets/arcade.webp" width="32" height="32">${t.arcade} ${out}</a>
- <label class="lang title-4">${icons.globe} ${code[lang]} ${icons['caret-down']}<select id="language" aria-label="${u[1]}">${Object.entries(languageNames).map(([k,v])=>`<option value="${k}" lang="${k}" ${k===lang?'selected':''}>${v}</option>`).join('')}</select></label></header>
- <main id="main" class="wrap">
- <section class="intro"><div class="eyebrow caption-3">Wenjie Lu</div>
- <h1 class="heading-1">${l[1]}<span>.</span></h1>
- <div class="browse" role="group" aria-label="${u[7]}">${order.map((key,n)=>`<button type="button" data-show="${key}">${[u[8],t.nav[0],u[10],u[9]][n]}</button>`).join('')}</div></section>
+ <div id="top">
+ <header class="wrap">
+ <a class="arcadeLink arcadeJump" href="${arcade()}"><img alt="" class="arcadeIcon" src="assets/arcade.webp" width="46" height="46">${t.arcade} ${out}</a>
+ <nav id="nav"><a class="title-4 navHome" href="${home()}">${l[0]}</a>${t.nav.map((v,n)=>`<a class="title-4" href="${links[n]}">${v}</a>`).join('')}</nav>
+ <div class="tools"><label class="lang title-4">${icons.globe} ${code[lang]} ${icons['caret-down']}<select id="language" aria-label="${u[1]}">${Object.entries(languageNames).map(([k,v])=>`<option value="${k}" lang="${k}" ${k===lang?'selected':''}>${v}</option>`).join('')}</select></label>
+ ${cv}<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${icons.list}${icons.x}</button></div>
+ </header>
+ <main id="main">
+ <section class="hero"><div class="wrap heroInner"><div class="lead">
+ <div class="eyebrow caption-3">${t.hello}</div><h1 class="heading-1">Wenjie Lu<span>.</span></h1>
+ <ul class="identity title-2" role="list">${roles.map(role=>`<li>${role}</li>`).join('')}</ul>
+ <p class="introNote">${statement[lang][1]}</p>
+ <div class="actions"><a class="primary button-md" href="#work">${u[5]} ${icons['arrow-down']}</a>
+ <a class="textlink button-md" href="mailto:${email}">${icons['envelope-simple']} ${email} ${out}</a></div>
+ </div></div></section>
+ <div class="wrap" id="catalogue">
+ <section id="work" class="intro"><div class="sectionHead"><h2 class="heading-2">${l[1]}</h2>
+ <div class="browse" role="group" aria-label="${u[7]}">${order.map((key,n)=>`<button type="button" data-show="${key}">${[u[8],t.nav[0],u[10],u[9]][n]}</button>`).join('')}</div></div></section>
+
  <section class="block" id="apps">
  <div class="sectionHead"><h2 class="heading-2">${l[2]}</h2><a href="https://apps.apple.com/nz/developer/wenjie-lu/id6812905914" ${ext}>App Store ${out}</a></div>
  <div class="appgrid">${apps.map(([name,asset,id],n)=>`<a class="app" href="https://apps.apple.com/nz/app/id${id}" ${ext} title="${u[13]}"><img src="assets/${asset}.webp" width="56" height="56" alt=""><span><strong class="heading-6">${name}</strong><span class="body-6">${t.appText[n]}</span></span>${out}</a>`).join('')}</div></section>
  <section class="block ruled" id="web"><div class="sectionHead"><h2 class="heading-2">${l[3]}</h2></div><div class="grid">${Object.keys(web).map(card).join('')}</div></section>
  <section class="block ruled" id="games"><div class="sectionHead"><h2 class="heading-2">${l[4]}</h2></div><div class="grid">${Object.keys(games).map(card).join('')}</div><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade} ${out}</a></section>
- </main><footer><div class="wrap bottom body-6">${homeLink}<span>© Wenjie Lu</span><a href="#top">${u[16]}${icons['arrow-up']}</a></div></footer>`;
+ </div></main><footer id="contact"><div class="wrap">
+ <div class="sectionHead"><h2 class="heading-2">${u[15]}</h2>${cv}</div>
+ <div class="contact"><a href="mailto:${email}">${icons['envelope-simple']}${email}</a><span>${icons['map-pin']}${t.area}</span></div>
+ <div class="bottom body-6 ruled">${homeLink}<span>© Wenjie Lu</span><a href="#top">${u[16]}${icons['arrow-up']}</a></div></div></footer></div>`;
  setView(filter);
+ portfolioReel.mount();
 }
 function setView(key){
  filter=key;
  for(const name of order.slice(1)) $('#'+name).hidden=filter!=='all'&&name!==filter;
  for(const b of document.querySelectorAll('[data-show]'))b.setAttribute('aria-pressed',String(b.dataset.show===filter));
+ refreshFades();
 }
 function openProject(zoom=false){
  const [title,role,short,desc,caution]=project(active);
@@ -96,5 +125,71 @@ modal.onclick=e=>{
 };
 modal.onclose=()=>modal.innerHTML='';
 modal.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}};
-render();
+function menu(open){
+ const button=$('.menu');
+ $('#top').classList.toggle('expanded',open);
+ button.setAttribute('aria-expanded',String(open));
+ button.setAttribute('aria-label',open?u[3]:u[2]);
+ $('main').inert=open;$('footer').inert=open;
+ if(open)$('#nav a').focus({preventScroll:true});
+}
+page.addEventListener('click',e=>{
+ const link=e.target.closest('a,button');if(!link)return;
+ if(link.matches('.menu')){menu(!$('.expanded'));return}
+ if($('.expanded'))menu(false);
+ const hash=link.getAttribute('href');
+ if(hash==='#apps'||hash==='#work')setView('all');
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('.expanded')){menu(false);$('.menu').focus()}});
+matchMedia('(max-width:760px)').addEventListener('change',()=>menu(false));
 
+// Opacity follows the distance travelled through the viewport edge in either direction.
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let fadeFrame=0;
+const inRange=new Set();
+const fadeObserver=new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting,boundingClientRect} of entries){
+   if(isIntersecting)inRange.add(target);
+   else inRange.delete(target);
+ }
+ scheduleFades();
+},{rootMargin:'200px 0px'});
+function refreshFades(){
+ fadeObserver.disconnect();inRange.clear();
+ const fadeItems=Array.from(page.querySelectorAll(
+   '.lead,.sectionHead,.app,.tile,.contact,#games .primary'
+ ));
+ if(reduceMotion.matches){
+   fadeItems.forEach(el=>el.classList.remove('scrollFade'));
+   return;
+ }
+ for(const el of fadeItems){el.classList.add('scrollFade');fadeObserver.observe(el)}
+}
+function scheduleFades(){
+ if(!fadeFrame&&!reduceMotion.matches)fadeFrame=requestAnimationFrame(paintFades);
+}
+function paintFades(){
+ fadeFrame=0;
+ if(reduceMotion.matches)return;
+ const h=innerHeight;
+ const fadeItems=Array.from(inRange);
+ const amounts=fadeItems.map(el=>{
+   const box=el.getBoundingClientRect();
+   const band=Math.min(144,h*.16,Math.max(56,box.height*.7));
+   const distance=Math.min(h-box.top,box.bottom);
+   const x=Math.min(1,Math.max(0,distance/band));
+   return (x*x*(3-2*x)).toFixed(3);
+ });
+ fadeItems.forEach((el,n)=>{
+   if(el.style.getPropertyValue('--visibility')!==amounts[n]){
+     el.style.setProperty('--visibility',amounts[n]);
+   }
+ });
+}
+window.addEventListener('scroll',scheduleFades,{passive:true});
+window.addEventListener('resize',scheduleFades);
+window.addEventListener('pageshow',scheduleFades);
+reduceMotion.addEventListener('change',refreshFades);
+if('ResizeObserver' in window)new ResizeObserver(scheduleFades).observe(page);
+
+render();
