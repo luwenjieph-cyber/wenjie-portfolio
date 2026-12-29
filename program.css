@@ -206,3 +206,66 @@ header nav a{white-space:nowrap}
 }
 @media print{.rainCanvas,.heroMedia{display:none}}
 
+
+/* Program carries the same primary HOME link as the arcade. */
+.programBrand{display:flex;align-items:center;gap:22px;justify-self:start;min-width:0}
+.programBrand .homeLink{gap:8px;font-size:clamp(24px,2.1vw,34px);line-height:1.1;letter-spacing:-.035em;font-weight:700}
+.programBrand .homeLink:lang(en){text-transform:uppercase}
+.programBrand .homeLink:lang(zh){letter-spacing:0;font-size:clamp(22px,1.85vw,30px)}
+.programBrand .homeLink img{width:1.25em;height:1.25em}
+.programBrand .homeLink svg{width:.76em;height:.76em;color:#bafe84}
+.programBrand .arcadeLink{gap:8px;white-space:nowrap;font-size:16px;font-weight:650}
+.programBrand .arcadeLink img.arcadeIcon{width:30px!important;height:30px!important}
+.programBrand .arcadeLink svg{display:none}
+@media(min-width:761px){
+ header.wrap{grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr);column-gap:16px}
+ .navHome{display:none}
+}
+@media(min-width:761px) and (max-width:1310px){
+ header.wrap{grid-template-columns:auto 1fr auto}
+ .programBrand{gap:14px}
+ .programBrand .homeLink{font-size:24px;gap:6px}
+ .programBrand .arcadeLink{font-size:14px;gap:6px}
+ .programBrand .arcadeLink img.arcadeIcon{width:26px!important;height:26px!important}
+ header nav{gap:16px}
+}
+@media(min-width:761px) and (max-width:1040px){
+ header.wrap{width:95%;column-gap:8px}
+ .programBrand .homeLink,.programBrand .homeLink:lang(zh){font-size:20px;gap:4px}
+ .programBrand .arcadeLink{font-size:13px}
+ .programBrand .arcadeLink img.arcadeIcon{width:24px!important;height:24px!important}
+ .programBrand{gap:12px}
+ header nav{gap:10px}
+}
+@media(min-width:761px) and (max-width:890px){
+ .programBrand .arcadeLink img.arcadeIcon{display:none}
+ header .cv{padding-inline:8px}
+}
+@media(max-width:760px){
+ .programBrand{gap:16px}
+ .programBrand .homeLink,.programBrand .homeLink:lang(zh){font-size:22px;gap:4px}
+ .programBrand .arcadeLink{font-size:14px;gap:6px}
+ .programBrand .arcadeLink img.arcadeIcon{width:26px!important;height:26px!important}
+ #top.expanded .programBrand{display:none}
+ .tools .cv{display:none}
+ .expanded .tools .cv{display:inline-flex}
+}
+@media(max-width:540px){
+ header.wrap{gap:8px}
+ .programBrand{gap:12px}
+ .programBrand .homeLink,.programBrand .homeLink:lang(zh){font-size:19px;gap:4px}
+ .programBrand .arcadeLink{font-size:13px;gap:5px;white-space:normal;line-height:1.25;text-wrap:balance}
+ .programBrand .arcadeLink img.arcadeIcon{width:23px!important;height:23px!important}
+ header .tools{gap:10px;flex:none}
+}
+@media(max-width:410px){
+ header.wrap{width:calc(100% - 32px)}
+ .programBrand{gap:10px}
+ header .lang{gap:4px}
+ .programBrand .homeLink,.programBrand .homeLink:lang(zh){font-size:18px}
+}
+@media(max-width:370px){
+ header .lang svg:first-child{display:none}
+ .programBrand .arcadeLink img.arcadeIcon{display:none}
+}
+

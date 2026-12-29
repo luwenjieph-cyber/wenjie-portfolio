@@ -53,7 +53,8 @@ function render(){
  page.innerHTML=`<a class="skip" href="#main">${u[0]}</a>
  <div id="top">
  <header class="wrap">
- <a class="arcadeLink arcadeJump" href="${arcade()}"><img alt="" class="arcadeIcon" src="assets/arcade.webp" width="46" height="46">${t.arcade} ${out}</a>
+ <div class="programBrand"><a class="homeLink" href="${home()}"><img alt="" width="40" height="40" src="assets/w-dark.svg">${l[0]} ${out}</a>
+ <a class="arcadeLink arcadeJump" href="${arcade()}"><img alt="" class="arcadeIcon" src="assets/arcade.webp" width="46" height="46">${t.arcade} ${out}</a></div>
  <nav id="nav"><a class="title-4 navHome" href="${home()}">${l[0]}</a>${t.nav.map((v,n)=>`<a class="title-4" href="${links[n]}">${v}</a>`).join('')}</nav>
  <div class="tools"><label class="lang title-4">${icons.globe} ${code[lang]} ${icons['caret-down']}<select id="language" aria-label="${u[1]}">${Object.entries(languageNames).map(([k,v])=>`<option value="${k}" lang="${k}" ${k===lang?'selected':''}>${v}</option>`).join('')}</select></label>
  ${cv}<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${icons.list}${icons.x}</button></div>
