@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff9ef">
+<title>Cat Café • iPhone support</title>
+<link rel="icon" href="icon.png">
+<script>
+const requested=new URLSearchParams(location.search).get("lang")||navigator.language.slice(0,2);
+const lang=['en','es','zh'].includes(requested)?requested:'en';
+document.documentElement.lang=lang==='zh'?'zh-Hans':lang;
+</script>
+<style>
+*{box-sizing:border-box}html{color:#372b26;background:#fff9ef;font:16px/1.65 system-ui,"Microsoft YaHei UI",sans-serif}article{display:none;margin:0 auto;padding:30px 22px 42px;max-width:790px}html:lang(en) #en,html:lang(zh) #zh,html:lang(es) #es{display:block}
+a{color:#0f6554;font-weight:650;text-underline-offset:4px}header,.brand,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:14px}header{justify-content:space-between;padding-bottom:24px;border-bottom:1px solid #e0d4c5}.brand{font-size:1.55rem;letter-spacing:-.03em;text-decoration:none;color:inherit;font-weight:800}img{border-radius:15px}nav{gap:4px}nav a{font-size:.89rem;display:flex;align-items:center;padding:0 12px;min-height:44px;border-radius:12px;text-decoration:none}nav a[aria-current]{background:#e3efe5}nav a:hover,summary:hover{color:#964719}h1{font-size:clamp(1.95rem,5vw,3rem);margin:2.1rem 0 .4rem;letter-spacing:-.035em;line-height:1.24}h2,summary{font-size:1.1rem;line-height:1.4;font-weight:720}p{margin:.65rem 0 0;color:#54463d}.lead{font-size:1.14rem;color:#116353;margin-bottom:2rem}section{margin:1.7rem 0}section h2{margin:0}details{border-bottom:1px solid #e5d6c3}summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:18px 0}summary::-webkit-details-marker{display:none}summary::after{content:'+';color:#116353;font-size:1.5rem}details[open] summary::after{content:'−'}details p{margin:0 20px 20px 0}.help{background:#ffebce;padding:20px 23px;border-radius:20px}.help a{display:inline-block;margin-top:12px}footer{font-size:.88rem;color:#675648}time{margin-left:auto}
+</style></head>
+<body>
+<article lang="en" id="en">
+<header><a class="brand" href="./?lang=en"><img src="./icon.png" alt="" width="58" height="58">Cat Café</a>
+<nav aria-label="Language"><a href="?lang=en" lang="en" aria-current="page">English</a><a href="?lang=zh" lang="zh" >简体中文</a><a href="?lang=es" lang="es" >Español</a></nav></header>
+<main>
+<h1>iPhone support</h1>
+<p class="lead">A little black cat, a seaside café and a timer for taking breaks.</p>
+<details open><summary>Where do I start?</summary><p>Tap your companion in Home, choose a focus time or open Café. For the first drink pick berries and milk, then mix, choose the requested sweetness and serve.</p></details>
+<details ><summary>How do I put Chestnut on my Home Screen?</summary><p>Touch and hold a blank area on your Home Screen, choose Edit and add the Cat Café widget. Its scene changes with the time of day. Tap it to visit Chestnut.</p></details>
+<details ><summary>Why is the timer missing from my Lock Screen?</summary><p>Start a focus round in the app. Check Focus Live Activity in Cat Café settings and allow Live Activities for Cat Café in iPhone Settings. The timer works in the app without this permission. Only supported models show the Dynamic Island.</p></details>
+<details ><summary>Where are my coins and keepsakes?</summary><p>Finish a focus session to collect the whole reward. Early cancellation pays no coins. Each adopted pet has its own treasures, so check which pet is at home. The iPhone save is separate from Android and Windows.</p></details>
+<details ><summary>What if I don’t get a postcard?</summary><p>Each one-minute trip has a chance to bring back a card. This starts at 30% and rises by 10 percentage points after each miss. There is no fee. Walks on the illustrated map bring back treasures instead.</p></details>
+<section class="help"><h2>Contact Wenjie</h2><p>For help, send your iPhone model, iOS version and the step where you got stuck. Leave out passwords and personal information.</p><a href="../program.html?lang=en-NZ#contact">See developer contact details ↗</a></section>
+</main>
+<footer><span>© 2026 Wenjie Lu</span><a href="./privacy.html?lang=en">Privacy</a></footer>
+</article>
+<article lang="zh-Hans" id="zh">
+<header><a class="brand" href="./?lang=zh"><img src="./icon.png" alt="" width="58" height="58">猫咖</a>
+<nav aria-label="语言"><a href="?lang=en" lang="en" >English</a><a href="?lang=zh" lang="zh" aria-current="page">简体中文</a><a href="?lang=es" lang="es" >Español</a></nav></header>
+<main>
+<h1>iPhone 使用帮助</h1>
+<p class="lead">陪栗团专注一会儿，再到海边小店招待客人。</p>
+<details open><summary>第一次打开怎么玩？</summary><p>在小窝里点宠物摸摸头，也可以开始专注或进入小店。第一单是草莓牛奶，选草莓和鲜奶，开始调制，再按客人的要求选甜度、出杯。</p></details>
+<details ><summary>怎样让栗团出现在主屏幕上？</summary><p>按住主屏幕空白处，进入「编辑」，添加「猫咖」小组件。画面会随时间变化，轻点即可进入对应场景。</p></details>
+<details ><summary>为什么锁屏没有显示计时？</summary><p>先在小窝开始专注。检查猫咖设置里的「专注实况」和 iPhone 系统设置里猫咖的「实时活动」。关闭后应用内仍能正常计时。灵动岛仅在支持的机型上显示。</p></details>
+<details ><summary>金币和宝贝存在哪里？</summary><p>完成一轮专注后统一发放金币，提前结束没有本轮奖励。每只宠物都有自己的宝贝抽屉，换回原来的伙伴即可查看。iPhone 与安卓、Windows 的存档彼此独立。</p></details>
+<details ><summary>城市旅行怎么没带回明信片？</summary><p>一次旅行持续一分钟。第一次获得明信片的概率是 30%，没有带回时下次提高 10 个百分点。手绘地图上的三处散步地点会带回宝贝。两种玩法都不扣金币。</p></details>
+<section class="help"><h2>联系开发者</h2><p>反馈时请附上 iPhone 型号、iOS 版本和出现问题的步骤。请勿发送密码或与问题无关的个人信息。</p><a href="../program.html?lang=zh-Hans#contact">查看开发者联系方式 ↗</a></section>
+</main>
+<footer><span>© 2026 Wenjie Lu</span><a href="./privacy.html?lang=zh">隐私政策</a></footer>
+</article>
+<article lang="es" id="es">
+<header><a class="brand" href="./?lang=es"><img src="./icon.png" alt="" width="58" height="58">Café Gatuno</a>
+<nav aria-label="Idioma"><a href="?lang=en" lang="en" >English</a><a href="?lang=zh" lang="zh" >简体中文</a><a href="?lang=es" lang="es" aria-current="page">Español</a></nav></header>
+<main>
+<h1>Ayuda para iPhone</h1>
+<p class="lead">Concéntrate con Castaña y descansa en la cafetería junto al mar.</p>
+<details open><summary>¿Cómo empiezo?</summary><p>Acaricia a tu mascota en Hogar, inicia una sesión de enfoque o abre el café. Para el primer pedido elige fresa y leche, prepara la bebida, selecciona el dulzor y sirve.</p></details>
+<details ><summary>¿Cómo pongo a Castaña en la pantalla de inicio?</summary><p>Mantén pulsado un espacio vacío de la pantalla de inicio y, en Editar, añade el widget de Café Gatuno. Su aspecto cambia con la hora. Tócalo para visitar la escena.</p></details>
+<details ><summary>¿Por qué no veo el temporizador en la pantalla bloqueada?</summary><p>Inicia una sesión. Revisa la opción de Actividad en vivo del juego y el permiso de Actividades en Vivo en Ajustes del iPhone. El temporizador funciona sin esa opción. Solo los modelos compatibles usan la Dynamic Island.</p></details>
+<details ><summary>¿Dónde están mis monedas y tesoros?</summary><p>Las monedas llegan al completar la sesión. Si cancelas antes, no hay recompensa. Cada mascota tiene sus propios tesoros. Las partidas de iPhone, Android y Windows son independientes.</p></details>
+<details ><summary>¿Por qué no llegó una postal?</summary><p>Cada viaje dura un minuto y empieza con un 30% de probabilidad. Tras cada intento sin postal, la probabilidad sube diez puntos porcentuales. Los paseos por el mapa traen tesoros. Ninguno cuesta monedas.</p></details>
+<section class="help"><h2>Contactar con Wenjie</h2><p>Indica el modelo de tu iPhone, la versión de iOS y en qué paso ocurrió el problema. No envíes contraseñas ni datos personales innecesarios.</p><a href="../program.html?lang=es#contact">Ver datos de contacto ↗</a></section>
+</main>
+<footer><span>© 2026 Wenjie Lu</span><a href="./privacy.html?lang=es">Privacidad</a></footer>
+</article>
+<script>document.title=document.getElementById(lang).querySelector('.brand').textContent+' • '+document.getElementById(lang).querySelector("h1").textContent;</script>
+</body>
+</html>
