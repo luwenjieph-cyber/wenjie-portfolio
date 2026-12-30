@@ -29,13 +29,13 @@ const languages = {
  apps:'Apps on the App Store', appText:['Site inspections and photo records','Jobs, quotes and invoices','Photo sorting by swipe','Rent records and reminders','A local Windows desktop on iPhone','Payroll checks for small teams'],
  creativeHeading:"Game development & art",
  creativeJobs:[
-  ["","Project Art Director"],
-  ["","Technical Art Intern · UI/UX Development & CG Animation"],
-  ["Aug 2021 – Dec 2022","Game Design and Development Engineer"]
+  ["","Project Art Director","I led the team that designed posters, illustrations and brochures for product launches. I brought market research to product meetings and set the visual direction. I also designed logos, worked with software developers on UI/UX and motion graphics, and coordinated with material suppliers."],
+  ["","Technical Art Intern · UI/UX Development & CG Animation","I joined a new project and designed interfaces, user flows and CG concept art. I created particle effects, rendered scenes and drew illustrations. I worked with level engineers on scene layouts and animation, and with environment designers on backgrounds for character art."],
+  ["Aug 2021 – Dec 2022","Game Design and Development Engineer","I designed characters, scenes and backgrounds. I took each concept from rough sketches through to finished artwork."]
  ],
  jobs:[
  ['Summer 2026/27','Undergraduate Site Engineer','During my fixed-term internship, I plan work with site supervisors and arrange material deliveries with suppliers. I inspect super silt fences and report damage with photographs. I also revise drawings, draft earthworks inspection and test plans for review, and take minutes at meetings with the client’s consultants.'],
- ['2026','Project Manager Assistant / Site Engineer','I helped replace about 84 m of water supply pipe and assisted with drainage work. Under supervision, I checked pipe alignment and fall, took measurements and sketched site details.']
+ ['2026','Project Manager Assistant / Site Engineer','I helped manage at least five projects, from pipe leak repairs to home renovations. I scoped work with clients, prepared quotes, bought and delivered materials, and helped recruit and schedule crews. I recorded hours on site, entered them in the system and submitted reports to Inland Revenue. I also operated an excavator and helped replace about 84 m of water pipe using directional drilling.','Contract title']
  ],
  alt:['A ferry and lighthouse in a storm','A rain soaked pier lit by lanterns','Terrain, cut and fill map and cross section in CivilDesk','An excavator working along a gravel formation','A long view of the earthworks and plant','A visitor outside the door on a rainy night','Hedian kitchen equipment homepage','Hedian product catalogue','Mistwatch heroes and the castle gate']
 },
@@ -69,13 +69,13 @@ const languages = {
  apps:'已在 App Store 上架',appText:['现场检查和照片记录','管理工单、报价和发票','滑动整理照片','租金记录和提醒','用 iPhone 操作局域网内的 Windows 电脑','小团队工资复核'],
  creativeHeading:"游戏开发与美术",
  creativeJobs:[
-  ["","项目美术总监"],
-  ["","UI/UX 开发与 CG 动画美术工程师（实习）"],
-  ["2021 年 8 月至 2022 年 12 月","游戏设计与开发工程师"]
+  ["","项目美术总监","我负责产品的整体视觉方向，参与市场调研、产品会议和设计工作。我带领团队为产品发布制作海报、插图和宣传册，设计标志，与软件开发团队协作完成界面、交互和动效设计，并对接材料供应商。"],
+  ["","UI/UX 开发与 CG 动画美术工程师（实习）","我参与了一个新项目的开发，负责界面与交互设计、CG 设计稿、粒子特效、渲染和插图。我和关卡工程师一起安排动画与场景布局，也与地编工程师沟通，为角色插图设计背景。"],
+  ["2021 年 8 月至 2022 年 12 月","游戏设计与开发工程师","我负责角色、场景和背景原画设计，从构思、绘制草图到完成定稿。"]
  ],
  jobs:[
  ['2026 至 2027 年暑期','现场工程师实习生','固定期限实习。与现场主管制定施工计划，协调供应商安排材料进场。检查加强型拦泥网（SSF），拍照记录并汇报破损情况。修改施工图，起草土方检查与试验计划供团队审核，参加与业主方顾问的会议并撰写会议纪要。'],
- ['2026 年','项目经理助理 / 现场工程师','参与约 84 米供水管更换和排水施工。在指导下协助核对管道走向和坡度、测量尺寸并绘制现场草图。']
+ ['2026 年','项目经理助理 / 现场工程师','我协助管理了至少 5 个项目，涉及管道补漏、供水管安装和住宅装修。我与客户确认施工范围、编制报价、采购和运送材料，并参与招聘、安排班组。我在现场记录工时，录入系统后向新西兰税务局汇报。现场作业包括操作挖掘机，以及参与约 84 米供水管更换和定向钻进施工。','合同职称']
  ],
  alt:['暴风雨中的渡船和灯塔','灯笼照亮雨夜的码头','CivilDesk 的地形、挖填方和断面图','挖掘机在碎石路基上作业','土方施工全景和沿线机械','雨夜门外的访客','禾电商用厨房设备首页','禾电商品目录','雾境守望的英雄与城门']
 },
@@ -109,13 +109,13 @@ const languages = {
  apps:'Kei te App Store',appText:['Ngā tirotiro me ngā whakaahua','Ngā mahi, ngā utu tāpae me ngā nama','Kōmakahia ngā whakaahua mā te swipe','Ngā rēkoata rēti me ngā whakamaumahara','Whakahaerehia a Windows mā te iPhone i te whatunga paetata','Arotake utu kaimahi mō ngā rōpū iti'],
  creativeHeading:"Te whakawhanake kēmu me te toi",
  creativeJobs:[
-  ["","Kaiwhakahaere toi mō te kaupapa"],
-  ["","Ākonga toi hangarau · Te whanaketanga UI/UX me te hākoritanga rorohiko"],
-  ["Here-turi-kōkā 2021 – Hakihea 2022","Kaipūkaha hoahoa me te whakawhanake kēmu"]
+  ["","Kaiwhakahaere toi mō te kaupapa","I ārahi au i te tīma i hoahoa i ngā pānui whakaahua, ngā pikitia me ngā mātārere mō te whakarewatanga o ngā hua. I kawea e au ngā hua o te rangahau mākete ki ngā hui hoahoa, ā, i whakatakoto au i te aronga ā-ataata. I hoahoa hoki au i ngā waitohu, i mahi tahi me ngā kaiwhakawhanake pūmanawa i te UI/UX me ngā whakairoiro nekeneke, ā, i kōrero ki ngā kaiwhakarato rawa."],
+  ["","Ākonga toi hangarau · Te whanaketanga UI/UX me te hākoritanga rorohiko","I uru au ki tētahi kaupapa hou. I hoahoa au i ngā atanga me ngā ara o te kaiwhakamahi, i tuhi pikitia ariā, i hanga pānga matūriki, ā, i tārai whakaahua ā-rorohiko. I mahi tahi au me ngā kaipūkaha taumata ki te whakarite i ngā hākoritanga me ngā tirohanga, me ngā kaihoahoa taiao ki te hanga i ngā papamuri mō ngā whakaahua o ngā kiripuaki."],
+  ["Here-turi-kōkā 2021 – Hakihea 2022","Kaipūkaha hoahoa me te whakawhanake kēmu","I hoahoa au i ngā kiripuaki, ngā tirohanga me ngā papamuri, mai i ngā huahua tuatahi ki ngā pikitia whakamutunga."]
  ],
  jobs:[
  ['Raumati 2026/27','Ākonga pūkaha i te wāhi hanga','I taku whakangungu mō te wā poto, ka whakamahere au i ngā mahi me ngā kaiwhakahaere o te wāhi hanga, ka whakarite hoki i te kawe rawa me ngā kaiwhakarato. Ka tirotiro au i ngā taiapa ārai parahua (SSF), ka whakaahua i ngā pakaru, ka tuku pūrongo ki te rōpū. Ka whakatika au i ngā tānga hanga, ka tuhi hukihuki i ngā mahere tirotiro me ngā whakamātautau mō ngā mahi whenua, ā, ka tuhi hoki i ngā meneti o ngā hui me ngā kaitohutohu a te kiritaki.'],
- ['2026','Kaiāwhina mā te kaiwhakahaere kaupapa / Kaipūkaha ā-papa','I āwhina au ki te whakakapi i te 84 m pea o te paipa wai me te whakatakoto paipa rerenga. I raro i te arataki i tirohia e au te ahunga me te rōnaki o ngā paipa, i ine hoki au me te tā pikitia.']
+ ['2026','Kaiāwhina mā te kaiwhakahaere kaupapa / Kaipūkaha ā-papa','I āwhina au ki te whakahaere i ngā kaupapa e rima neke atu, mai i te whakatika turuturu paipa ki te whakahou whare. I kōrero au ki ngā kiritaki mō ngā mahi, i whakarite i ngā utu, i hoko, i kawe hoki i ngā rawa. I āwhina au ki te kimi kaimahi me te whakarite i ngā wā mahi. I tuhi au i ngā hāora mahi ki te pūnaha, ā, i tuku pūrongo ki Te Tari Taake. I whakahaere hoki au i te mīhini keri, ā, i āwhina ki te whakakapi i te 84 m pea o te paipa wai mā te keri ahunga.','Tūranga i te kirimana']
  ],
  alt:['He waka me te whare rama i te āwhā','Te wāpu i te pō ua','Te whenua, te keri, te whakakī me te tapahanga i CivilDesk','He mīhini keri i te ara kirikiri','Ngā mahi whenua me ngā mīhini','He manuhiri i te kūaha i te pō ua','Te whārangi kāinga o Hedian','Ngā hua o Hedian','Ngā toa me te kūwaha o Mistwatch']
 },
@@ -149,13 +149,13 @@ const languages = {
  apps:'En el App Store',appText:['Inspecciones y fotos de obra','Trabajos, presupuestos y facturas','Organiza fotos con un gesto','Registro de alquileres y recordatorios','Acceso a Windows desde el iPhone por red local','Revisión de nóminas para pequeños equipos'],
  creativeHeading:"Desarrollo de videojuegos y arte",
  creativeJobs:[
-  ["","Director de arte del proyecto"],
-  ["","Artista técnico en prácticas · Desarrollo de UI/UX y animación por ordenador"],
-  ["Agosto de 2021 – diciembre de 2022","Ingeniero de diseño y desarrollo de videojuegos"]
+  ["","Director de arte del proyecto","Dirigí al equipo que creó carteles, ilustraciones y folletos para el lanzamiento de productos. Presenté estudios de mercado en las reuniones de diseño y definí la dirección visual. También diseñé logotipos, trabajé con el equipo de desarrollo en UI/UX y animación gráfica y coordiné el trabajo con los proveedores de materiales."],
+  ["","Artista técnico en prácticas · Desarrollo de UI/UX y animación por ordenador","Participé en un nuevo proyecto para el que diseñé interfaces, flujos de usuario y arte conceptual para secuencias de animación. Creé efectos de partículas, rendericé escenas y dibujé ilustraciones. Coordiné la animación y la composición de escenas con los ingenieros de niveles y diseñé fondos para las ilustraciones de personajes junto al equipo de entornos."],
+  ["Agosto de 2021 – diciembre de 2022","Ingeniero de diseño y desarrollo de videojuegos","Diseñé personajes, escenarios y fondos. Desarrollé cada concepto desde los primeros bocetos hasta las ilustraciones finales."]
  ],
  jobs:[
  ['Verano de 2026/27','Estudiante en prácticas de ingeniería de obra','Durante mis prácticas de duración determinada, planifico los trabajos con los supervisores y coordino las entregas de materiales con los proveedores. Inspecciono las barreras reforzadas de retención de sedimentos (SSF), fotografío los daños e informo al equipo. También modifico planos, preparo borradores de planes de inspección y ensayo de movimiento de tierras y redacto las actas de las reuniones con los consultores del cliente.'],
- ['2026','Asistente del jefe de proyecto / Ingeniero de obra','Colaboré en la sustitución de unos 84 m de tubería de agua y en trabajos de drenaje. Bajo supervisión, comprobé la alineación y pendiente de las tuberías, tomé medidas e hice croquis.']
+ ['2026','Asistente del jefe de proyecto / Ingeniero de obra','Ayudé a gestionar al menos cinco proyectos, desde la reparación de fugas hasta la reforma de viviendas. Definí el alcance de los trabajos con los clientes, preparé presupuestos, compré y transporté materiales y colaboré en la contratación y organización de las cuadrillas. Registré las horas en obra, las introduje en el sistema y envié informes a Inland Revenue. También manejé una excavadora y colaboré en la sustitución de unos 84 m de tubería de agua mediante perforación direccional.','Cargo según el contrato']
  ],
  alt:['Un ferry y un faro durante una tormenta','Muelle iluminado por faroles bajo la lluvia','Terreno, movimiento de tierras y sección en CivilDesk','Excavadora sobre la plataforma de grava','Vista del movimiento de tierras y las máquinas','Una visita en una noche de lluvia','Portada de la tienda Hedian','Catálogo de Hedian','Héroes y puerta de Mistwatch']
 },
@@ -189,13 +189,13 @@ const languages = {
  apps:'App Store पर उपलब्ध',appText:['साइट निरीक्षण और फ़ोटो रिकॉर्ड','काम, लागत प्रस्ताव और बिल','स्वाइप करके फ़ोटो छाँटें','किराये का रिकॉर्ड और रिमाइंडर','स्थानीय नेटवर्क पर iPhone से Windows चलाएँ','छोटी टीमों के वेतन की जाँच'],
  creativeHeading:"गेम विकास और कला",
  creativeJobs:[
-  ["","परियोजना कला निर्देशक"],
-  ["","तकनीकी कला इंटर्न · UI/UX विकास और कंप्यूटर एनीमेशन"],
-  ["अगस्त 2021 – दिसंबर 2022","गेम डिज़ाइन और विकास इंजीनियर"]
+  ["","परियोजना कला निर्देशक","मैंने उत्पादों के लॉन्च के लिए पोस्टर, चित्र और ब्रोशर बनाने वाली टीम का नेतृत्व किया। बाज़ार शोध के नतीजे उत्पाद बैठकों में साझा किए और उत्पादों की दृश्य शैली तय की। मैंने लोगो बनाए, सॉफ़्टवेयर डेवलपर के साथ UI/UX और मोशन ग्राफ़िक्स पर काम किया और सामग्री आपूर्तिकर्ताओं से समन्वय किया।"],
+  ["","तकनीकी कला इंटर्न · UI/UX विकास और कंप्यूटर एनीमेशन","मैंने एक नए प्रोजेक्ट के लिए इंटरफ़ेस, यूज़र फ़्लो और सीजी कॉन्सेप्ट आर्ट तैयार किए। मैंने पार्टिकल इफ़ेक्ट बनाए, दृश्यों को रेंडर किया और चित्र बनाए। लेवल इंजीनियरों के साथ एनिमेशन और दृश्यों की रूपरेखा तय की और एनवायरनमेंट डिज़ाइनरों के साथ पात्रों के चित्रों की पृष्ठभूमि बनाई।"],
+  ["अगस्त 2021 – दिसंबर 2022","गेम डिज़ाइन और विकास इंजीनियर","मैंने पात्रों, दृश्यों और पृष्ठभूमियों का कॉन्सेप्ट आर्ट तैयार किया। शुरुआती स्केच से लेकर अंतिम चित्र तक का काम संभाला।"]
  ],
  jobs:[
  ['गर्मी 2026/27','प्रशिक्षु साइट इंजीनियर','इस निश्चित अवधि की इंटर्नशिप में मैं साइट के पर्यवेक्षकों के साथ काम की योजना बनाता हूँ और आपूर्तिकर्ताओं के साथ सामग्री की डिलीवरी तय करता हूँ। मैं गाद रोकने के लिए लगाई गई मज़बूत बाड़ (SSF) की जाँच करता हूँ, नुकसान की तस्वीरें लेता हूँ और टीम को रिपोर्ट देता हूँ। मैं निर्माण के नक्शों में संशोधन करता हूँ, मिट्टी के काम के लिए निरीक्षण और परीक्षण योजनाओं का मसौदा तैयार करता हूँ और क्लाइंट के सलाहकारों के साथ होने वाली बैठकों का कार्यवृत्त लिखता हूँ।'],
- ['2026','परियोजना प्रबंधक का सहायक / साइट इंजीनियर','मैंने करीब 84 मीटर लंबी पानी की पाइप बदलने और जल निकासी के काम में मदद की। देखरेख में पाइप की दिशा और ढलान जाँची, माप लिए और साइट के रेखाचित्र बनाए।']
+ ['2026','परियोजना प्रबंधक का सहायक / साइट इंजीनियर','मैंने पाइप की लीकेज ठीक करने से लेकर घरों के नवीनीकरण तक कम से कम पाँच परियोजनाओं के प्रबंधन में मदद की। ग्राहकों से काम का दायरा तय किया, कोटेशन बनाए, सामग्री खरीदी और साइट पर पहुँचाई। कामगारों की भर्ती और काम के बँटवारे में भी मदद की। साइट पर काम के घंटे दर्ज किए, उन्हें सिस्टम में डाला और Inland Revenue को रिपोर्ट भेजी। मैंने एक्सकेवेटर भी चलाया और दिशात्मक ड्रिलिंग से लगभग 84 मीटर पानी की पाइप बदलने में मदद की।','अनुबंध में पदनाम']
  ],
  alt:['तूफ़ान में नाव और प्रकाशस्तंभ','बारिश में रोशनी से जगमगाता घाट','CivilDesk में भूभाग, कटाई, भराई और अनुप्रस्थ काट','बजरी पर खुदाई करती मशीन','मिट्टी के काम और मशीनों का दृश्य','बरसात की रात दरवाज़े पर एक आगंतुक','Hedian रसोई उपकरण होमपेज','Hedian उत्पाद सूची','Mistwatch के नायक और किले का फाटक']
 }
