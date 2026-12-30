@@ -20,7 +20,8 @@ const languages = {
  ["In Plain Sight","Photography & game adaptation","What happens when a street sees itself on the news?","Frame a moment in the crowd and take a photo. Once it airs, watch how the people in the street react before choosing your next shot.","An unofficial adaptation of We Become What We Behold by Nicky Case. Contains violence and gore."],
  ["Last Line","Survival game design","Lead a small squad through a city overrun by enemies.","Weapons fire automatically, so positioning matters. Keep an escape route open and time your dash to break through a crowd.",""],
  ["The Last Lift","Suspense & rescue game design","How long can you hold the lift for one more passenger?","Watch the corridor as people run towards the lift. Closing the doors too early leaves someone behind. Wait too long and everyone inside is at risk.","Contains horror imagery."],
- ["Earthco Civil website","Web design & development","A website redesign for an Auckland civil contractor, from the first visit to a project enquiry.","I built the desktop and mobile layouts around two choices. Visitors can browse projects by type or go straight to an enquiry. On mobile, the service cards put each category beside a route to relevant projects.","Prototype for internal review."],
+ ["Earthco Civil website","Web design & development","A website redesign for an Auckland civil contractor, from the first visit to a project enquiry.","I built the desktop and mobile layouts around two choices. Visitors can browse projects by type or go straight to an enquiry. On mobile, the service cards put each category beside a route to relevant projects.","Prototype for internal review."]
+,
  ["Allgood Plumbing","Drainage & reinstatement","Site photos of pipework, reinforcing mesh and paving.","I assisted with drainage work, measurements and field sketches under supervision.",""]
  ],
  allgoodAlt:["Two capped pipes beside an excavator bucket.","Reinforcing mesh beside an existing concrete drive and grated drain.","A paved garden path edged with river stones."],
@@ -34,7 +35,7 @@ const languages = {
  ],
  jobs:[
  ['Summer 2026/27','Undergraduate Site Engineer','Fixed term internship. I help organise site photos and measurements, draft earthworks inspection and test plans, and prepare illustrated guides for site staff.'],
- ['2026','Assistant to the Project Manager / Site Engineer','I helped replace about 84 m of water supply pipe and assisted with drainage work. Under supervision, I checked pipe alignment and fall, took measurements and sketched site details.']
+ ['2026','Project Manager Assistant / Site Engineer','I helped replace about 84 m of water supply pipe and assisted with drainage work. Under supervision, I checked pipe alignment and fall, took measurements and sketched site details.']
  ],
  alt:['A ferry and lighthouse in a storm','A rain soaked pier lit by lanterns','Terrain, cut and fill map and cross section in CivilDesk','An excavator working along a gravel formation','A long view of the earthworks and plant','A visitor outside the door on a rainy night','Hedian kitchen equipment homepage','Hedian product catalogue','Mistwatch heroes and the castle gate']
 },
@@ -59,7 +60,8 @@ const languages = {
  ["众目之下","摄影视角与游戏改编","当街上的人看到自己上了新闻，会发生什么？","在人群里取景、拍照。等照片播出，观察街上每个人的反应，再决定下一张拍什么。","本作是对 Nicky Case 原作《We Become What We Behold》的非官方改编。含暴力及血腥画面。"],
  ["末班突围","生存游戏设计","带领一支小队，在被敌人包围的旧城里寻找生路。","武器会自动开火，你要决定队伍往哪走。移动时给自己留条退路，被包围时抓准时机冲刺突围。",""],
  ["末班电梯","悬疑救援游戏设计","为了多救一位乘客，你愿意让电梯门再开多久？","观察走廊里跑来的人，在危险逼近前关门。关早了，有人会被落下。等得太久，电梯里的人也会陷入危险。","含惊悚画面。"],
- ["Earthco Civil 官网改版","网页设计与前端开发","为奥克兰土木承包商 Earthco Civil 设计并开发桌面和手机网站原型。","我把首页的两个入口分开。访客可以按工程类型浏览案例，也可以直接咨询项目。在手机上，每张服务卡片都带有对应的项目入口，减少来回翻找。","内部评审原型，尚未上线。"],
+ ["Earthco Civil 官网改版","网页设计与前端开发","为奥克兰土木承包商 Earthco Civil 设计并开发桌面和手机网站原型。","我把首页的两个入口分开。访客可以按工程类型浏览案例，也可以直接咨询项目。在手机上，每张服务卡片都带有对应的项目入口，减少来回翻找。","内部评审原型，尚未上线。"]
+,
  ["Allgood Plumbing","排水施工与路面恢复","现场记录了管道开挖、钢筋网铺设和步道铺砖。","我在指导下参与排水施工，协助现场测量并绘制草图。",""]
  ],
  allgoodAlt:["挖斗旁露出两根已封口的管道。","原混凝土车道和排水篦子旁铺设的钢筋网。","两侧铺有河石的花园砖砌步道。"],
@@ -98,7 +100,8 @@ const languages = {
  ["In Plain Sight","Whakaahua me te urutaunga kēmu","Ka pēhea te marea ina kite rātou i a rātou anō i ngā pūrongo?","Kōwhiria tētahi wā i waenga i te marea, ka tango whakaahua. Kia pāhotia te whakaahua, tirohia ngā urupare o te tangata i mua i tō kōwhiri anō.","He urutaunga motuhake o We Become What We Behold nā Nicky Case. He tutu, he toto kei roto."],
  ["Last Line","Hoahoa kēmu oranga","Ārahina tētahi rōpū iti mā te tāone tawhito e kī ana i te hoariri.","Ka pupuhi aunoa ngā pū. Me waiho he ara puta mō tō rōpū. Kōwhiria te wā tika ki te oma atu i te marea.",""],
  ["The Last Lift","Hoahoa kēmu whakaora","Kia pēhea te roa o tō tatari kia eke mai tētahi atu pāhihi?","Mātakihia te ara i te wā e oma mai ana te tangata ki te ararewa. Ki te kati wawe koe i ngā tatau, ka mahue tētahi. Ki te roa rawa te tatari, ka noho mōrearea te katoa o roto.","He whakaahua whakamataku kei roto."],
- ["Pae tukutuku o Earthco Civil","Hoahoa me te hanga pae tukutuku","He hoahoa hou mō te pae tukutuku o tētahi kamupene hanga i Tāmaki Makaurau.","I hangaia e au ngā whārangi mō te rorohiko me te waea. Ka taea te tirotiro kaupapa mā te momo mahi, te tuku pātai rānei. Kei ia kāri ratonga o te waea he hononga ki ngā kaupapa e hāngai ana.","He tauira hei arotake mā te kamupene."],
+ ["Pae tukutuku o Earthco Civil","Hoahoa me te hanga pae tukutuku","He hoahoa hou mō te pae tukutuku o tētahi kamupene hanga i Tāmaki Makaurau.","I hangaia e au ngā whārangi mō te rorohiko me te waea. Ka taea te tirotiro kaupapa mā te momo mahi, te tuku pātai rānei. Kei ia kāri ratonga o te waea he hononga ki ngā kaupapa e hāngai ana.","He tauira hei arotake mā te kamupene."]
+,
  ["Allgood Plumbing","Ngā mahi rerenga wai me te whakatikatika papa","He whakaahua o ngā paipa, te mata rino me te ara pereki.","I raro i te arataki i āwhina au ki te whakatakoto paipa, ki te ine me te tuhi pikitia o te wāhi mahi.",""]
  ],
  allgoodAlt:["E rua ngā paipa whai taupoki kei te taha o te koko o te mīhini keri.","He mata rino i te taha o te ara raima me te pae kupenga o te kōrere wai.","He ara pereki i te māra, he kōhatu awa kei ngā taha."],
@@ -137,7 +140,8 @@ const languages = {
  ["In Plain Sight","Fotografía y adaptación de videojuegos","¿Qué pasa cuando la gente de la calle se ve en las noticias?","Elige un encuadre entre la multitud y haz una foto. Cuando se publique, observa cómo reacciona la gente antes de decidir qué fotografiar después.","Adaptación no oficial de We Become What We Behold, de Nicky Case. Contiene violencia y escenas sangrientas."],
  ["Last Line","Diseño de juegos de supervivencia","Guía a tu equipo por un casco antiguo lleno de enemigos.","Las armas disparan solas. Elige bien la posición del equipo, deja una vía de escape y aprovecha el momento justo para salir corriendo del cerco.",""],
  ["The Last Lift","Diseño de suspense y rescate","¿Cuánto esperarías para salvar a una persona más?","Observa el pasillo mientras la gente corre hacia el ascensor. Si cierras las puertas demasiado pronto, alguien se queda atrás. Si esperas demasiado, pones en peligro a quienes ya están dentro.","Contiene imágenes de terror."],
- ["Web de Earthco Civil","Diseño y desarrollo web","Rediseño del sitio de una constructora de obra civil de Auckland.","Diseñé y desarrollé la portada para ordenador y móvil con dos opciones. El visitante puede explorar proyectos por tipo de obra o enviar una consulta. En el móvil, cada tarjeta de servicio enlaza con los proyectos correspondientes.","Prototipo para revisión interna."],
+ ["Web de Earthco Civil","Diseño y desarrollo web","Rediseño del sitio de una constructora de obra civil de Auckland.","Diseñé y desarrollé la portada para ordenador y móvil con dos opciones. El visitante puede explorar proyectos por tipo de obra o enviar una consulta. En el móvil, cada tarjeta de servicio enlaza con los proyectos correspondientes.","Prototipo para revisión interna."]
+,
  ["Allgood Plumbing","Drenaje y reposición de pavimentos","Fotos de las tuberías, la malla de refuerzo y el adoquinado.","Bajo supervisión, colaboré en las obras de drenaje, tomé medidas y preparé croquis de obra.",""]
  ],
  allgoodAlt:["Dos tubos con tapones junto al cazo de una excavadora.","Malla de refuerzo junto al acceso de hormigón y la rejilla de desagüe.","Sendero de adoquines con piedras de río a ambos lados."],
@@ -176,7 +180,8 @@ const languages = {
  ["In Plain Sight","फ़ोटोग्राफ़ी और गेम रूपांतरण","जब सड़क पर लोग खुद को ख़बरों में देखते हैं तो क्या होता है?","भीड़ में कोई पल चुनकर उसकी तस्वीर लें। तस्वीर प्रसारित होने पर लोगों की प्रतिक्रिया देखें और तय करें कि आगे किसकी तस्वीर लेनी है।","यह Nicky Case के We Become What We Behold का अनौपचारिक रूपांतरण है। इसमें हिंसा और खून के दृश्य हैं।"],
  ["Last Line","सर्वाइवल गेम डिज़ाइन","दुश्मनों से भरे पुराने शहर से अपनी छोटी टुकड़ी को निकालें।","हथियार अपने आप गोली चलाते हैं। आगे बढ़ते हुए वापसी का रास्ता खुला रखें और घिर जाने पर सही समय पर तेज़ी से दौड़कर निकलें।",""],
  ["The Last Lift","रहस्य और बचाव गेम डिज़ाइन","एक और यात्री को बचाने के लिए आप लिफ़्ट का दरवाज़ा कितनी देर खुला रखेंगे?","गलियारे से लिफ़्ट की ओर दौड़ते लोगों पर नज़र रखें। जल्दी दरवाज़ा बंद किया तो कोई पीछे छूट जाएगा। ज़्यादा इंतज़ार किया तो अंदर मौजूद लोग भी ख़तरे में आ जाएँगे।","इसमें डरावने दृश्य हैं।"],
- ["Earthco Civil की वेबसाइट","वेब डिज़ाइन और विकास","ऑकलैंड की एक सिविल निर्माण कंपनी की वेबसाइट का नया डिज़ाइन।","मैंने डेस्कटॉप और मोबाइल के लिए दो मुख्य रास्ते बनाए। लोग काम के प्रकार के अनुसार प्रोजेक्ट देख सकते हैं या सीधे पूछताछ कर सकते हैं। मोबाइल पर हर सेवा के कार्ड में उससे जुड़े प्रोजेक्ट का लिंक है।","आंतरिक समीक्षा के लिए प्रोटोटाइप।"],
+ ["Earthco Civil की वेबसाइट","वेब डिज़ाइन और विकास","ऑकलैंड की एक सिविल निर्माण कंपनी की वेबसाइट का नया डिज़ाइन।","मैंने डेस्कटॉप और मोबाइल के लिए दो मुख्य रास्ते बनाए। लोग काम के प्रकार के अनुसार प्रोजेक्ट देख सकते हैं या सीधे पूछताछ कर सकते हैं। मोबाइल पर हर सेवा के कार्ड में उससे जुड़े प्रोजेक्ट का लिंक है।","आंतरिक समीक्षा के लिए प्रोटोटाइप।"]
+,
  ["Allgood Plumbing","जल निकासी और सतह की बहाली","पाइप, स्टील की जाली और पक्के रास्ते की तस्वीरें।","मैंने देखरेख में जल निकासी के काम, माप लेने और साइट के रेखाचित्र बनाने में मदद की।",""]
  ],
  allgoodAlt:["खुदाई की मशीन की बकेट के पास ढक्कन लगे दो पाइप।","कंक्रीट के रास्ते और नाली की ग्रिल के पास स्टील की जाली।","बगीचे में ईंटों का रास्ता जिसके दोनों ओर नदी के पत्थर हैं।"],
