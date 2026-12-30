@@ -41,7 +41,7 @@ function header(){
  <div class="tools">${languagePicker('language')}<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${i('list')}${i('x')}</button></div></header>`;
 }
 const cvEditions=[
- {id:'field',file:'Wenjie-Lu-Civil-Only.pdf',download:'Wenjie-Lu-Civil-Only.pdf',version:2},
+ {id:'field',file:'Wenjie-Lu-Civil-Only.pdf',download:'Wenjie-Lu-Civil-Only.pdf',version:3},
  {id:'civil',file:'Wenjie-Lu-Civil-CV.pdf',download:'Wenjie-Lu-Civil-CV.pdf',version:3},
  {id:'it',file:'Wenjie-Lu-CV.pdf',download:'Wenjie-Lu-Software-Web-CV.pdf',version:6},
  {id:'combined',file:'Wenjie-Lu-Combined-CV.pdf',download:'Wenjie-Lu-Combined-CV.pdf',version:2}
@@ -54,7 +54,7 @@ const cvStrings={
  hi:{names:['सिर्फ़ सिविल','सिविल इंजीनियरिंग','सॉफ़्टवेयर और वेब','संयुक्त सीवी'],detail:['साइट का काम और व्यावहारिक कौशल','अनुभव और डिजिटल उपकरण','ऐप, वेबसाइट और तकनीकी कला','सिविल इंजीनियरिंग और सॉफ़्टवेयर'],label:'अंग्रेज़ी में सीवी',open:'देखें',save:'डाउनलोड'}
 };
 const cvURL=entry=>entry.file+'?v='+entry.version;
-const cvArt=(entry,small=false)=>!small&&entry.id==='it'?'assets/cv-page.png?v=20261230':'assets/cv/'+entry.id+(small?'-small':'')+'.png?v=2';
+const cvArt=(entry,small=false)=>!small&&entry.id==='it'?'assets/cv-page.png?v=20261230':'assets/cv/'+entry.id+(small?'-small':'')+'.png?v='+(entry.id==='field'?3:2);
 const cvSelected=new URLSearchParams(location.search).get('cv');
 let activeCV=Math.max(0,cvEditions.findIndex(e=>e.id===cvSelected));
 function cvLinks(compact=false){
