@@ -34,7 +34,7 @@ const languages = {
   ["Aug 2021 – Dec 2022","Game Design and Development Engineer"]
  ],
  jobs:[
- ['Summer 2026/27','Undergraduate Site Engineer','Fixed term internship. I help organise site photos and measurements, draft earthworks inspection and test plans, and prepare illustrated guides for site staff.'],
+ ['Summer 2026/27','Undergraduate Site Engineer','During my fixed-term internship, I plan work with site supervisors and arrange material deliveries with suppliers. I inspect super silt fences and report damage with photographs. I also revise drawings, draft earthworks inspection and test plans for review, and take minutes at meetings with the client’s consultants.'],
  ['2026','Project Manager Assistant / Site Engineer','I helped replace about 84 m of water supply pipe and assisted with drainage work. Under supervision, I checked pipe alignment and fall, took measurements and sketched site details.']
  ],
  alt:['A ferry and lighthouse in a storm','A rain soaked pier lit by lanterns','Terrain, cut and fill map and cross section in CivilDesk','An excavator working along a gravel formation','A long view of the earthworks and plant','A visitor outside the door on a rainy night','Hedian kitchen equipment homepage','Hedian product catalogue','Mistwatch heroes and the castle gate']
@@ -74,7 +74,7 @@ const languages = {
   ["2021 年 8 月至 2022 年 12 月","游戏设计与开发工程师"]
  ],
  jobs:[
- ['2026 至 2027 年暑期','现场工程师实习生','固定期限实习。在指导下整理现场照片和测量记录，起草土方检查与试验计划，为现场人员制作图文操作指南。'],
+ ['2026 至 2027 年暑期','现场工程师实习生','固定期限实习。与现场主管制定施工计划，协调供应商安排材料进场。检查加强型拦泥网（SSF），拍照记录并汇报破损情况。修改施工图，起草土方检查与试验计划供团队审核，参加与业主方顾问的会议并撰写会议纪要。'],
  ['2026 年','项目经理助理 / 现场工程师','参与约 84 米供水管更换和排水施工。在指导下协助核对管道走向和坡度、测量尺寸并绘制现场草图。']
  ],
  alt:['暴风雨中的渡船和灯塔','灯笼照亮雨夜的码头','CivilDesk 的地形、挖填方和断面图','挖掘机在碎石路基上作业','土方施工全景和沿线机械','雨夜门外的访客','禾电商用厨房设备首页','禾电商品目录','雾境守望的英雄与城门']
@@ -114,7 +114,7 @@ const languages = {
   ["Here-turi-kōkā 2021 – Hakihea 2022","Kaipūkaha hoahoa me te whakawhanake kēmu"]
  ],
  jobs:[
- ['Raumati 2026/27','Ākonga pūkaha i te wāhi hanga','He tūranga whakangungu mō te wā poto. Ka whakarite au i ngā whakaahua me ngā inenga, ka tuhi tauira mahere tirotiro me ngā whakamātautau mahi whenua, me ngā tohutohu whai whakaahua mō ngā kaimahi.'],
+ ['Raumati 2026/27','Ākonga pūkaha i te wāhi hanga','I taku whakangungu mō te wā poto, ka whakamahere au i ngā mahi me ngā kaiwhakahaere o te wāhi hanga, ka whakarite hoki i te kawe rawa me ngā kaiwhakarato. Ka tirotiro au i ngā taiapa ārai parahua (SSF), ka whakaahua i ngā pakaru, ka tuku pūrongo ki te rōpū. Ka whakatika au i ngā tānga hanga, ka tuhi hukihuki i ngā mahere tirotiro me ngā whakamātautau mō ngā mahi whenua, ā, ka tuhi hoki i ngā meneti o ngā hui me ngā kaitohutohu a te kiritaki.'],
  ['2026','Kaiāwhina mā te kaiwhakahaere kaupapa / Kaipūkaha ā-papa','I āwhina au ki te whakakapi i te 84 m pea o te paipa wai me te whakatakoto paipa rerenga. I raro i te arataki i tirohia e au te ahunga me te rōnaki o ngā paipa, i ine hoki au me te tā pikitia.']
  ],
  alt:['He waka me te whare rama i te āwhā','Te wāpu i te pō ua','Te whenua, te keri, te whakakī me te tapahanga i CivilDesk','He mīhini keri i te ara kirikiri','Ngā mahi whenua me ngā mīhini','He manuhiri i te kūaha i te pō ua','Te whārangi kāinga o Hedian','Ngā hua o Hedian','Ngā toa me te kūwaha o Mistwatch']
@@ -154,7 +154,7 @@ const languages = {
   ["Agosto de 2021 – diciembre de 2022","Ingeniero de diseño y desarrollo de videojuegos"]
  ],
  jobs:[
- ['Verano de 2026/27','Estudiante en prácticas de ingeniería de obra','Prácticas de duración determinada. Organizo fotos y mediciones de obra, preparo borradores de planes de inspección y ensayo de movimiento de tierras y elaboro guías ilustradas para el equipo.'],
+ ['Verano de 2026/27','Estudiante en prácticas de ingeniería de obra','Durante mis prácticas de duración determinada, planifico los trabajos con los supervisores y coordino las entregas de materiales con los proveedores. Inspecciono las barreras reforzadas de retención de sedimentos (SSF), fotografío los daños e informo al equipo. También modifico planos, preparo borradores de planes de inspección y ensayo de movimiento de tierras y redacto las actas de las reuniones con los consultores del cliente.'],
  ['2026','Asistente del jefe de proyecto / Ingeniero de obra','Colaboré en la sustitución de unos 84 m de tubería de agua y en trabajos de drenaje. Bajo supervisión, comprobé la alineación y pendiente de las tuberías, tomé medidas e hice croquis.']
  ],
  alt:['Un ferry y un faro durante una tormenta','Muelle iluminado por faroles bajo la lluvia','Terreno, movimiento de tierras y sección en CivilDesk','Excavadora sobre la plataforma de grava','Vista del movimiento de tierras y las máquinas','Una visita en una noche de lluvia','Portada de la tienda Hedian','Catálogo de Hedian','Héroes y puerta de Mistwatch']
@@ -194,7 +194,7 @@ const languages = {
   ["अगस्त 2021 – दिसंबर 2022","गेम डिज़ाइन और विकास इंजीनियर"]
  ],
  jobs:[
- ['गर्मी 2026/27','प्रशिक्षु साइट इंजीनियर','निश्चित अवधि की इंटर्नशिप। मैं साइट की फ़ोटो और माप व्यवस्थित करता हूँ, मिट्टी के काम की निरीक्षण और परीक्षण योजनाओं का मसौदा बनाता हूँ और कर्मचारियों के लिए चित्रों सहित निर्देश तैयार करता हूँ।'],
+ ['गर्मी 2026/27','प्रशिक्षु साइट इंजीनियर','इस निश्चित अवधि की इंटर्नशिप में मैं साइट के पर्यवेक्षकों के साथ काम की योजना बनाता हूँ और आपूर्तिकर्ताओं के साथ सामग्री की डिलीवरी तय करता हूँ। मैं गाद रोकने के लिए लगाई गई मज़बूत बाड़ (SSF) की जाँच करता हूँ, नुकसान की तस्वीरें लेता हूँ और टीम को रिपोर्ट देता हूँ। मैं निर्माण के नक्शों में संशोधन करता हूँ, मिट्टी के काम के लिए निरीक्षण और परीक्षण योजनाओं का मसौदा तैयार करता हूँ और क्लाइंट के सलाहकारों के साथ होने वाली बैठकों का कार्यवृत्त लिखता हूँ।'],
  ['2026','परियोजना प्रबंधक का सहायक / साइट इंजीनियर','मैंने करीब 84 मीटर लंबी पानी की पाइप बदलने और जल निकासी के काम में मदद की। देखरेख में पाइप की दिशा और ढलान जाँची, माप लिए और साइट के रेखाचित्र बनाए।']
  ],
  alt:['तूफ़ान में नाव और प्रकाशस्तंभ','बारिश में रोशनी से जगमगाता घाट','CivilDesk में भूभाग, कटाई, भराई और अनुप्रस्थ काट','बजरी पर खुदाई करती मशीन','मिट्टी के काम और मशीनों का दृश्य','बरसात की रात दरवाज़े पर एक आगंतुक','Hedian रसोई उपकरण होमपेज','Hedian उत्पाद सूची','Mistwatch के नायक और किले का फाटक']
