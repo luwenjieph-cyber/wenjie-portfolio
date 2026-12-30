@@ -14,7 +14,159 @@ const words={
 const apps=[['Site QA Log','sitelog',6815504776],['TradeDesk','tradedesk',6818493842],['SwipePhoto','swipephoto',6812905912],['RentDesk','rentdesk',6819689509],['LanDesk','landesk',6818502052],['PayrollDesk','payrolldesk',6818493951]];
 const web={earthco:[9,'earthco-home','earthco-mobile','earthco-services'],desk:[1,'terrain','workspace'],store:[4,'shop','catalogue']};
 const games={ferry:[0,'poster','pier'],watch:[5,'mist'],knock:[3,'knock'],pinyin:[11,'pinyin-hero-lan'],sight:[6,'in-plain-sight'],'last-line':[7,'last-line'],lift:[8,'last-lift']};
-const order=['all','apps','web','games'],data={...web,...games};
+
+const catCopy={
+ "en-NZ": {
+  "section": "Windows tools",
+  "filter": "Windows",
+  "title": "Cat Café",
+  "subtitle": "A little black cat for your desktop.",
+  "lines": [
+   "Set a focus timer and your tiny builder gets to work. Take a break with a spot of fishing.",
+   "Serve strawberry milk in a seaside café. Learn 12 recipes and get to know 16 regulars.",
+   "Take a walk, bring home a treasure and read the story your pet wrote about it."
+  ],
+  "alt": [
+   "A black kitten in a yellow hard hat lays miniature bricks by a keyboard.",
+   "A kitten serves strawberry milk to a yellow chick in a seaside café.",
+   "A black kitten holds up a pink shell near a lighthouse and a coastal train."
+  ],
+  "download": "Download for Windows",
+  "details": "Release notes",
+  "portable": "Portable",
+  "short": "A desktop pet, focus timer and tiny seaside café.",
+  "hint": "Free to play. No sign-in. English, Chinese and Spanish."
+ },
+ "zh-Hans": {
+  "section": "Windows 端工具",
+  "filter": "Windows",
+  "title": "猫咖",
+  "subtitle": "养一只住在桌面的小黑猫。",
+  "lines": [
+   "你专注工作，它戴上小黄帽砌砖。休息时，带它去湖边钓鱼。",
+   "在海边开一家小店。从一杯草莓牛奶开始，学会 12 款饮品，认识 16 位熟客。",
+   "带小猫去灯塔下散步。捡到的宝贝摆进小窝，背后的故事藏在日记里。"
+  ],
+  "alt": [
+   "小黑猫戴着黄色安全帽，在键盘旁砌砖。",
+   "黑猫店长在海边猫咖为小鸡端上草莓牛奶。",
+   "海边的灯塔和列车前，小黑猫举起一枚粉色海螺。"
+  ],
+  "download": "下载 Windows 版",
+  "details": "版本说明",
+  "portable": "免安装",
+  "short": "一只陪你专注、钓鱼和经营小店的桌面宠物。",
+  "hint": "免费使用，无需登录。支持中文、英语和西班牙语。"
+ },
+ "mi": {
+  "section": "Ngā utauta Windows",
+  "filter": "Windows",
+  "title": "Cat Café",
+  "subtitle": "He ngeru pango iti kei tō papamahi.",
+  "lines": [
+   "Whakaritea te wā arotahi. Ka mahi tō ngeru i a koe e mahi ana. Ka mutu, haere ki te hī ika.",
+   "Whakahaerehia he kawhe i te taha moana. Akohia ngā tohutaka 12, ā, tūtaki ki ngā kiritaki 16.",
+   "Haere tahi ki te takutai. Kawea mai he taonga, ka pānui ai i tōna kōrero i te rātaka."
+  ],
+  "alt": [
+   "E whakatakoto pereki ana te ngeru pōtae kōwhai i te taha o te papapātuhi.",
+   "He miraka rōpere mā te pīpī i te kawhe i te taha moana.",
+   "He ngeru me tētahi anga māwhero i te taha o te whare rama."
+  ],
+  "download": "Tikiake mō Windows",
+  "details": "Ngā panonitanga",
+  "portable": "Kāore he tāutanga",
+  "short": "He ngeru papamahi, he matawā me te kawhe i te taha moana.",
+  "hint": "He utu kore, kāore he takiuru. Kei te reo Ingarihi, te reo Hainamana me te reo Pāniora."
+ },
+ "es": {
+  "section": "Herramientas para Windows",
+  "filter": "Windows",
+  "title": "Café Gatuno",
+  "subtitle": "Un gatito negro en tu escritorio.",
+  "lines": [
+   "Activa el temporizador y tu gato se pone a construir. Cuando descanses, llévalo a pescar.",
+   "Abre una cafetería junto al mar. Prepara 12 bebidas y conoce a 16 clientes habituales.",
+   "Pasea hasta el faro, trae un tesoro a casa y descubre su historia en el diario de tu gato."
+  ],
+  "alt": [
+   "Un gatito con casco amarillo coloca ladrillos junto a un teclado.",
+   "El gatito le sirve leche de fresa a un pollito junto al mar.",
+   "El gatito muestra una caracola rosa frente al faro y el tren costero."
+  ],
+  "download": "Descargar para Windows",
+  "details": "Novedades",
+  "portable": "Sin instalación",
+  "short": "Una mascota de escritorio, un temporizador y una cafetería junto al mar.",
+  "hint": "Gratis y sin iniciar sesión. Disponible en inglés, chino y español."
+ },
+ "hi": {
+  "section": "Windows टूल",
+  "filter": "Windows",
+  "title": "Cat Café",
+  "subtitle": "आपके डेस्कटॉप पर एक नन्ही काली बिल्ली।",
+  "lines": [
+   "फ़ोकस टाइमर शुरू करें। आपके काम करते समय बिल्ली ईंटें लगाती है। ब्रेक में उसके साथ मछली पकड़ें।",
+   "समुद्र किनारे कैफ़े चलाएँ। 12 तरह के पेय बनाना सीखें और 16 नियमित ग्राहकों से मिलें।",
+   "बिल्ली के साथ सैर पर जाएँ, कोई ख़ज़ाना घर लाएँ और उसकी कहानी डायरी में पढ़ें।"
+  ],
+  "alt": [
+   "पीला हेलमेट पहने बिल्ली कीबोर्ड के पास ईंटें लगा रही है।",
+   "समुद्र किनारे कैफ़े में बिल्ली एक चूज़े को स्ट्रॉबेरी दूध परोस रही है।",
+   "लाइटहाउस और ट्रेन के पास बिल्ली एक गुलाबी सीप दिखा रही है।"
+  ],
+  "download": "Windows के लिए डाउनलोड करें",
+  "details": "रिलीज़ की जानकारी",
+  "portable": "बिना इंस्टॉल किए",
+  "short": "डेस्कटॉप पर एक साथी, फ़ोकस टाइमर और समुद्र किनारे कैफ़े।",
+  "hint": "मुफ़्त, बिना लॉगिन के। अंग्रेज़ी, चीनी और स्पैनिश में उपलब्ध।"
+ }
+};
+const catAssets=['cat-cafe/focus','cat-cafe/cafe','cat-cafe/explore'];
+const catRelease='https://github.com/luwenjieph-cyber/cat-cafe-cats/releases';
+let catChoice=0;
+function windowsLinks(){
+ const c=catCopy[lang];
+ return `<div class="catActions"><a class="primary button-md" href="${catRelease}/latest/download/CatCafe.exe">${icons['download-simple']}${c.download}</a><a class="catNotes" href="${catRelease}/latest" ${ext}>${c.details}${out}</a></div>`;
+}
+function windowsSection(){
+ const c=catCopy[lang];
+ return `<section class="block ruled" id="windows" aria-labelledby="windowsLabel">
+  <div class="sectionHead"><h2 class="heading-2" id="windowsLabel">${c.section}</h2></div>
+  <article class="catFeature">
+    <button class="catArt" data-id="catcafe" type="button" aria-haspopup="dialog" aria-label="${u[23]} · ${c.title}">
+      <img src="${img(catAssets[catChoice])}" loading="lazy" decoding="async" width="1586" height="992" alt="${c.alt[catChoice]}"><span>${icons['magnifying-glass-plus']}</span>
+    </button>
+    <div class="catCopy">
+      <h3>${c.title}</h3>
+      <p class="catLine" aria-live="polite">${c.lines[catChoice]}</p>
+      <div class="catChoices" role="group" aria-label="${c.title}">
+        ${catAssets.map((art,i)=>`<button type="button" data-poster="${i}" aria-label="${c.alt[i]}" aria-pressed="${catChoice===i}"><img alt="" loading="lazy" decoding="async" width="256" height="160" src="${img(art+'-sm')}"></button>`).join('')}
+      </div>
+      ${windowsLinks()}
+      <p class="catSpecs">Windows 10 / 11 &nbsp; · &nbsp; ${c.portable} &nbsp; · &nbsp; v2.29.1</p>
+    </div>
+  </article>
+ </section>`;
+}
+function selectPoster(i){
+ const c=catCopy[lang];
+ catChoice=(i+catAssets.length)%catAssets.length;
+ const art=$('.catArt img');
+ art.src=img(catAssets[catChoice]);art.alt=c.alt[catChoice];
+ $('.catLine').textContent=c.lines[catChoice];
+ for(const b of document.querySelectorAll('.catChoices button'))b.setAttribute('aria-pressed',String(Number(b.dataset.poster)===catChoice));
+}
+page.addEventListener('keydown',event=>{
+ const choice=event.target.closest('[data-poster]');
+ if(!choice||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+ event.preventDefault();
+ const i=event.key==='Home'?0:event.key==='End'?2:+choice.dataset.poster+(event.key==='ArrowRight'?1:-1);
+ selectPoster(i);
+ $(`[data-poster="${catChoice}"]`).focus({preventScroll:true});
+});
+
+const order=['all','apps','windows','web','games'],data={...web,...games,catcafe:[-1,...catAssets]};
 let lang='en-NZ',filter=order.includes(location.hash.slice(1))?location.hash.slice(1):'all',t,u,l,active,slide=0;
 try{const value=localStorage.getItem('wl.language');if(Object.hasOwn(words,value))lang=value}catch{}
 const query=new URL(location.href).searchParams.get('lang');if(Object.hasOwn(words,query))lang=query;
@@ -26,6 +178,10 @@ const img=(filename,small=false)=>{
  return 'assets/'+prefix+filename+'.webp';
 };
 function project(code){
+ if(code==='catcafe'){
+  const c=catCopy[lang];
+  return [c.title,c.section,c.subtitle,c.lines[slide],c.hint];
+ }
  const [n]=data[code];
  return n===11?l.slice(5):t.work[n];
 }
@@ -69,11 +225,12 @@ function render(){
  </div></div></section>
  <div class="wrap" id="catalogue">
  <section id="work" class="intro"><div class="sectionHead"><h2 class="heading-2">${l[1]}</h2>
- <div class="browse" role="group" aria-label="${u[7]}">${order.map((key,n)=>`<button type="button" data-show="${key}">${[u[8],t.nav[0],u[10],u[9]][n]}</button>`).join('')}</div></div></section>
+ <div class="browse" role="group" aria-label="${u[7]}">${order.map((key,n)=>`<button type="button" data-show="${key}">${[u[8],t.nav[0],catCopy[lang].filter,u[10],u[9]][n]}</button>`).join('')}</div></div></section>
 
  <section class="block" id="apps">
  <div class="sectionHead"><h2 class="heading-2">${l[2]}</h2><a href="https://apps.apple.com/nz/developer/wenjie-lu/id6812905914" ${ext}>App Store ${out}</a></div>
  <div class="appgrid">${apps.map(([name,asset,id],n)=>`<a class="app" href="https://apps.apple.com/nz/app/id${id}" ${ext} title="${u[13]}"><img src="assets/${asset}.webp" width="56" height="56" alt=""><span><strong class="heading-6">${name}</strong><span class="body-6">${t.appText[n]}</span></span>${out}</a>`).join('')}</div></section>
+ ${windowsSection()}
  <section class="block ruled" id="web"><div class="sectionHead"><h2 class="heading-2">${l[3]}</h2></div><div class="grid">${Object.keys(web).map(card).join('')}</div></section>
  <section class="block ruled" id="games"><div class="sectionHead"><h2 class="heading-2">${l[4]}</h2></div><div class="grid">${Object.keys(games).map(card).join('')}</div><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade} ${out}</a></section>
  </div></main><footer id="contact"><div class="wrap">
@@ -91,13 +248,13 @@ function setView(key){
 }
 function openProject(zoom=false){
  const [title,role,short,desc,caution]=project(active);
- const collection=data[active].slice(1),alt=active==='earthco'?t.earthcoAlt[slide]:active==='store'?t.alt[6+slide]:title;
+ const collection=data[active].slice(1),alt=active==='catcafe'?catCopy[lang].alt[slide]:active==='earthco'?t.earthcoAlt[slide]:active==='store'?t.alt[6+slide]:title;
  const arrows=collection.length>1?`<button data-dir="-1" aria-label="${u[18]}">${icons['arrow-left']}</button><span class="caption-3" aria-live="polite">${slide+1} / ${collection.length}</span><button data-dir="1" aria-label="${u[19]}">${icons['arrow-right']}</button>`:'';
  modal.innerHTML=`<button class="close" aria-label="${u[3]}">${icons.x}</button><div class="detail ${zoom?'zoom':''}">
  <div class="gallery"><div class="pan"><button id="large" aria-label="${zoom?u[24]:u[23]}"><img src="${img(collection[slide])}" alt="${alt}"></button></div>
  <div class="controls">${arrows}<button id="zoom" aria-label="${zoom?u[24]:u[23]}">${icons[zoom?'arrow-left':'magnifying-glass-plus']}</button></div></div>
  <div class="copy"><small class="caption-3">${role}</small><h2 id="dialogTitle" class="heading-3">${title}</h2><p class="title-2">${short}</p><p class="body-3">${desc}</p>
- ${caution?`<p class="body-6">${caution}</p>`:''}${active in games?`<div class="posts"><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade}${out}</a></div>`:''}</div></div>`;
+ ${caution?`<p class="body-6">${caution}</p>`:''}${active==='catcafe'?windowsLinks():''}${active in games?`<div class="posts"><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade}${out}</a></div>`:''}</div></div>`;
  if(!modal.open)modal.showModal();modal.scrollTop=0;
 }
 function move(dir){
@@ -109,13 +266,24 @@ function move(dir){
 page.onclick=e=>{
  const b=e.target.closest('button');
  if(!b)return;
- if(b.dataset.show)setView(b.dataset.show);
- if(b.dataset.id){active=b.dataset.id;slide=0;openProject()}
+ if(b.dataset.poster!==undefined){selectPoster(Number(b.dataset.poster));return}
+ if(b.dataset.show){
+   setView(b.dataset.show);
+   if(b.dataset.show==='windows'||location.hash==='#windows'){
+     const url=new URL(location.href);url.hash=b.dataset.show==='all'?'work':b.dataset.show;
+     history.replaceState(history.state,'',url);
+   }
+ }
+ if(b.dataset.id){active=b.dataset.id;slide=active==='catcafe'?catChoice:0;openProject()}
 };
 page.onchange=e=>{
  if(e.target.id!=='language')return;
  lang=e.target.value;
  try{localStorage.setItem('wl.language',lang)}catch{}
+ if(!local){
+   const url=new URL(location.href);
+   if(url.searchParams.has('lang')){url.searchParams.set('lang',lang);history.replaceState(history.state,'',url)}
+ }
  render();$('#language').focus({preventScroll:true});
 };
 modal.onclick=e=>{
@@ -124,7 +292,7 @@ modal.onclick=e=>{
  if(b.dataset.dir)move(+b.dataset.dir);
  if(['large','zoom'].includes(b.id)){openProject(!$('.zoom'));$('#zoom').focus({preventScroll:true})}
 };
-modal.onclose=()=>modal.innerHTML='';
+modal.onclose=()=>{if(active==='catcafe')selectPoster(slide);modal.innerHTML=''};
 modal.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}};
 function menu(open){
  const button=$('.menu');

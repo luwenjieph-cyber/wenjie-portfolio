@@ -269,3 +269,60 @@ header nav a{white-space:nowrap}
  .programBrand .arcadeLink img.arcadeIcon{display:none}
 }
 
+/* Windows catalogue. The large poster and its three selectors share the built-in viewer. */
+#windows{scroll-margin-top:1rem}
+.catFeature{display:grid;align-items:center;grid-template-columns:minmax(0,1.38fr) minmax(340px,1fr);gap:clamp(32px,4.4vw,74px)}
+.catArt,.catChoices button{display:block;overflow:hidden;background:#142329;position:relative;aspect-ratio:1.6;isolation:isolate}
+.catArt{width:100%;border-radius:18px;cursor:zoom-in}
+.catFeature img{height:100%;width:100%;object-fit:cover}
+.catArt span{position:absolute;display:grid;place-items:center;inset:auto 16px 16px auto;border-radius:50%;width:42px;height:42px;background:#101415cc;color:white}
+.catArt:hover span,.catArt:focus-visible span{background:var(--amber);color:var(--ink)}
+.catArt svg{width:22px;height:22px}
+.catCopy h3{margin:0;font-size:clamp(2rem,3.5vw,3.6rem);letter-spacing:-.04em;line-height:1.16;font-weight:700}
+.catCopy h3:lang(zh){letter-spacing:0}
+.catLine{margin:.85rem 0 1.25rem;max-width:32em;color:#d7dddc;font-size:clamp(1rem,1.25vw,1.2rem);line-height:1.6;min-height:3.2em;text-wrap:pretty}
+.catChoices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:360px}
+.catChoices button{border-radius:9px;width:100%}
+.catChoices button::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid transparent}
+.catChoices button[aria-pressed=true]::after{border-color:var(--amber);box-shadow:inset 0 0 0 2px var(--ink)}
+.catChoices button[aria-pressed=false]{opacity:.7}
+.catChoices button:is(:focus-visible,:hover){opacity:1}
+.catActions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:1.65rem}
+.catActions .primary{padding:12px 20px;font-weight:700;min-height:48px}
+.catActions .primary svg{width:20px;height:20px}
+.catNotes{min-height:44px;font-weight:600;gap:5px;line-height:1.4}
+.catNotes:hover,.catNotes:focus-visible{color:var(--amber);text-decoration:underline;text-underline-offset:4px}
+.catNotes svg{width:17px;height:17px}
+.catSpecs{font-size:.9rem;line-height:1.55;color:var(--dim);margin:.85rem 0 0}
+#catalogue>.intro .sectionHead{row-gap:20px}
+@media(min-width:761px) and (max-width:1100px){
+ .catFeature{grid-template-columns:minmax(0,1.15fr) minmax(310px,1fr);gap:28px}
+ .catLine{font-size:1rem;margin:.6rem 0 1rem;min-height:4.8em}
+ .catChoices{max-width:298px;gap:9px}
+ .catActions{margin-top:1.15rem;gap:5px 12px}
+ .catActions .primary{padding-inline:14px}
+}
+@media(max-width:860px){
+ .catFeature{grid-template-columns:minmax(0,1fr);gap:20px}
+ .catCopy{display:flex;flex-direction:column}
+ .catChoices{order:-1;width:min(100%,370px);margin:0 auto 22px;gap:10px}
+ .catCopy h3{font-size:2rem}
+ .catLine{margin:.55rem 0 0;min-height:3.2em}
+ .catActions{gap:5px 16px;margin-top:1rem}
+ .catActions .primary{padding-inline:16px}
+ .catSpecs{margin-top:.55rem}
+ .catArt{border-radius:13px}
+ .catArt span{inset:auto 10px 10px auto;width:36px;height:36px}
+ .catArt svg{width:19px;height:19px}
+}
+@media(max-width:430px){
+ .catFeature{gap:12px}
+ .catLine{min-height:4.8em}
+ .catLine:lang(zh){min-height:3.2em}
+ .catChoices{margin-bottom:20px}
+ .catActions .primary{width:100%}
+ .catActions{justify-content:center;gap:0}
+ .catSpecs{text-align:center;margin-top:.1rem}
+ .catNotes{font-size:.95rem}
+ .catSpecs:lang(mi){font-size:.875rem}
+}
