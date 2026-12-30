@@ -40,23 +40,53 @@ function header(){
  ${homeLink()}<nav id="nav">${links.map(([id,title])=>`<a class="title-4" href="#${id}">${title}</a>`).join('')}</nav>
  <div class="tools">${languagePicker('language')}<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${i('list')}${i('x')}</button></div></header>`;
 }
-const cvTitles={
- 'en-NZ':['Civil CV','Games & Web CV','View'],
- 'zh-Hans':['土木工程简历','游戏与互联网简历','预览'],
- mi:['CV pūkaha','CV kēmu me te tukutuku','Tirohia'],
- es:['CV de ingeniería','CV de juegos y web','Ver'],
- hi:['सिविल सीवी','गेम और वेब सीवी','देखें']
+const cvEditions=[
+ {id:'field',file:'Wenjie-Lu-Civil-Only.pdf',download:'Wenjie-Lu-Civil-Only.pdf',version:1},
+ {id:'civil',file:'Wenjie-Lu-Civil-CV.pdf',download:'Wenjie-Lu-Civil-CV.pdf',version:2},
+ {id:'it',file:'Wenjie-Lu-CV.pdf',download:'Wenjie-Lu-Software-Web-CV.pdf',version:6},
+ {id:'combined',file:'Wenjie-Lu-Combined-CV.pdf',download:'Wenjie-Lu-Combined-CV.pdf',version:1}
+];
+const cvStrings={
+ 'en-NZ':{names:['Civil site work','Civil & digital tools','Software & web','Combined CV'],detail:['Earthworks, drainage and water supply','Field experience and Site QA Log','Apps, websites and technical art','Civil engineering and software'],label:'English CVs',open:'View',save:'Download'},
+ 'zh-Hans':{names:['纯土木工程','土木工程与工具','软件与网站开发','综合简历'],detail:['现场施工与工程实践','工程经历与数字工具','应用、网站与技术美术','土木工程与软件开发'],label:'英文简历',open:'查看',save:'下载'},
+ mi:{names:['Mahi ā-papa','Pūkaha ā iwi','Pūmanawa me te tukutuku','CV whānui'],detail:['Ngā wheako me ngā pūkenga ā-papa','Ngā mahi me ngā taputapu matihiko','Taupānga, paetukutuku me te toi hangarau','Pūkaha ā iwi me te pūmanawa'],label:'Ngā CV reo Ingarihi',open:'Tirohia',save:'Tikiake'},
+ es:{names:['Obra civil','Ingeniería civil','Software y web','CV combinado'],detail:['Trabajo y experiencia en obra','Obras y herramientas digitales','Aplicaciones, sitios web y arte técnico','Ingeniería civil y software'],label:'CV en inglés',open:'Ver',save:'Descargar'},
+ hi:{names:['सिर्फ़ सिविल','सिविल इंजीनियरिंग','सॉफ़्टवेयर और वेब','संयुक्त सीवी'],detail:['साइट का काम और व्यावहारिक कौशल','अनुभव और डिजिटल उपकरण','ऐप, वेबसाइट और तकनीकी कला','सिविल इंजीनियरिंग और सॉफ़्टवेयर'],label:'अंग्रेज़ी में सीवी',open:'देखें',save:'डाउनलोड'}
 };
-const cvFiles=['Wenjie-Lu-Civil-CV.pdf?v=1','Wenjie-Lu-CV.pdf?v=5'];
-function cvLinks(){
- return `<div class="cvLinks">${cvFiles.map((url,index)=>`<div class="cvChoice">
- <a class="cvPreview" href="${url}" ${ext} aria-label="${cvTitles[lang][2]} · ${cvTitles[lang][index]}">${cvTitles[lang][index]} ${out}</a>
- <a class="cvDownload" href="${url}" download aria-label="${u[4]} · ${cvTitles[lang][index]}" title="${u[21]}">${i('download-simple')}</a>
- </div>`).join('')}</div>`;
+const cvURL=entry=>entry.file+'?v='+entry.version;
+const cvArt=(entry,small=false)=>!small&&entry.id==='it'?'assets/cv-page.png?v=20261230':'assets/cv/'+entry.id+(small?'-small':'')+'.png?v=1';
+const cvSelected=new URLSearchParams(location.search).get('cv');
+let activeCV=Math.max(0,cvEditions.findIndex(e=>e.id===cvSelected));
+function cvLinks(compact=false){
+ const s=cvStrings[lang];
+ return `<div class="cvLibrary ${compact?'cvCompact':''}" role="group" aria-label="${s.label}">
+ <div class="cvListTitle caption-3">${s.label} · PDF</div>
+ <div class="cvRows">${cvEditions.map((item,n)=>`<div data-edition="${n}" class="cvRow${n===activeCV?' isPreviewed':''}">
+ <a class="cvOpen" href="${cvURL(item)}" ${ext} aria-label="${s.open} · ${s.names[n]} (PDF)">
+ ${compact?'':`<img src="${cvArt(item,true)}" width="34" height="48" alt="" decoding="async">`}
+ <span class="cvName"><strong>${s.names[n]}</strong>${compact?'':`<small>${s.detail[n]}</small>`}</span>${out}</a>
+ <a class="cvSave" download="${item.download}" href="${cvURL(item)}" title="${s.save} · ${s.names[n]}" aria-label="${s.save} · ${s.names[n]} (PDF)">${i('download-simple')}<span>${s.save}</span></a>
+ </div>`).join('')}</div></div>`;
 }
+function cvPaper(){
+ const s=cvStrings[lang],item=cvEditions[activeCV];
+ return `<a class="paper" href="${cvURL(item)}" ${ext} aria-label="${s.open} · ${s.names[activeCV]} (PDF)"><img src="${cvArt(item)}" width="993" height="1404" alt="" loading="lazy" decoding="async"><span class="button-sm">${s.names[activeCV]} ${out}</span></a>`;
+}
+function switchPaper(e){
+ const entry=e.target.closest('.cvHero [data-edition]');
+ if(!entry||e.pointerType==='touch'||!matchMedia('(min-width:761px)').matches)return;
+ const n=Number(entry.dataset.edition),paper=$('.cvHero .paper');
+ if(n===activeCV||!paper)return;
+ activeCV=n;
+ document.querySelectorAll('.cvRow').forEach(row=>row.classList.toggle('isPreviewed',Number(row.dataset.edition)===n));
+ paper.outerHTML=cvPaper();
+}
+page.addEventListener('pointerover',switchPaper);
+page.addEventListener('focusin',switchPaper);
+
 function footer(){
  return `<footer id="contact"><div class="wrap block">
- <div class="sectionHead"><h2 class="heading-2">${u[15]}</h2>${civil?`<a class="outline button-sm" href="${galleryURL()}">${i('camera')}${l.photos}</a>` :cvLinks()}</div>
+ <div class="sectionHead"><h2 class="heading-2">${u[15]}</h2>${civil?`<a class="outline button-sm" href="${galleryURL()}">${i('camera')}${l.photos}</a>` :cvLinks(true)}</div>
  <div class="contact"><a href="mailto:${email}">${i('envelope-simple')}${email}</a><span>${i('map-pin')}${t.area}</span></div>
  <div class="bottom body-6 ruled"><div class="footerIdentity">${homeLink()} <span>© Wenjie Lu</span>${languagePicker('footerLanguage')}</div><a href="#top">${u[16]}${i('arrow-up')}</a></div></div></footer>`;
 }
@@ -77,7 +107,7 @@ function cvPage(){
  <p class="profileLocation">${i('map-pin')} ${t.area}</p>
  <p class="introNote">${l.intro}</p>
  ${cvLinks()}<div class="actions"><a class="textlink button-md" href="mailto:${email}">${i('envelope-simple')} ${email}</a></div></div>
- <a class="paper" href="Wenjie-Lu-CV.pdf?v=5" ${ext} aria-label="${cvTitles[lang][1]}"><img src="assets/cv-page.png?v=qr2" width="1012" height="1432" alt=""><span class="button-sm">${cvTitles[lang][1]} ${out}</span></a>
+ ${cvPaper()}
  </div></section>
  <section class="wrap block" id="experience"><div class="timeline employers"><h2 class="heading-3">${u[14]}</h2><div>
  ${t.jobs.map(([date,title,desc],n)=>`<article><small class="caption-3">${date}</small><div class="jobHeading"><img class="employerMark ${n?'plumbingMark':'earthMark'}" src="assets/${n?'allgood-wordmark.webp':'earthco-wordmark.png'}" alt="" width="${n?320:500}" height="${n?293:112}"><h3 class="heading-5">${jobs[n]}</h3></div><p class="body-1">${n===1?({'en-NZ':'Civil Site Assistant','zh-Hans':'土木施工现场助理',mi:'Kaiāwhina ā-papa',es:'Asistente de obra',hi:'साइट सहायक'})[lang]:title}</p><p class="body-3">${desc}</p></article>`).join('')}</div></div>

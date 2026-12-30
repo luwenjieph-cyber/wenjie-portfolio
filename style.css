@@ -339,33 +339,84 @@ header .lang,header a{text-shadow:0 2px 8px #041116}
 }
 @media(max-width:360px){.homeLink{gap:6px}.civilHero .heading-1{font-size:40px}.actions .primary{gap:8px}}
 @media print{header,footer,.actions,.paper,.heroMedia,dialog{display:none!important}.cvHero .heroInner,.heroInner{min-height:0;padding:24px 0}.lead,.cvHero .lead{width:100%;margin:0}.block{padding-block:24px}article{break-inside:avoid}}
-/* Both CVs are available directly, including without a PDF plug-in. */
-.cvLinks,.cvChoice{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.cvHero .cvLinks{margin-top:28px}
-.cvChoice{gap:0;border:1px solid var(--stroke);border-radius:24px;color:var(--paper);background:#0d1e21;flex-wrap:nowrap}
-.cvChoice:first-child{background:var(--amber);color:var(--ink);border-color:transparent}
-.cvChoice a{min-height:44px;font-size:14px;line-height:20px;font-weight:650;justify-content:center}
-.cvChoice a:hover{text-decoration:underline;text-underline-offset:4px}
-.cvChoice .cvPreview{padding-inline:16px 12px}
-.cvChoice .cvPreview svg{width:16px;height:16px}
-.cvChoice .cvDownload{min-width:44px;position:relative}
-.cvChoice .cvDownload::before{content:"";height:20px;position:absolute;left:0;border-left:1px solid currentColor;opacity:.32}
-.cvDownload:hover svg{transform:translateY(2px)}
-.cvHero .actions{display:flex;margin-top:12px}
-@media(max-width:760px){.cvHero .paper{display:none}.cvHero .actions{margin-top:16px}.cvLinks{gap:8px}}
-@media(max-width:420px){.cvChoice .cvPreview{padding-inline:12px 8px;gap:4px}.cvChoice .cvPreview svg{display:none}}
-
-
-
-@media(max-width:580px){
- .cvChoice .cvPreview{padding-inline:12px 8px}
- .cvChoice .cvPreview svg{display:none}
- .cvChoice .cvDownload{min-width:40px}
- header .tools .menu{width:40px}
+/* The text and arrow open a PDF. The download target is a second, independent link. */
+.cvHero .heroInner{padding-top:116px;padding-bottom:56px;gap:clamp(44px,7vw,112px)}
+.cvHero .lead{width:55%;max-width:640px}
+.cvHero .heading-1{font-size:clamp(64px,6.4vw,96px);margin-bottom:16px}
+.cvHero .profileLocation{margin-bottom:12px}
+.cvHero .introNote{font-size:16px!important;line-height:24px!important}
+.cvLibrary{margin-top:24px;width:100%;max-width:560px}
+.cvListTitle{text-transform:none;letter-spacing:.06em;margin-bottom:10px;color:#d8e2e1}
+.cvRows{display:grid;border-top:1px solid var(--stroke)}
+.cvRow{display:flex;align-items:center;justify-content:space-between;min-width:0;gap:12px;border-bottom:1px solid var(--stroke)}
+.cvRow a{min-height:46px}
+.cvOpen{flex:1;min-width:0;display:flex;gap:14px;padding:10px 0}
+.cvOpen img{flex:none;border-radius:2px;background:#eee;box-shadow:0 0 0 1px #ffffff38}
+.cvOpen svg{margin-left:auto;margin-right:4px;width:16px;height:16px;color:#c0d2d1}
+.cvName{min-width:0}
+.cvName strong,.cvName small{display:block;text-align:left}
+.cvName strong{font-size:16px;line-height:22px;font-weight:650}
+.cvName small{margin-top:2px;font-size:14px;line-height:19px;color:#bdccce;text-wrap:pretty}
+.cvOpen:hover,.cvOpen:focus-visible,.cvOpen:hover svg,.cvOpen:focus-visible svg{color:var(--amber)}
+.cvSave{justify-content:center;flex-shrink:0;min-width:46px;padding-inline:12px;font-size:14px;line-height:20px;border:1px solid #ffffff42;border-radius:48px}
+.cvSave:hover,.cvSave:focus-visible{background:#fff;color:#091415}
+.cvSave svg{width:18px;height:18px}
+.cvHero .actions{margin-top:12px}
+.cvHero .paper{width:clamp(260px,31vw,428px);margin-right:3%;cursor:pointer;flex:none}
+.cvHero .paper img{width:100%;height:auto;aspect-ratio:210/297;max-width:100%}
+.cvHero .paper span{position:static;background:none;box-shadow:none;padding:0;white-space:normal}
+.cvHero .paper{gap:14px}
+.cvCompact{max-width:none;margin-top:0;width:100%}
+.cvCompact .cvRows{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.cvCompact .cvOpen{min-height:60px}
+.cvCompact .cvSave{border:none}
+.cvCompact .cvOpen svg{margin-left:0;width:14px}
+.cvCompact .cvName strong{font-size:14px}
+.noCvScript{padding:32px;margin-inline:auto;max-width:820px}
+.noCvScript a{display:flex;min-height:48px;align-items:center}
+@media(min-width:761px){
+ .cvHero .cvRow.isPreviewed .cvName strong,.cvHero .cvRow.isPreviewed .cvOpen svg{color:var(--amber)}
+ .cvHero .cvRow.isPreviewed .cvSave{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+ .cvHero .cvRow.isPreviewed .cvSave:is(:hover,:focus-visible){background:#ffc36b;border-color:#ffc36b}
 }
-@media(max-width:370px){.cvChoice .cvPreview{padding-inline:8px 4px}}
+@media(max-width:1120px){
+ .cvHero .paper{margin-right:0;width:34%}
+ .cvHero .lead{width:58%}
+ .cvHero .heroInner{gap:6%}
+}
+@media(max-width:980px){
+ .cvSave span{display:none}
+ .cvSave{padding-inline:0}
+ .cvOpen{gap:10px}
+ .cvHero .heading-1{font-size:64px}
+}
+@media(max-width:760px){
+ .cvHero .heroInner{padding-top:90px;padding-bottom:32px}
+ .cvHero .lead{width:100%;max-width:none}
+ .cvHero .heading-1{font-size:clamp(44px,13.5vw,64px);margin-bottom:12px}
+ .cvHero .paper{display:none}
+ .cvHero .cvLibrary{max-width:none;margin-top:24px}
+ .cvHero .cvOpen{padding-block:10px}
+ .cvListTitle{font-size:12px;line-height:16px}
+ .cvRow{gap:8px}
+ .cvName strong{font-size:15px;line-height:21px}
+ .cvName small{font-size:13px;line-height:18px}
+ .cvOpen img{width:32px;height:45px}
+ .cvOpen svg{width:14px}
+ .cvSave{width:44px;min-width:44px;height:44px;min-height:44px;color:var(--amber);border-color:#ffb14966}
+ .cvSave:hover{color:var(--ink)}
+ .cvHero .introNote{font-size:15px!important;line-height:22px!important}
+ .cvCompact .cvRows{grid-template-columns:1fr}
+ .cvCompact .cvOpen{min-height:50px}
+ .cvCompact .cvName strong{font-size:14px}
+ .cvCompact .cvSave{border:none}
+}
+@media(max-width:374px){.cvOpen{gap:8px}.cvName small{font-size:12px;line-height:17px}.cvName strong{font-size:14px}.cvHero .cvOpen img{width:28px;height:40px}}
+@media print{.cvLibrary,.paper{display:none!important}}
+
+
 .lang{overflow:hidden}.lang select{appearance:none;-webkit-appearance:none;min-width:0}
-@media(min-width:761px){.cvHero .paper span{bottom:auto;top:100%;background:none;box-shadow:none;padding-block:12px;white-space:nowrap}}
+
 
 /* Employer wordmarks use their own proportions. */
 .jobHeading{position:relative;display:flex;gap:16px;align-items:center;margin-bottom:4px}
