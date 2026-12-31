@@ -17,12 +17,12 @@ const games={ferry:[0,'poster','pier'],watch:[5,'mist'],knock:[3,'knock'],pinyin
 
 const catCopy={
  "en-NZ": {
-  "section": "Windows tools",
-  "filter": "Windows",
+  "section": "Desktop & mobile pet",
+  "filter": "Desktop & mobile",
   "title": "Cat Café",
-  "subtitle": "A little black cat for your desktop.",
+  "subtitle": "Take your little black cat from your desk to your phone.",
   "lines": [
-   "Set a focus timer and your tiny builder gets to work. Take a break with a spot of fishing.",
+   "Chestnut lays bricks while you focus. When you take a break, go fishing together.",
    "Serve strawberry milk in a seaside café. Learn 12 recipes and get to know 16 regulars.",
    "Take a walk, bring home a treasure and read the story your pet wrote about it."
   ],
@@ -34,16 +34,18 @@ const catCopy={
   "download": "Download for Windows",
   "details": "Release notes",
   "portable": "Portable",
-  "short": "A desktop pet, focus timer and tiny seaside café.",
-  "hint": "Free to play. No sign-in. English, Chinese and Spanish."
+  "hint": "Free to play on Windows and Android. Saves stay on each device.",
+  "preview": "Preview",
+  "ios": "iOS · Awaiting review",
+  "android": "Download for Android"
  },
  "zh-Hans": {
-  "section": "Windows 端工具",
-  "filter": "Windows",
+  "section": "桌面 / 手机宠物",
+  "filter": "桌面与手机",
   "title": "猫咖",
-  "subtitle": "养一只住在桌面的小黑猫。",
+  "subtitle": "在电脑桌面养一只小黑猫，也能把它带到手机上。",
   "lines": [
-   "你专注工作，它戴上小黄帽砌砖。休息时，带它去湖边钓鱼。",
+   "你专注工作，栗团戴上小黄帽砌砖。休息时，带它去湖边钓鱼。",
    "在海边开一家小店。从一杯草莓牛奶开始，学会 12 款饮品，认识 16 位熟客。",
    "带小猫去灯塔下散步。捡到的宝贝摆进小窝，背后的故事藏在日记里。"
   ],
@@ -55,14 +57,16 @@ const catCopy={
   "download": "下载 Windows 版",
   "details": "版本说明",
   "portable": "免安装",
-  "short": "一只陪你专注、钓鱼和经营小店的桌面宠物。",
-  "hint": "免费使用，无需登录。支持中文、英语和西班牙语。"
+  "hint": "免费游玩，无需登录。电脑和手机分别存档。",
+  "preview": "预览版",
+  "ios": "iOS · 等待审核",
+  "android": "下载安卓预览版"
  },
  "mi": {
-  "section": "Ngā utauta Windows",
-  "filter": "Windows",
+  "section": "He mōkai mō te papamahi me te waea",
+  "filter": "Papamahi me te waea",
   "title": "Cat Café",
-  "subtitle": "He ngeru pango iti kei tō papamahi.",
+  "subtitle": "He hoa ngeru pango mō tō rorohiko me tō waea.",
   "lines": [
    "Whakaritea te wā arotahi. Ka mahi tō ngeru i a koe e mahi ana. Ka mutu, haere ki te hī ika.",
    "Whakahaerehia he kawhe i te taha moana. Akohia ngā tohutaka 12, ā, tūtaki ki ngā kiritaki 16.",
@@ -76,16 +80,18 @@ const catCopy={
   "download": "Tikiake mō Windows",
   "details": "Ngā panonitanga",
   "portable": "Kāore he tāutanga",
-  "short": "He ngeru papamahi, he matawā me te kawhe i te taha moana.",
-  "hint": "He utu kore, kāore he takiuru. Kei te reo Ingarihi, te reo Hainamana me te reo Pāniora."
+  "hint": "He koreutu. Ka tiakina tō kēmu ki ia pūrere.",
+  "preview": "Putanga arokite",
+  "ios": "iOS · Kei te tatari mō te arotake",
+  "android": "Tikiake mō Android"
  },
  "es": {
-  "section": "Herramientas para Windows",
-  "filter": "Windows",
+  "section": "Mascota de escritorio y móvil",
+  "filter": "Escritorio y móvil",
   "title": "Café Gatuno",
-  "subtitle": "Un gatito negro en tu escritorio.",
+  "subtitle": "Un gatito negro en tu ordenador o en tu móvil.",
   "lines": [
-   "Activa el temporizador y tu gato se pone a construir. Cuando descanses, llévalo a pescar.",
+   "Castaña se pone el casco mientras te concentras. En tu descanso, salid a pescar juntos.",
    "Abre una cafetería junto al mar. Prepara 12 bebidas y conoce a 16 clientes habituales.",
    "Pasea hasta el faro, trae un tesoro a casa y descubre su historia en el diario de tu gato."
   ],
@@ -96,15 +102,17 @@ const catCopy={
   ],
   "download": "Descargar para Windows",
   "details": "Novedades",
-  "portable": "Sin instalación",
-  "short": "Una mascota de escritorio, un temporizador y una cafetería junto al mar.",
-  "hint": "Gratis y sin iniciar sesión. Disponible en inglés, chino y español."
+  "portable": "Portátil",
+  "hint": "Juega gratis y sin cuenta. Cada dispositivo guarda su propia partida.",
+  "preview": "Versión previa",
+  "ios": "iOS · En espera de revisión",
+  "android": "Descargar para Android"
  },
  "hi": {
-  "section": "Windows टूल",
-  "filter": "Windows",
+  "section": "डेस्कटॉप और मोबाइल पालतू साथी",
+  "filter": "डेस्कटॉप और मोबाइल",
   "title": "Cat Café",
-  "subtitle": "आपके डेस्कटॉप पर एक नन्ही काली बिल्ली।",
+  "subtitle": "आपके कंप्यूटर और फ़ोन पर एक नन्ही काली बिल्ली।",
   "lines": [
    "फ़ोकस टाइमर शुरू करें। आपके काम करते समय बिल्ली ईंटें लगाती है। ब्रेक में उसके साथ मछली पकड़ें।",
    "समुद्र किनारे कैफ़े चलाएँ। 12 तरह के पेय बनाना सीखें और 16 नियमित ग्राहकों से मिलें।",
@@ -117,34 +125,45 @@ const catCopy={
   ],
   "download": "Windows के लिए डाउनलोड करें",
   "details": "रिलीज़ की जानकारी",
-  "portable": "बिना इंस्टॉल किए",
-  "short": "डेस्कटॉप पर एक साथी, फ़ोकस टाइमर और समुद्र किनारे कैफ़े।",
-  "hint": "मुफ़्त, बिना लॉगिन के। अंग्रेज़ी, चीनी और स्पैनिश में उपलब्ध।"
+  "portable": "पोर्टेबल",
+  "hint": "मुफ़्त खेलें। हर डिवाइस पर आपकी प्रगति अलग से सेव होती है।",
+  "preview": "पूर्वावलोकन",
+  "ios": "iOS · समीक्षा की प्रतीक्षा में",
+  "android": "Android के लिए डाउनलोड करें"
  }
 };
 const catAssets=['cat-cafe/focus','cat-cafe/cafe','cat-cafe/explore'];
 const catRelease='https://github.com/luwenjieph-cyber/cat-cafe-cats/releases';
 let catChoice=0;
-function windowsLinks(){
- const c=catCopy[lang];
- return `<div class="catActions"><a class="primary button-md" href="${catRelease}/latest/download/CatCafe.exe">${icons['download-simple']}${c.download}</a><a class="catNotes" href="${catRelease}/latest" ${ext}>${c.details}${out}</a></div>`;
+function petDownloads(){
+ const c=catCopy[lang],icon=icons['download-simple'];
+ return `<div class="catDownloads">
+  <div class="catActions">
+   <a class="catBuild catWin" href="${catRelease}/latest/download/CatCafe.exe" aria-label="${c.download} · 2.29.1">
+    ${icon}<span><strong>Windows</strong><small>${c.portable} · 2.29.1</small></span>
+   </a>
+   <a class="catBuild catDroid" href="${catRelease}/download/android-v1.0.1/CatCafe-1.0.1-Android.apk" aria-label="${c.android} · 1.0.1">
+    ${icon}<span><strong>Android</strong><small>${c.preview} · 1.0.1</small></span>
+   </a>
+  </div>
+  <div class="catMeta"><span>${c.ios}</span><a class="catNotes" href="${catRelease}" ${ext}>${c.details}${out}</a></div>
+ </div>`;
 }
-function windowsSection(){
+function petSection(){
  const c=catCopy[lang];
  return `<section class="block ruled" id="windows" aria-labelledby="windowsLabel">
   <div class="sectionHead"><h2 class="heading-2" id="windowsLabel">${c.section}</h2></div>
-  <article class="catFeature">
+  <article class="catFeature" id="cat-cafe" aria-labelledby="catTitle">
     <button class="catArt" data-id="catcafe" type="button" aria-haspopup="dialog" aria-label="${u[23]} · ${c.title}">
       <img src="${img(catAssets[catChoice])}" loading="lazy" decoding="async" width="1586" height="992" alt="${c.alt[catChoice]}"><span>${icons['magnifying-glass-plus']}</span>
     </button>
     <div class="catCopy">
-      <h3>${c.title}</h3>
+      <div class="catTitle"><img src="cat-cafe/icon.png?v=2" alt="" width="60" height="60" loading="lazy"><div><span class="catCategory">${c.section}</span><h3 id="catTitle">${c.title}</h3></div></div>
       <p class="catLine" aria-live="polite">${c.lines[catChoice]}</p>
       <div class="catChoices" role="group" aria-label="${c.title}">
         ${catAssets.map((art,i)=>`<button type="button" data-poster="${i}" aria-label="${c.alt[i]}" aria-pressed="${catChoice===i}"><img alt="" loading="lazy" decoding="async" width="256" height="160" src="${img(art+'-sm')}"></button>`).join('')}
       </div>
-      ${windowsLinks()}
-      <p class="catSpecs">Windows 10 / 11 &nbsp; · &nbsp; ${c.portable} &nbsp; · &nbsp; v2.29.1</p>
+      ${petDownloads()}
     </div>
   </article>
  </section>`;
@@ -167,7 +186,7 @@ page.addEventListener('keydown',event=>{
 });
 
 const order=['all','apps','windows','web','games'],data={...web,...games,catcafe:[-1,...catAssets]};
-let lang='en-NZ',filter=order.includes(location.hash.slice(1))?location.hash.slice(1):'all',t,u,l,active,slide=0;
+let lang='en-NZ',filter=location.hash==='#cat-cafe'?'windows':order.includes(location.hash.slice(1))?location.hash.slice(1):'all',t,u,l,active,slide=0;
 try{const value=localStorage.getItem('wl.language');if(Object.hasOwn(words,value))lang=value}catch{}
 const query=new URL(location.href).searchParams.get('lang');if(Object.hasOwn(words,query))lang=query;
 const home=()=>local?'../wenjie-home/index.html?lang='+lang:root+'wenjie-home/';
@@ -230,7 +249,7 @@ function render(){
  <section class="block" id="apps">
  <div class="sectionHead"><h2 class="heading-2">${l[2]}</h2><a href="https://apps.apple.com/nz/developer/wenjie-lu/id6812905914" ${ext}>App Store ${out}</a></div>
  <div class="appgrid">${apps.map(([name,asset,id],n)=>`<a class="app" href="https://apps.apple.com/nz/app/id${id}" ${ext} title="${u[13]}"><img src="assets/${asset}.webp" width="56" height="56" alt=""><span><strong class="heading-6">${name}</strong><span class="body-6">${t.appText[n]}</span></span>${out}</a>`).join('')}</div></section>
- ${windowsSection()}
+ ${petSection()}
  <section class="block ruled" id="web"><div class="sectionHead"><h2 class="heading-2">${l[3]}</h2></div><div class="grid">${Object.keys(web).map(card).join('')}</div></section>
  <section class="block ruled" id="games"><div class="sectionHead"><h2 class="heading-2">${l[4]}</h2></div><div class="grid">${Object.keys(games).map(card).join('')}</div><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade} ${out}</a></section>
  </div></main><footer id="contact"><div class="wrap">
@@ -242,6 +261,9 @@ function render(){
 }
 function setView(key){
  filter=key;
+ const pet=$('#cat-cafe');
+ if(key==='games')$('#games .grid').before(pet);
+ else $('#windows').append(pet);
  for(const name of order.slice(1)) $('#'+name).hidden=filter!=='all'&&name!==filter;
  for(const b of document.querySelectorAll('[data-show]'))b.setAttribute('aria-pressed',String(b.dataset.show===filter));
  refreshFades();
@@ -254,7 +276,7 @@ function openProject(zoom=false){
  <div class="gallery"><div class="pan"><button id="large" aria-label="${zoom?u[24]:u[23]}"><img src="${img(collection[slide])}" alt="${alt}"></button></div>
  <div class="controls">${arrows}<button id="zoom" aria-label="${zoom?u[24]:u[23]}">${icons[zoom?'arrow-left':'magnifying-glass-plus']}</button></div></div>
  <div class="copy"><small class="caption-3">${role}</small><h2 id="dialogTitle" class="heading-3">${title}</h2><p class="title-2">${short}</p><p class="body-3">${desc}</p>
- ${caution?`<p class="body-6">${caution}</p>`:''}${active==='catcafe'?windowsLinks():''}${active in games?`<div class="posts"><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade}${out}</a></div>`:''}</div></div>`;
+ ${caution?`<p class="body-6">${caution}</p>`:''}${active==='catcafe'?petDownloads():''}${active in games?`<div class="posts"><a class="primary button-md" href="${arcade()}">${icons['game-controller']}${t.arcade}${out}</a></div>`:''}</div></div>`;
  if(!modal.open)modal.showModal();modal.scrollTop=0;
 }
 function move(dir){
@@ -269,7 +291,7 @@ page.onclick=e=>{
  if(b.dataset.poster!==undefined){selectPoster(Number(b.dataset.poster));return}
  if(b.dataset.show){
    setView(b.dataset.show);
-   if(b.dataset.show==='windows'||location.hash==='#windows'){
+   if(order.includes(b.dataset.show)){
      const url=new URL(location.href);url.hash=b.dataset.show==='all'?'work':b.dataset.show;
      history.replaceState(history.state,'',url);
    }
@@ -358,6 +380,13 @@ function paintFades(){
 window.addEventListener('scroll',scheduleFades,{passive:true});
 window.addEventListener('resize',scheduleFades);
 window.addEventListener('pageshow',scheduleFades);
+window.addEventListener('hashchange',()=>{
+ const target=location.hash.slice(1);
+ if(order.includes(target)||target==='cat-cafe'){
+  setView(target==='cat-cafe'?'windows':target);
+  document.getElementById(target)?.scrollIntoView({block:'start'});
+ }
+});
 reduceMotion.addEventListener('change',refreshFades);
 if('ResizeObserver' in window)new ResizeObserver(scheduleFades).observe(page);
 
