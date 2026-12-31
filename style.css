@@ -459,3 +459,60 @@ header .lang,header a{text-shadow:0 2px 8px #041116}
 @media(max-width:1239px){.studioGameMark{width:92px}}
 @media(max-width:580px){.studioGameMark{width:80px}}
 @media(max-width:360px){.studioGameMark{width:72px}.studioGameMark span svg{display:none}}
+
+/* Resume reading view */
+.cvHero .heading-1{margin-top:0;line-height:1.08}
+.cvHero .heroInner{padding-block:116px 60px}
+.cvHero .lead .introNote{max-width:54ch!important;line-height:1.6!important}
+.cvHero .cvListTitle{letter-spacing:.015em;text-transform:none;font-size:14px;line-height:22px}
+.cvHero .cvName strong{font-size:17px;line-height:1.42;letter-spacing:0}
+.cvHero .cvOpen img{width:32px;height:auto;aspect-ratio:210/297}
+.cvHero .paper{width:clamp(252px,30vw,409px)}
+.cvHero .actions a{min-height:44px}
+.cvHero .cvRow{min-height:66px}
+#experience .resumeNotes{padding:0 0 0 1.2em;margin:12px 0 0;list-style:disc;max-width:66ch;line-height:1.6;color:#d6dfde}
+#experience .resumeNotes li{padding-inline-start:3px;text-wrap:pretty}
+#experience .resumeNotes li::marker{color:#d3a660;font-size:.87em}
+#experience .resumeNotes li+li{margin-top:6px}
+#experience .timeline article+article{margin-top:36px;padding-top:30px;border-top:1px solid var(--stroke)}
+#experience .timeline article{max-width:660px}
+#experience .timeline h2{line-height:1.18;font-size:clamp(26px,2.25vw,34px);letter-spacing:-.032em}
+#experience .contractTitle{margin-top:4px;line-height:1.5;color:#becdcb}
+#experience .timeline .caption-3{font-size:14px;line-height:1.5;letter-spacing:0;text-transform:none;font-weight:550}
+#experience .timeline .spoken{margin-top:16px}
+#experience .timeline:last-child .resumeNotes{margin-top:0}
+#experience .timeline.ruled{margin-top:48px;padding-top:48px}
+#experience sup{font-size:.7em}
+@media(max-width:980px){
+ .cvHero .heroInner{padding-block:104px 44px}
+ .cvHero .cvName strong{font-size:16px}
+ #experience .timeline{gap:24px}
+}
+@media(max-width:760px){
+ .cvHero .heroInner{padding-block:94px 36px}
+ .cvHero .cvLibrary{margin-top:22px}
+ .cvHero .actions{margin-top:16px}
+ .cvHero .cvName strong{font-size:16px;line-height:1.4}
+ .cvHero .cvRow{gap:10px}
+ .cvHero .lead .introNote{line-height:1.55!important}
+ .cvHero .cvListTitle{margin-bottom:9px;font-size:14px}
+ #experience .timeline.ruled{margin-top:32px;padding-top:32px}
+ #experience .timeline article+article{margin-top:25px;padding-top:24px}
+ #experience .timeline .body-1{line-height:1.55}
+ #experience .timeline .resumeNotes{line-height:1.58}
+ #experience .timeline .resumeNotes li+li{margin-top:7px}
+ #experience .timeline{gap:20px}
+}
+@media(max-width:360px){
+ .cvHero .cvName strong{font-size:15px}
+ .cvHero .cvOpen{gap:8px}
+}
+@media print{.cvHero .cvLibrary{display:none}#experience .resumeNotes,#experience .contractTitle{color:inherit}}
+
+.keepUnit{white-space:nowrap}
+:lang(zh) .cvHero .lead .introNote{text-wrap:pretty!important}
+@media(max-width:400px){.cvHero .introNote{letter-spacing:0}}
+
+.skip:not(:focus){height:1px;width:1px;clip-path:inset(50%);overflow:hidden;padding:0}
+@media(max-width:760px){.cvHero .lead p.introNote{font-size:16px!important;line-height:1.55!important;text-wrap:balance!important}}
+

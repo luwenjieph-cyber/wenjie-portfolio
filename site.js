@@ -41,17 +41,259 @@ function header(){
  <div class="tools">${languagePicker('language')}<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="${u[2]}">${i('list')}${i('x')}</button></div></header>`;
 }
 const cvEditions=[
- {id:'field',file:'Wenjie-Lu-Civil-Only.pdf',download:'Wenjie-Lu-Civil-Only.pdf',version:5},
- {id:'civil',file:'Wenjie-Lu-Civil-CV.pdf',download:'Wenjie-Lu-Civil-CV.pdf',version:5},
- {id:'it',file:'Wenjie-Lu-CV.pdf',download:'Wenjie-Lu-Software-Web-CV.pdf',version:7},
- {id:'combined',file:'Wenjie-Lu-Combined-CV.pdf',download:'Wenjie-Lu-Combined-CV.pdf',version:4}
+ {id:'field',file:'Wenjie-Lu-Civil-Only.pdf',download:'Wenjie-Lu-Civil-Only.pdf',version:6},
+ {id:'civil',file:'Wenjie-Lu-Civil-CV.pdf',download:'Wenjie-Lu-Civil-CV.pdf',version:6},
+ {id:'it',file:'Wenjie-Lu-CV.pdf',download:'Wenjie-Lu-Software-Web-CV.pdf',version:8},
+ {id:'combined',file:'Wenjie-Lu-Combined-CV.pdf',download:'Wenjie-Lu-Combined-CV.pdf',version:5}
 ];
+const resumeCopy={
+ "en-NZ": {
+  "intro": "I study civil engineering at Manukau Institute of Technology. I work on site and build apps for crews. I expect to graduate in November 2027.",
+  "head": [
+   "Civil engineering",
+   "Design & technical art",
+   "Skills"
+  ],
+  "skills": [
+   "Site measurements, field sketches and drawing checks",
+   "AutoCAD and Civil 3D coursework",
+   "Swift, JavaScript, web development and UI/UX design"
+  ],
+  "spoken": "Mandarin (native) and English (working proficiency)",
+  "names": [
+   "Civil site work",
+   "Civil & digital tools",
+   "Software & web",
+   "Combined CV"
+  ],
+  "jobs": [
+   [
+    "Plan work with site supervisors. Arrange deliveries and equipment repairs with suppliers.",
+    "Check super silt fences for damage. Take photos and report defects.",
+    "Update drawings and draft inspection and test plans for earthworks.",
+    "Take minutes at meetings with the client’s consultants."
+   ],
+   [
+    "Helped manage at least five projects, from pipe repairs to home renovations.",
+    "Helped replace about 84 m of water pipe on a directional drilling job.",
+    "Prepared quotes for clients, scheduled crews and delivered materials to site.",
+    "Operated an excavator and helped lay underground pipes and ducts.",
+    "Helped recruit workers. Recorded hours on site and submitted reports to Inland Revenue."
+   ],
+   [
+    "Used market research to set the visual direction for new products.",
+    "Led a team designing launch posters, illustrations and brochures.",
+    "Designed logos and worked with developers on interfaces and animation. Worked with suppliers on materials."
+   ],
+   [
+    "Designed interfaces and drew CG concept art for a new project.",
+    "Created particle effects and rendered scenes. Planned animations with level engineers.",
+    "Worked with the environment team on backgrounds for character illustrations."
+   ],
+   [
+    "Drew concept art for characters, scenes and backgrounds. Developed sketches into finished illustrations."
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "intro": "我在马努卡理工学院读土木工程，预计 2027 年 11 月毕业。我有现场施工经验，也开发工地巡检应用。",
+  "head": [
+   "土木工程",
+   "设计与技术美术",
+   "技能"
+  ],
+  "skills": [
+   "现场测量、绘制草图、核对施工图",
+   "在课程中使用 AutoCAD 和 Civil 3D",
+   "Swift、JavaScript、网站开发、界面与交互设计"
+  ],
+  "spoken": "普通话（母语）和英语（工作交流）",
+  "names": [
+   "纯土木工程",
+   "土木工程与数字工具",
+   "软件与网站开发",
+   "综合简历"
+  ],
+  "jobs": [
+   [
+    "和现场主管安排施工，联系供应商送货、检修设备。",
+    "检查加强型拦泥网，拍照记录松动或破损并汇报。",
+    "修改施工图，起草土方检查与试验计划，交给团队审核。",
+    "参加与业主方顾问的会议，撰写会议纪要。"
+   ],
+   [
+    "协助管理至少 5 个项目，涉及管道补漏、供水管安装和住宅装修。",
+    "参与更换约 84 米供水管，施工中采用了定向钻进。",
+    "与客户确认施工范围、编制报价、安排班组，采购材料并送到现场。",
+    "操作挖掘机，参与铺设地下管线和套管。",
+    "参与招聘。在现场记录工时，录入系统后向新西兰税务局汇报。"
+   ],
+   [
+    "参与市场调研和产品设计，确定产品的视觉方向。",
+    "带领团队为产品发布制作海报、插图和宣传册。",
+    "设计标志，与开发团队一起做界面、交互和动效设计。我也负责联系材料供应商。"
+   ],
+   [
+    "参与新项目开发，负责界面与交互设计，绘制 CG 设计稿。",
+    "制作粒子特效、渲染场景，和关卡工程师一起安排动画和场景布局。",
+    "与地编工程师合作，为角色插图设计背景。"
+   ],
+   [
+    "负责角色、场景和背景原画，从草图绘制到最终定稿。"
+   ]
+  ]
+ },
+ "es": {
+  "intro": "Estudio Ingeniería Civil en el Instituto Tecnológico de Manukau. Trabajo en obra y desarrollo aplicaciones para los equipos de campo. Espero graduarme en noviembre de 2027.",
+  "head": [
+   "Ingeniería civil",
+   "Diseño y arte técnico",
+   "Habilidades"
+  ],
+  "skills": [
+   "Mediciones, croquis y revisión de planos en obra",
+   "Prácticas académicas con AutoCAD y Civil 3D",
+   "Swift, JavaScript, desarrollo web y diseño de interfaces"
+  ],
+  "spoken": "Mandarín nativo e inglés de uso profesional",
+  "names": [
+   "Obra civil",
+   "Obra y herramientas digitales",
+   "Software y desarrollo web",
+   "Ingeniería civil y software"
+  ],
+  "jobs": [
+   [
+    "Planifico el trabajo con los supervisores y coordino las entregas y reparaciones con los proveedores.",
+    "Inspecciono las barreras de retención de sedimentos, fotografío los daños y los comunico al equipo.",
+    "Actualizo planos y preparo borradores de planes de inspección y ensayo de movimiento de tierras.",
+    "Redacto las actas de las reuniones con los consultores del cliente."
+   ],
+   [
+    "Ayudé a gestionar al menos cinco proyectos, desde reparaciones de fugas hasta reformas de viviendas.",
+    "Participé en la sustitución de unos 84 m de tubería de agua mediante perforación direccional.",
+    "Preparé presupuestos, organicé cuadrillas y entregué materiales en obra.",
+    "Manejé una excavadora y ayudé a instalar tuberías y conductos subterráneos.",
+    "Apoyé la contratación de personal. Registré horas en obra y envié informes a Inland Revenue."
+   ],
+   [
+    "Definí la línea visual de los productos a partir de estudios de mercado.",
+    "Dirigí al equipo que creó carteles, ilustraciones y folletos para los lanzamientos.",
+    "Diseñé logotipos y trabajé con desarrolladores en interfaces y animaciones. Coordiné el trabajo con proveedores de materiales."
+   ],
+   [
+    "Diseñé interfaces y dibujé arte conceptual para un nuevo proyecto.",
+    "Creé efectos de partículas, rendericé escenas y planifiqué animaciones con los ingenieros de niveles.",
+    "Diseñé fondos para las ilustraciones de personajes junto al equipo de entornos."
+   ],
+   [
+    "Dibujé personajes, escenarios y fondos desde los primeros bocetos hasta las ilustraciones finales."
+   ]
+  ]
+ },
+ "mi": {
+  "intro": "Kei te ako au i te pūkaha ā-iwi ki Manukau Institute of Technology. Ka mahi au i ngā wāhi hanga, ka waihanga taupānga hoki mō ngā kaimahi. Ko taku whāinga kia puta i te Whiringa-ā-rangi 2027.",
+  "head": [
+   "Pūkaha ā-iwi",
+   "Hoahoa me te toi hangarau",
+   "Ngā pūkenga"
+  ],
+  "skills": [
+   "Te ine me te tuhi huahua i te wāhi hanga me te arotake mahere",
+   "He mahi ako ki AutoCAD me Civil 3D",
+   "Swift, JavaScript, whanaketanga paetukutuku me te hoahoa atanga"
+  ],
+  "spoken": "Hainamana Manarini (reo tuatahi) me te reo Ingarihi mō te mahi",
+  "names": [
+   "Mahi ā-papa",
+   "Mahi ā-papa me ngā taputapu matihiko",
+   "Pūmanawa me te tukutuku",
+   "Pūkaha ā-iwi me te pūmanawa"
+  ],
+  "jobs": [
+   [
+    "Ka whakarite au i ngā mahi me ngā kaiwhakahaere, me te tuku rawa me te whakatika taputapu ki ngā kaiwhakarato.",
+    "Ka tirotiro au i ngā taiapa ārai parahua, ka whakaahua i ngā pakaru, ka tuku pūrongo.",
+    "Ka whakahou au i ngā tānga hanga, ka tuhi hukihuki i ngā mahere tirotiro me ngā whakamātautau mō ngā mahi whenua.",
+    "Ka tuhi au i ngā meneti o ngā hui me ngā kaitohutohu a te kiritaki."
+   ],
+   [
+    "I āwhina au ki te whakahaere i ngā kaupapa e rima neke atu, mai i te whakatika turuturu paipa ki te whakahou whare.",
+    "I āwhina au ki te whakakapi i te 84 m pea o te paipa wai mā te keri ahunga.",
+    "I whakarite au i ngā utu me ngā wā mahi, ā, i kawe rawa ki te wāhi hanga.",
+    "I whakahaere au i te mīhini keri, ā, i āwhina ki te whakatakoto paipa ki raro i te whenua.",
+    "I āwhina au ki te kimi kaimahi, i tuhi i ngā hāora mahi, ā, i tuku pūrongo ki Te Tari Taake."
+   ],
+   [
+    "I whakamahi au i ngā rangahau mākete hei whakatau i te aronga ā-ataata o ngā hua.",
+    "I ārahi au i te tīma i hoahoa i ngā pānui, ngā pikitia me ngā mātārere mō ngā hua hou.",
+    "I hoahoa au i ngā waitohu, i mahi tahi me ngā kaiwhakawhanake i ngā atanga me ngā hākoritanga, ā, i kōrero ki ngā kaiwhakarato rawa."
+   ],
+   [
+    "I hoahoa au i ngā atanga me ngā pikitia ariā mō tētahi kaupapa hou.",
+    "I hanga au i ngā pānga matūriki me ngā whakaahua ā-rorohiko. I whakamahere au i ngā hākoritanga me ngā kaipūkaha taumata.",
+    "I mahi tahi au me te tīma taiao ki te hanga i ngā papamuri mō ngā whakaahua kiripuaki."
+   ],
+   [
+    "I tuhi au i ngā kiripuaki, ngā tirohanga me ngā papamuri, mai i ngā huahua tuatahi ki ngā pikitia whakamutunga."
+   ]
+  ]
+ },
+ "hi": {
+  "intro": "मैं Manukau Institute of Technology में सिविल इंजीनियरिंग पढ़ रहा हूँ। मैं साइट पर काम करता हूँ और वहाँ की टीमों के लिए ऐप बनाता हूँ। नवंबर 2027 में मेरी पढ़ाई पूरी होने की उम्मीद है।",
+  "head": [
+   "सिविल इंजीनियरिंग",
+   "डिज़ाइन और तकनीकी कला",
+   "कौशल"
+  ],
+  "skills": [
+   "साइट पर माप लेना, स्केच बनाना और ड्रॉइंग जाँचना",
+   "पाठ्यक्रम में AutoCAD और Civil 3D का अभ्यास",
+   "Swift, JavaScript, वेब डेवलपमेंट और UI/UX डिज़ाइन"
+  ],
+  "spoken": "मंदारिन मातृभाषा है और कामकाज के लिए अंग्रेज़ी का उपयोग करता हूँ।",
+  "names": [
+   "सिविल साइट का काम",
+   "सिविल व डिजिटल टूल",
+   "सॉफ़्टवेयर और वेब",
+   "सिविल और सॉफ़्टवेयर"
+  ],
+  "jobs": [
+   [
+    "साइट पर्यवेक्षकों के साथ काम की योजना बनाता हूँ और आपूर्तिकर्ताओं से सामग्री और उपकरणों की मरम्मत की व्यवस्था करता हूँ।",
+    "गाद रोकने वाली बाड़ की जाँच करता हूँ, नुकसान की तस्वीरें लेता हूँ और टीम को बताता हूँ।",
+    "निर्माण के नक्शे संशोधित करता हूँ और मिट्टी के काम के लिए निरीक्षण और परीक्षण योजनाओं का मसौदा बनाता हूँ।",
+    "क्लाइंट के सलाहकारों के साथ बैठकों का कार्यवृत्त लिखता हूँ।"
+   ],
+   [
+    "पाइप की मरम्मत से लेकर घरों के नवीनीकरण तक कम से कम पाँच परियोजनाओं के प्रबंधन में मदद की।",
+    "दिशात्मक ड्रिलिंग से लगभग 84 मीटर पानी की पाइप बदलने में मदद की।",
+    "ग्राहकों के लिए कोटेशन बनाए, काम बाँटा और साइट पर सामग्री पहुँचाई।",
+    "एक्सकेवेटर चलाया और भूमिगत पाइप और डक्ट बिछाने में मदद की।",
+    "भर्ती में मदद की। साइट पर काम के घंटे दर्ज किए और Inland Revenue को रिपोर्ट भेजी।"
+   ],
+   [
+    "बाज़ार शोध के आधार पर उत्पादों की दृश्य शैली तय की।",
+    "नए उत्पादों के पोस्टर, चित्र और ब्रोशर बनाने वाली टीम का नेतृत्व किया।",
+    "लोगो बनाए और डेवलपर के साथ इंटरफ़ेस और एनिमेशन पर काम किया। सामग्री आपूर्तिकर्ताओं से भी संपर्क रखा।"
+   ],
+   [
+    "नए प्रोजेक्ट के लिए इंटरफ़ेस और सीजी कॉन्सेप्ट आर्ट बनाए।",
+    "पार्टिकल इफ़ेक्ट बनाए और दृश्यों को रेंडर किया। लेवल इंजीनियरों के साथ एनिमेशन की योजना बनाई।",
+    "एनवायरनमेंट टीम के साथ पात्रों के चित्रों की पृष्ठभूमि बनाई।"
+   ],
+   [
+    "पात्रों, दृश्यों और पृष्ठभूमियों के शुरुआती स्केच से लेकर अंतिम चित्र तक बनाए।"
+   ]
+  ]
+ }
+};
 const cvStrings={
- 'en-NZ':{names:['Civil site work','Civil & digital tools','Software & web','Combined CV'],detail:['Earthworks, drainage and water supply','Field experience and Site QA Log','Apps, websites and technical art','Civil engineering and software'],label:'English CVs',open:'View',save:'Download'},
- 'zh-Hans':{names:['纯土木工程','土木工程与工具','软件与网站开发','综合简历'],detail:['现场施工与工程实践','工程经历与数字工具','应用、网站与技术美术','土木工程与软件开发'],label:'英文简历',open:'查看',save:'下载'},
- mi:{names:['Mahi ā-papa','Pūkaha ā iwi','Pūmanawa me te tukutuku','CV whānui'],detail:['Ngā wheako me ngā pūkenga ā-papa','Ngā mahi me ngā taputapu matihiko','Taupānga, paetukutuku me te toi hangarau','Pūkaha ā iwi me te pūmanawa'],label:'Ngā CV reo Ingarihi',open:'Tirohia',save:'Tikiake'},
- es:{names:['Obra civil','Ingeniería civil','Software y web','CV combinado'],detail:['Trabajo y experiencia en obra','Obras y herramientas digitales','Aplicaciones, sitios web y arte técnico','Ingeniería civil y software'],label:'CV en inglés',open:'Ver',save:'Descargar'},
- hi:{names:['सिर्फ़ सिविल','सिविल इंजीनियरिंग','सॉफ़्टवेयर और वेब','संयुक्त सीवी'],detail:['साइट का काम और व्यावहारिक कौशल','अनुभव और डिजिटल उपकरण','ऐप, वेबसाइट और तकनीकी कला','सिविल इंजीनियरिंग और सॉफ़्टवेयर'],label:'अंग्रेज़ी में सीवी',open:'देखें',save:'डाउनलोड'}
+ 'en-NZ':{names:resumeCopy['en-NZ'].names,label:'English CVs',open:'View',save:'Download'},
+ 'zh-Hans':{names:resumeCopy['zh-Hans'].names,label:'英文简历',open:'查看',save:'下载'},
+ mi:{names:resumeCopy['mi'].names,label:'Ngā CV reo Ingarihi',open:'Tirohia',save:'Tikiake'},
+ es:{names:resumeCopy['es'].names,label:'CV en inglés',open:'Ver',save:'Descargar'},
+ hi:{names:resumeCopy['hi'].names,label:'अंग्रेज़ी में सीवी',open:'देखें',save:'डाउनलोड'}
 };
 const cvURL=entry=>entry.file+'?v='+entry.version;
 const cvArt=(entry,small=false)=>!small&&entry.id==='it'?'assets/cv-page.png?v='+entry.version:'assets/cv/'+entry.id+(small?'-small':'')+'.png?v='+entry.version;
@@ -64,13 +306,13 @@ function cvLinks(compact=false){
  <div class="cvRows">${cvEditions.map((item,n)=>`<div data-edition="${n}" class="cvRow${n===activeCV?' isPreviewed':''}">
  <a class="cvOpen" href="${cvURL(item)}" ${ext} aria-label="${s.open} · ${s.names[n]} (PDF)">
  ${compact?'':`<img src="${cvArt(item,true)}" width="34" height="48" alt="" decoding="async">`}
- <span class="cvName"><strong>${s.names[n]}</strong>${compact?'':`<small>${s.detail[n]}</small>`}</span>${out}</a>
+ <span class="cvName"><strong>${s.names[n]}</strong></span>${out}</a>
  <a class="cvSave" download="${item.download}" href="${cvURL(item)}" title="${s.save} · ${s.names[n]}" aria-label="${s.save} · ${s.names[n]} (PDF)">${i('download-simple')}<span>${s.save}</span></a>
  </div>`).join('')}</div></div>`;
 }
 function cvPaper(){
  const s=cvStrings[lang],item=cvEditions[activeCV];
- return `<a class="paper" href="${cvURL(item)}" ${ext} aria-label="${s.open} · ${s.names[activeCV]} (PDF)"><img src="${cvArt(item)}" width="993" height="1404" alt="" loading="lazy" decoding="async"><span class="button-sm">${s.names[activeCV]} ${out}</span></a>`;
+ return `<a class="paper" href="${cvURL(item)}" ${ext} aria-label="${s.open} · ${s.names[activeCV]} (PDF)"><img src="${cvArt(item)}" width="993" height="1404" alt="" loading="lazy" decoding="async"></a>`;
 }
 function switchPaper(e){
  const entry=e.target.closest('.cvHero [data-edition]');
@@ -104,19 +346,26 @@ function contractTitle(n){
  const label=t.jobs[n][3];
  return label?`<p class="body-6 contractTitle">${label} · <span lang="en-NZ">Casual Civil Site &amp; Project Assistant</span></p>`:'';
 }
+function keepUnits(text){
+ return text.replace(/2027 年 11 月|November 2027|84 米|84 m\b/g,value=>`<span class="keepUnit">${value}</span>`);
+}
+function cvList(lines){
+ return `<ul class="resumeNotes body-3">${lines.map(line=>`<li>${keepUnits(line)}</li>`).join('')}</ul>`;
+}
 function cvPage(){
+ const copy=resumeCopy[lang];
  return `<section class="hero cvHero"><div class="wrap heroInner">
- <div class="lead"><div class="eyebrow caption-3">${t.hello}</div>
+ <div class="lead">
  <h1 class="heading-1">Wenjie Lu<span>.</span></h1>
  <p class="profileLocation">${i('map-pin')} ${t.area}</p>
- <p class="introNote">${l.intro}</p>
+ <p class="introNote">${keepUnits(copy.intro)}</p>
  ${cvLinks()}<div class="actions"><a class="textlink button-md" href="mailto:${email}">${i('envelope-simple')} ${email}</a></div></div>
  ${cvPaper()}
  </div></section>
- <section class="wrap block" id="experience"><div class="timeline employers"><h2 class="heading-3">${u[14]}</h2><div>
- ${t.jobs.map(([date,title,desc],n)=>`<article><small class="caption-3">${date}</small><div class="jobHeading"><img class="employerMark ${n?'plumbingMark':'earthMark'}" src="assets/${n?'allgood-wordmark.webp':'earthco-wordmark.png'}" alt="" width="${n?320:500}" height="${n?293:112}"><h3 class="heading-5">${jobs[n]}</h3></div><p class="body-1">${title}</p>${contractTitle(n)}<p class="body-3">${desc}</p></article>`).join('')}</div></div>
- <div class="timeline ruled creative"><h2 class="heading-3">${t.creativeHeading}</h2><div>${t.creativeJobs.map(([date,title,desc],n)=>`<article>${date?`<small class="caption-3">${date}</small>`:""}<div class="jobHeading">${n===0?'<img class="employerMark jizhiMark" src="assets/jizhi.png" alt="" width="200" height="200">':n===1?'<img class="employerMark studioMark" src="assets/mihoyo.png" alt="" width="356" height="124">':`<a class="studioGameMark" href="https://bns.qq.com/" ${ext} aria-label="Blade &amp; Soul · ${u[17]}"><img src="assets/blade-and-soul.png" width="183" height="85" alt="剑灵 · Blade &amp; Soul"><span>${u[17]} ${out}</span></a>`}<h3 class="heading-5" lang="${lang==='zh-Hans'?lang:'en'}">${studios[n][lang==='zh-Hans'?0:1]}</h3></div><p class="body-1">${title}</p><p class="body-3">${desc}</p></article>`).join('')}</div></div>
- <div class="timeline ruled"><h2 class="heading-3">${l.skills}</h2><div><p class="body-1">${l.skillsText}</p><p class="body-3">${l.languages}</p></div></div>
+ <section class="wrap block" id="experience"><div class="timeline employers"><h2 class="heading-3">${copy.head[0]}</h2><div>
+ ${t.jobs.map(([date,title],n)=>`<article><small class="caption-3">${date}</small><div class="jobHeading"><img class="employerMark ${n?'plumbingMark':'earthMark'}" src="assets/${n?'allgood-wordmark.webp':'earthco-wordmark.png'}" alt="" width="${n?320:500}" height="${n?293:112}"><h3 class="heading-5">${jobs[n]}</h3></div><p class="body-1">${title}</p>${contractTitle(n)}${cvList(copy.jobs[n])}</article>`).join('')}</div></div>
+ <div class="timeline ruled creative"><h2 class="heading-3">${copy.head[1]}</h2><div>${t.creativeJobs.map(([date,title],n)=>`<article>${date?`<small class="caption-3">${date}</small>`:""}<div class="jobHeading">${n===0?'<img class="employerMark jizhiMark" src="assets/jizhi.png" alt="" width="200" height="200">':n===1?'<img class="employerMark studioMark" src="assets/mihoyo.png" alt="" width="356" height="124">':`<a class="studioGameMark" href="https://bns.qq.com/" ${ext} aria-label="Blade &amp; Soul · ${u[17]}"><img src="assets/blade-and-soul.png" width="183" height="85" alt="剑灵 · Blade &amp; Soul"><span>${u[17]} ${out}</span></a>`}<h3 class="heading-5" lang="${lang==='zh-Hans'?lang:'en'}">${studios[n][lang==='zh-Hans'?0:1]}</h3></div><p class="body-1">${title}</p>${cvList(copy.jobs[n+2])}</article>`).join('')}</div></div>
+ <div class="timeline ruled"><h2 class="heading-3">${copy.head[2]}</h2><div>${cvList(copy.skills)}<p class="body-3 spoken">${copy.spoken}</p></div></div>
  </section>
  <section class="wrap block ruled" id="work"><div class="sectionHead"><h2 class="heading-2">${l.projects}</h2></div>
  <div id="web" class="pair">${project(9)}${project(4)}</div>

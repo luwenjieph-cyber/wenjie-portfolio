@@ -205,7 +205,7 @@ function render(){
  const homeLink=`<a class="homeLink" href="${home()}"><img alt="" width="32" height="32" src="assets/w-dark.svg">${l[0]}</a>`;
  const links=['#apps','#work','index.html'+(local?'?lang='+lang:'')+'#experience','#contact'];
  const roles=[t.identity[0],t.identity[1],statement[lang][0]];
- const cv=`<a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=7" download="Wenjie-Lu-Software-Web-CV.pdf" title="${u[21]}" aria-label="${u[21]}">${u[4]}${icons['download-simple']}</a>`;
+ const cv=`<a class="button-sm outline cv" href="Wenjie-Lu-CV.pdf?v=8" download="Wenjie-Lu-Software-Web-CV.pdf" title="${u[21]}" aria-label="${u[21]}">${u[4]}${icons['download-simple']}</a>`;
  page.innerHTML=`<a class="skip" href="#main">${u[0]}</a>
  <div id="top">
  <header class="wrap">
